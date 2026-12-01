@@ -91,6 +91,7 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
       <p><strong>דפוסים:</strong> נוסחים א׳ וב׳ — קובץ „מצבות הספרות הרוסית המוחרמת”,
       1863 · נוסח ג׳ — קובץ האקדמיה הרוסית («СОРЯС», כרך יז, חוברת 1), 1877 ·
       נוסח ד׳ — „Палеоросия”, 2021.</p>
+      <p><strong>לשון המקור:</strong> Andrei A. Orlov, <em>Selected Studies in the Slavonic Pseudepigrapha</em> (Leiden–Boston: Brill, 2009), עמ׳ 15–16 — על הסימנים השמיים שבנוסח ועל ההצעות בדבר נוסח יווני מתווך.</p>
     </div>
 
     <div class="text-content" style="margin-top: var(--s-6);">
