@@ -122,6 +122,14 @@ module.exports = function (eleventyConfig) {
     return out;
   });
 
+  eleventyConfig.addFilter("stripSourceHeadings", (text) => {
+    if (!text) return "";
+    return String(text).replace(
+      /<h([2-4])>מקור (?:ארמי|סורי|יווני|ערבי|לטיני|סלאבי|ארמני|געז|עברי)<\/h\1>/g,
+      "",
+    );
+  });
+
   eleventyConfig.addFilter("renderNoteRefs", (text) => {    if (!text) return "";
     // Apply renderInlineMarkdown on raw markdown text (not yet rendered to HTML).
     let result = renderInlineMarkdown(text);
