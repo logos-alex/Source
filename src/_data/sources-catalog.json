@@ -46,16 +46,16 @@
     "id": "protevangelium-james-syriac",
     "title": "הבשורה על פי יעקב — השריד הסורי",
     "lang": "aramaic",
-    "description": "קטע סורי מן הבשורה על פי יעקב (הפרוטו־אוונגליון), פרקים יז–כה, על פי כתב־יד מן המאה השישית. מובאים התעתיק שנמסר והתרגום העברי.",
+    "description": "שריד סורי מן הבשורה על פי יעקב, על פי British Library Add. 14484; התעתיק והתרגום הועברו לבדיקה מחודשת לפני פרסום.",
     "versions": {
       "main": {
         "title": "שריד סורי — פרקים יז–כה",
-        "description": "הקטע הסורי נשמר ב־British Library Add. 14484, עלים 12r–14v; הוא אינו כולל את ראשית החיבור."
+        "description": "דף הקריאה הושהה עד לאימות התעתיק הסורי והתרגום העברי."
       }
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": false,
+    "comingSoon": true,
     "sourceLang": "syc",
     "sourceLabel": "סורית (תעתיק)"
   },
@@ -63,16 +63,16 @@
     "id": "infancy-gospel-thomas-syriac",
     "title": "ילדותו של אדוננו ישוע — הנוסח הסורי",
     "lang": "aramaic",
-    "description": "קטעים מן הנוסח הסורי של בשורת תומא על ילדות ישוע, מתוך כתב־יד בריטי מן המאה השישית. התעתיק והתרגום העברי מובאים לפי החומר שנמסר.",
+    "description": "המסורת הסורית של בשורת תומא על הילדות; הנוסח העברי יוכן מחדש לאחר השוואת העדים הסוריים, ובהם Add. 14484 ו־Vat. Syr. 159.",
     "versions": {
       "main": {
         "title": "הנוסח הסורי — קטעים",
-        "description": "העד מצוי ב־British Library Add. 14484, עלים 14v–18v; החומר המוצג כאן אינו רצף מלא."
+        "description": "הקטע מ־Add. 14484 הושהה עד להשוואת העדים והכנת תרגום עברי בדוק."
       }
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": false,
+    "comingSoon": true,
     "sourceLang": "syc",
     "sourceLabel": "סורית (תעתיק)"
   },
@@ -80,16 +80,16 @@
     "id": "letters-herod-pilate-syriac",
     "title": "איגרות הורדוס ופילטוס",
     "lang": "aramaic",
-    "description": "שתי איגרות ספרותיות מן המסורת הנוצרית הסורית: הורדוס אל פילטוס ופילטוס אל הורדוס. אין מדובר בתעודות היסטוריות אותנטיות מן המאה הראשונה.",
+    "description": "שתי איגרות אפוקריפיות מן המסורת הסורית; התעתיק והתרגום הועברו לבדיקה מחודשת מול העדים והמהדורות.",
     "versions": {
       "main": {
         "title": "הנוסח הסורי ותרגומו",
-        "description": "על פי העד שב־British Library Add MS 14609, מן המאות השישית–שביעית; התעתיק והתרגום טעונים עדיין בדיקה מלאה."
+        "description": "הנוסח הסורי והתרגום העברי אינם מוצגים כעת כתרגום מאומת."
       }
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": false,
+    "comingSoon": true,
     "sourceLang": "syc",
     "sourceLabel": "סורית (תעתיק)"
   },
