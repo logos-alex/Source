@@ -1,8 +1,8 @@
-# LOGIA — אוצר הכתבים הגנוזים
+# אפוקריפה — בית המדרש הווירטואלי לכתבים גנוזים
 
 ## 📖 Project Overview
 
-מיזם ארכיון דיגיטלי פתוח של כתבים חיצוניים, גנוזים ואפוקריפיים בעברית — שחזורים, תרגומים וביאורים של טקסטים שנדחקו אל שולי המסורת ועתה שבים אל שפת המוצא.
+ספרייה עברית של ספרים חיצוניים, חזיונות ומסורות קדומות שנשתמרו בלשונות שונות ובכתבי־יד. האתר מציג תרגומים, נוסחים, מבואות וביאורים מתוך העדים והמהדורות ששרדו.
 
 ניווט כפול: לפי שפת מקור (8 שפות) ולפי דמות מקראית מייחסת.
 
@@ -86,8 +86,6 @@ src/
 ├── about.njk                  # About page
 ├── methodology.njk            # Translation methodology
 ├── contact.njk                # Contact page
-├── privacy.njk                # Privacy policy
-├── license.njk                # CC0 license info
 ├── 404.md                     # Error page
 ├── robots.txt                 # Robots
 └── _redirects                 # Netlify-style redirects (sitemap, RSS content-type)
@@ -181,7 +179,7 @@ Output dir: `_site/`
 ## 📝 Content Guidelines
 
 - All UI/navigation in Hebrew (RTL layout)
-- Academic/scholarly tone
+- Traditional literary Hebrew and a beit-midrash voice; precise source descriptions and explanatory notes. Avoid PR and corporate boilerplate.
 - Editorial sacred-modern aesthetic (ivory/bronze/terracotta)
 - **CRITICAL**: Never rewrite or fabricate source text
 - Parallel layout for Aramaic books: split at `<h3>תרגום עברי</h3>` or `<hr>`
@@ -209,5 +207,5 @@ Output dir: `_site/`
 
 ---
 
-**Last Updated:** June 25, 2026
+**Last Updated:** December 1, 2026
 **Status:** ✅ All 16 CI checks pass · 717 URLs in sitemap · WCAG AA compliant
