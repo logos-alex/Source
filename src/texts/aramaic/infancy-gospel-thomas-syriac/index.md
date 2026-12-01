@@ -26,15 +26,19 @@ description: "קטעים מן הנוסח הסורי של בשורת תומא ע�
 
 ### העדים הסוריים
 
-כתב־היד **British Library, Add. 14484**, שעליו נסמך הקטע שהוצג כאן, משמר עד קדום אך חלקי. אין הוא ממצה את המסורת הסורית: לצד עדים קדומים ומקוטעים קיימים גם עדים מאוחרים יותר, ובהם **Vatican, Vat. Syr. 159** (1622/1623), המשמר נוסח שלם של החיבור, ו־**Mingana Syr. 105** (1832/1833). מהדורה דיפלומטית של Vat. Syr. 159 פורסמה בידי Tony Burke בשנת 2013, ולאחר מכן הוכנה מהדורה מחקרית רחבה של המסורת הסורית.
+הקטע שהוצג בעבר נסמך על כתב־היד **British Library, Add. 14484**, עלים 14v–18v, מן המאה השישית. זהו עד קדום אך חלקי. בין העדים הסוריים הנוספים מצויים **Göttingen, Universitätsbibliothek, Syr. 10**, מן המאות החמישית–שישית, וכן קטעי פלימפססט מסנט קתרינה. העד **Vatican, Vat. Syr. 159** (1622/1623) משמר נוסח שלם של החיבור; לצדו עומד **Birmingham, Mingana Syr. 105** (1832/1833), הקרוב לנוסח הוותיקן. קיימים גם עדים נוספים ממארדין וממוסול. החיבור נכלל אף בחטיבה הרביעית של *חיי מרים* הסוריים ובמסורת *תולדות הבתולה* המזרח־סורית.
+
+### היקף הקטע שהוצג בעבר
+
+הקטע מ־Add. 14484 משמר את החטיבות המסומנות II–IX, XI–XVI ו־XIX, ולא את החיבור כולו. מהדורה דיפלומטית של Vat. Syr. 159 פורסמה בידי Tony Burke ב־*Hugoye* 16.2 (2013), עמ׳ 225–299; מהדורה מחקרית רחבה של המסורת הסורית יצאה לאור בספרו *The Infancy Gospel of Thomas in the Syriac Tradition* (2017).
 
 ### מצב הפרסום
 
 הקטע והתרגום העברי שהוצגו בעבר נסמכו על העד החלקי מ־Add. 14484, ולא הושוו מחדש לעדים הסוריים הנוספים. דף הקריאה הושהה עד להכנת נוסח עברי המבוסס על בדיקת העדים והמהדורות, ולא רק על קטע אחד מן המסורת.
 
-
 ### מקורות
 
 - כתב־יד: London, British Library, Add. 14484, fols. 14v–18v (המאה השישית).
 - מהדורה: W. Wright, *Contributions to the Apocryphal Literature of the New Testament* (London: Williams & Norgate, 1865).
-- קטלוג העד: British Library, Syriac manuscripts catalogue; NASSCAL, *Infancy Gospel of Thomas*.
+- מהדורות: Tony Burke, “The Infancy Gospel of Thomas from an Unpublished Syriac Manuscript,” *Hugoye* 16.2 (2013), עמ׳ 225–299; Tony Burke, *The Infancy Gospel of Thomas in the Syriac Tradition* (2017).
+- קטלוג העדים: NASSCAL, *Infancy Gospel of Thomas*; British Library, Syriac manuscripts catalogue.
