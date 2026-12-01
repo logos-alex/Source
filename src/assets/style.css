@@ -2105,9 +2105,6 @@ footer {
   font-size: var(--fs-xs);
   color: var(--c-text-muted);
 }
-.footer-tool-group--privacy {
-  border: 1px dashed var(--c-border);
-}
 .footer-tool-copy {
   margin: 0;
 }
