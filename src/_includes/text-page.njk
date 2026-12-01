@@ -6,7 +6,18 @@
 
 {# A page that carries a source column and a translation column needs a wider
    measure than a plain reading page: two 300px columns are unreadable. #}
-{% set _transParts = content.split("<h3>תרגום עברי</h3>") %}
+{# The duplicate-title filter may promote subsections from h3 to h2.
+   Accept the rendered heading level actually present in the chapter. #}
+{% set _translationHeading = "<h3>תרגום עברי</h3>" %}
+{% set _transParts = content.split(_translationHeading) %}
+{% if _transParts.length < 2 %}
+  {% set _translationHeading = "<h2>תרגום עברי</h2>" %}
+  {% set _transParts = content.split(_translationHeading) %}
+{% endif %}
+{% if _transParts.length < 2 %}
+  {% set _translationHeading = "<h4>תרגום עברי</h4>" %}
+  {% set _transParts = content.split(_translationHeading) %}
+{% endif %}
 {% set hasParallelColumns = (pageNumber != 0) and (_transParts.length >= 2) %}
 {% set bodyClass = "text-page" + (" text-page--parallel" if hasParallelColumns else "") %}
 {% set sourceCatalogEntry = book | bookCatalogEntry %}
@@ -97,8 +108,8 @@
         <button class="text-controls__btn" type="button" data-scale="xl" aria-pressed="false" aria-label="טקסט גדול מאוד">א++</button>
       </div>
       {% if book | usesHebrewChapterTitles and pageNumber != 0 %}
-        {# Parallel layout: try to split on "### תרגום עברי" header or `<hr>` separator. #}
-        {% set contentParts = content.split("<h3>תרגום עברי</h3>") %}
+        {# Split the source from its Hebrew translation. The heading may be h2, h3 or h4 after title normalization. #}
+        {% set contentParts = content.split(_translationHeading) %}
         {% if contentParts.length < 2 %}
           {% set contentParts = content.split("<hr>") %}
         {% endif %}
@@ -124,7 +135,7 @@
              first-occurrence id logic for double-verse notes is preserved), then
              paired verse-by-verse. Falls back to null → classic two-column flow. #}
           {% set sourceHtml = contentParts[0] or "" %}
-          {% set sourceHtml = sourceHtml | replace("<h3>מקור ארמי</h3>", "") | replace("<h3>מקור סורי</h3>", "") | replace("<h3>מקור יווני</h3>", "") | replace("<h3>מקור ערבי</h3>", "") | replace("<h3>מקור לטיני</h3>", "") | replace("<h3>מקור סלאבי</h3>", "") | replace("<h3>מקור ארמני</h3>", "") | replace("<h3>מקור געז</h3>", "") | replace("<h3>מקור עברי</h3>", "") | replace("<h4>מקור ארמי</h4>", "") | replace("<h4>מקור סורי</h4>", "") | replace("<h4>מקור יווני</h4>", "") | replace("<h4>מקור ערבי</h4>", "") | replace("<h4>מקור לטיני</h4>", "") | replace("<h4>מקור סלאבי</h4>", "") | replace("<h4>מקור ארמני</h4>", "") | replace("<h4>מקור געז</h4>", "") | replace("<h4>מקור עברי</h4>", "") %}
+          {% set sourceHtml = sourceHtml | stripSourceHeadings %}
           {% set sourceRendered = sourceHtml | renderNoteRefs %}
           {% set translationRendered = (contentParts[1] or "") | renderNoteRefs %}
           {% set verseRows = sourceRendered | parallelVerseRows(translationRendered) %}
