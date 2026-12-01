@@ -1,6 +1,6 @@
 # אפוקריפה
 
-מיזם ארכיון דיגיטלי פתוח של כתבים חיצוניים, גנוזים ואפוקריפיים בעברית — שחזורים, תרגומים וביאורים של טקסטים שנדחקו אל שולי המסורת ועתה שבים אל שפת המוצא. החותם היווני ΛΟΓΙΑ ("אמרות") נשמר כסמל ההוצאה.
+בית המדרש הווירטואלי לכתבים גנוזים: ספרייה עברית של ספרים חיצוניים, חזיונות ומסורות קדומות שנשתמרו בלשונות שונות ובכתבי־יד. החותם היווני ΛΟΓΙΑ ("אמרות") נשמר כסמל האתר.
 
 - **אתר חי:** https://logos-alex.github.io/Source/
 - **מסמכי הכוונה:** `docs/PROJECT-MANIFEST.md`
@@ -25,7 +25,7 @@
 | **מעשי טימותיוס הקדוש**                 | לטינית                                | 5 פרקים                                                 |
 | **ספר אליהו**                           | עברית                                 | 3 פרקים                                                 |
 
-המספרים המלאים — פרקים, הערות, מילים, תצוגה מקבילית ומצבו של כל חיבור — נמצאים בדוח האוטומטי [`docs/content-status-he.md`](docs/content-status-he.md). הדוח נבדק ב־CI ואינו יכול להתיישן; כאן לא מופיעים מספרים שנכתבים ביד.
+המספרים המלאים — פרקים, הערות, מילים, תצוגה מקבילית ומצבו של כל חיבור — נמצאים בדוח האוטומטי [`docs/content-status-he.md`](docs/content-status-he.md). הדוח נוצר מן הקבצים עצמם באמצעות `npm run report:content`; יש לחדשו לאחר שינוי בפרקים או בהערות.
 
 ### חיבורים בקטלוג לפי שפת מקור
 
@@ -51,20 +51,20 @@ apoc-daniel-syriac, young-daniel-syriac, clementine-r1, clementine-r2, clementin
 
 ### תשתית טכנית מלאה
 
-- **מנוע אתר:** Eleventy 3.x (Nunjucks templates) — 17 בדיקות אימות אוטומטיות
+- **מנוע אתר:** Eleventy 3.x (Nunjucks templates) — 16 בדיקות אימות אוטומטיות
 - **קטלוג:** `src/_data/sources-catalog.json` עם 35 חיבורים, 8 שפות, 10 דמויות מקראיות (וחטיבת תלמידי ישוע), 9 עם `parallelLayout: true`
 - **תבניות Nunjucks:** `base.njk`, `text-page.njk`, `category-page.njk`, `content-page.njk`, `breadcrumbs.njk`, `disqus.njk`, `logo-mark.njk`
 - **עיצוב:** CSS מלא עם CSS variables — RTL, מצב כהה/בהיר, מערכת מרחבית, z-index scale מסודר, תמיכה ב-`prefers-reduced-motion`
-- **פונטים:** Self-hosted — Frank Ruhl Libre (300/400/700), Noto Serif Hebrew (300/400/700), EB Garamond (לוגו לטיני) — WOFF2 + TTF, עם `unicode-range` לחלוקת טעינה
+- **פונטים:** Self-hosted — Frank Ruhl Libre (300/400/700), Noto Serif Hebrew (300/400/700), EB Garamond (לוגו לטיני) — WOFF2, עם `unicode-range` לחלוקת טעינה
 - **חיפוש:** Pagefind (סטטי) — אינדקס נבנה אוטומטית ב-`npm run build`
-- **תגובות:** Disqus (lazy-loaded, opt-in)
-- **דפי תוכן:** about, license (CC0), privacy (GDPR), contact
+- **תגובות:** Disqus (lazy-loaded)
+- **דפי תוכן:** אודות וצור קשר
 - **נכסי מותג:** og-image, favicon (svg/ico/192/512), apple-touch-icon, manifest.json (PWA מלא)
 - **תכונות UX:** header-search, footer-nav מעוצב, back-to-top, font-controls (A-/A/A+/A++), RSS feed, reading-progress bar, reading-mode, parallel-toggle
 
 ### סקריפטים
 
-- **CI:** `npm run ci:verify` מריץ 17 בדיקות אימות (frontmatter, catalog, permalinks, built-links, placeholders, third-party-controls, ועוד)
+- **CI:** `npm run ci:verify` מריץ 16 בדיקות אימות (frontmatter, catalog, permalinks, built-links, placeholders, third-party-controls, ועוד)
 - **יצירת פרקים:** `npm run new:chapter -- <lang>/<book> <pageNumber> "<title>" <source> <figure> [version]`
 - **דוחות:** `npm run report:content` — דוח אוטומטי של מצב התוכן
 - **מודולים משותפים:** `scripts/_lib/` (walk.mjs, frontmatter.mjs, catalog.mjs) — לשימוש בסקריפטים חדשים
@@ -82,7 +82,7 @@ apoc-daniel-syriac, young-daniel-syriac, clementine-r1, clementine-r2, clementin
 3. צור `main.json` עם `{"version": "main"}`
 4. שנה `comingSoon: false` ב-`index.md` ובקטלוג, והוסף את החיבור למדף המתאים ב-`src/_data/bibleSections.json` (בדיקת ה־CI תעצור אם חיבור פעיל אינו על אף מדף)
 5. הרץ `npm run report:content` והוסף את הדוח המחודש לאותו קומיט
-6. הרץ `npm run ci:verify` — כל 17 הבדיקות חייבות לעבור לפני דחיפה
+6. הרץ `npm run ci:verify` — כל 16 הבדיקות חייבות לעבור לפני דחיפה
 
 ---
 
@@ -210,7 +210,6 @@ notes:
 - **חיפוש:** Pagefind (סטטי)
 - **פריסה:** GitHub Pages דרך GitHub Actions
 - **תגובות:** Disqus (lazy-loaded)
-- **רישיון:** CC0 1.0 (נחלת הכלל)
 
 ## הרצה מקומית
 
@@ -230,7 +229,7 @@ src/
 ├── assets/             # פונטים, CSS, JS, תמונות
 ├── texts/              # כתבים לפי שפת מקור (8 שפות, 30 חיבורים — 3 פעילים)
 ├── by-figure/          # כתבים לפי דמות (9 דמויות + חטיבת תלמידי ישוע)
-├── about.njk, license.njk, contact.njk, privacy.njk
+├── about.njk, contact.njk
 ├── index.njk           # דף הבית
 └── search.njk, updates.njk, sitemap.njk
 
@@ -247,7 +246,7 @@ lib/
 
 ## בדיקות איכות (CI)
 
-הפרויקט כולל 17 בדיקות אימות אוטומטיות. בגיטהאב הן רצות בכל PR ובכל דחיפה ל-`main`, וצעד שנכשל מפרסם את שורות השגיאה כהערה ציבורית. במחשב המקומי הן רצות לפני כל דחיפה וחוסמות אותה בכשל — אם מפעילים את מנגנון ה-pre-push (פעם אחת בכל מכונה: `git config core.hooksPath .githooks`):
+הפרויקט כולל 16 בדיקות אימות אוטומטיות. בגיטהאב הן רצות בכל PR ובכל דחיפה ל-`main`, וצעד שנכשל מפרסם את שורות השגיאה כהערה ציבורית. במחשב המקומי הן רצות לפני כל דחיפה וחוסמות אותה בכשל — אם מפעילים את מנגנון ה-pre-push (פעם אחת בכל מכונה: `git config core.hooksPath .githooks`):
 
 ```bash
 npm run ci:verify
@@ -265,10 +264,6 @@ npm run ci:verify
 - `verify-display-book-titles` — כותרות תצוגה עקביות
 
 הערה: ה-CI בודק **עקביות מבנית** בלבד. הוא אינו בודק נוכחות תוכן טקסטואלי — לכן placeholder עם `comingSoon: true` עובר. לדוח אמיתי של מצב התוכן, הרץ `npm run report:content`. נאמנות התרגום למקור אינה נבדקת ב-CI — היא נבדקת ביד לפי תקן הבית.
-
-## רישיון
-
-התכנים באתר מופצים בנחלת הכלל (**CC0 1.0**) — ניתן להשתמש, לצטט ולשנות בחופשיות.
 
 ## יצירת קשר
 
