@@ -28,15 +28,17 @@ description: "שתי איגרות ספרותיות מן המסורת הסורי�
 
 ### מסורת העדים והמהדורות
 
-W. Wright פרסם בשנת 1865 נוסח סורי של שתי האיגרות על פי **British Library, Add MS 14609**, עלים 120r–122r. אין זה העד היחיד הידוע: בקטלוגים נזכרים גם **Harvard, MS Syr. 99** ו־**Sinai Syriac 82**. קיימים גם פרסומים נוספים, ובהם מהדורת I. E. Rahmani משנת 1908 ותרגומו של M. R. James משנת 1897. היחס בין העדים והנוסחים טעון השוואה.
+הנוסח הסורי נדפס בידי W. Wright בשנת 1865 על פי כתב־היד **British Library, Add MS 14609**, עלים 120r–122r. בדפוס זה הטקסט הסורי נמצא בעמ׳ 19–24, והתרגום האנגלי בעמ׳ 12–17. אין זה העד היחיד: בין העדים הידועים מצויים גם **Harvard, Houghton Library, Syr. 99**, עלים 93v–96v; **Mount Sinai, Syriac 82**, עלים 15v–17r; כתבי־היד **Charfet, Fonds Patr. 79** ו־**Fonds Patr. 87**; וכן **Birmingham, Mingana Syr. 4**. עד נוסף, Charfet, Fonds Patr. 86, משמר את איגרת הורדוס בלבד.
+
+לצד מהדורת Wright יצאה מהדורת I. E. Rahmani בשנת 1908, כרך ב, עמ׳ 21; M. R. James פרסם תרגום אנגלי בשנת 1897, עמ׳ 71–75; ו־Alain Desreumaux פרסם בשנת 2016 מהדורה ותרגום צרפתי המבוססים על כמה מן העדים. היחס בין עדי הנוסח והבדלי הנוסח טעונים השוואה.
 
 ### מצב הפרסום
 
 התעתיק והתרגום העברי שהוצגו בעבר לא נבדקו שורה מול שורה מול כתב־היד, ובתרגום נותרו ניסוחים הדורשים תיקון. דף הקריאה הושהה עד לבדיקת הנוסח הסורי מול העדים והמהדורות ולעריכה מחודשת של העברית.
 
-
 ### מקורות
 
 - כתב־יד: London, British Library, Add MS 14609, fols. 120r–122r (המאה השישית או השביעית).
 - W. Wright, *Contributions to the Apocryphal Literature of the New Testament* (London: Williams & Norgate, 1865).
-- NASSCAL, *Epistles of Pilate and Herod*; British Library, Archives and Manuscripts Catalogue, Add MS 14609.
+- מהדורות: W. Wright, *Contributions to the Apocryphal Literature of the New Testament* (1865), עמ׳ 19–24; I. E. Rahmani, *Studia Syriaca*, כרך ב (1908), עמ׳ 21; Alain Desreumaux, מהדורה ותרגום צרפתי (2016), עמ׳ 629–634.
+- קטלוג העדים: NASSCAL, *Epistles of Pilate and Herod*; Syri.ac, *New Testament Apocrypha*; British Library, Archives and Manuscripts Catalogue, Add MS 14609.
