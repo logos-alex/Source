@@ -342,6 +342,13 @@
         {% include "breadcrumbs.njk" %}
     </header>
 
+    <aside class="site-status-notice" role="note" aria-labelledby="site-status-title">
+      <div class="site-status-notice__inner">
+        <strong id="site-status-title">לתשומת לב המעיינים</strong>
+        <p>המאגר מצוי עדיין בתהליך הקמה, עריכה ובדיקת מקורות. החיבורים, התרגומים והמבואות מתפרסמים בהדרגה, ובחלק מן הערכים נמשכת בדיקת עדי הנוסח, המקבילות והפרטים הביבליוגרפיים. משום כך ייתכנו טעויות, אי־דיוקים או פרטים חסרים; הנוסחים והתיאורים עשויים להתעדכן בעקבות המשך הבדיקה. החומר המוצג משקף את מצב העבודה הנוכחי, ולא מהדורה סופית ומוגמרת.</p>
+      </div>
+    </aside>
+
     <main id="main-content" role="main" tabindex="-1">
         {% block content %}
             {{ content | safe }}
