@@ -6,8 +6,8 @@ version: main
 source: aramaic
 figure: talmidei-yeshua
 pageNumber: 1
-draft: false
-comingSoon: false
+draft: true
+comingSoon: true
 permalink: /texts/aramaic/protevangelium-james-syriac/page-1/
 tags:
   - texts
@@ -17,6 +17,8 @@ description: "קטע סורי מן הבשורה על פי יעקב, הפרוטו
 ---
 
 ## שריד מן הבשורה על פי יעקב — פרקים יז–כה
+
+> **טיוטת עבודה — אינה נוסח מאומת.** התעתיק שלהלן משלב כתבים וסימנים שאינם מאפשרים להציגו כנוסח סורי נקי. גם התרגום העברי טרם נבדק שורה מול שורה מול המקור וכתב־היד; אין להסתמך עליו כנוסח סופי.
 
 ### מקור סורי — תעתיק כפי שנמסר
 
