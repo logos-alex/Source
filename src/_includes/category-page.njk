@@ -18,7 +18,8 @@
       </h1>
       {% if source or figure or manuscript %}
         {% set langEntry = languages[source] %}
-        {% set sourceHebrew = (langEntry.label if langEntry else source) %}
+        {% set sourceCatalogEntry = book | bookCatalogEntry %}
+        {% set sourceHebrew = (sourceCatalogEntry.sourceLabel if sourceCatalogEntry and sourceCatalogEntry.sourceLabel else (langEntry.label if langEntry else source)) %}
         {% set figureHebrew = figures[figure] or figure %}
         <p class="text-meta">
           {% if sourceHebrew %}<span class="text-meta__item"><span class="text-meta__label">מקור:</span> {{ sourceHebrew }}</span>{% endif %}
