@@ -638,6 +638,35 @@ nav#mainNav > a[aria-current="page"]::after {
   font-weight: 700;
 }
 
+/* ------------------------ Editorial Status ------------------------- */
+.site-status-notice {
+  max-width: var(--max-w-wide);
+  margin: var(--s-3) auto 0;
+  padding: var(--s-3) var(--s-5);
+  border: 1px solid var(--c-border-soft);
+  border-inline-start: 3px solid var(--c-accent);
+  border-radius: var(--r-md);
+  background: var(--c-surface-accent);
+  color: var(--c-text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+}
+
+.site-status-notice__inner {
+  max-width: var(--max-w-read);
+}
+
+.site-status-notice strong {
+  display: block;
+  margin-bottom: var(--s-1);
+  color: var(--c-accent-ink);
+  font-weight: 700;
+}
+
+.site-status-notice p {
+  margin: 0;
+}
+
 /* ------------------------------ Main ------------------------------- */
 main {
   display: block;
@@ -2238,6 +2267,7 @@ footer {
 
 /* --------------------------- Reading Mode -------------------------- */
 body.reading-mode header,
+body.reading-mode .site-status-notice,
 body.reading-mode footer,
 body.reading-mode .breadcrumbs,
 body.reading-mode .pagination,
@@ -2295,6 +2325,12 @@ body.reading-mode .reading-mode-toggle {
 
 /* --------------------------- Responsive ---------------------------- */
 @media (max-width: 880px) {
+  .site-status-notice {
+    margin: var(--s-2) var(--s-3) 0;
+    padding: var(--s-2) var(--s-3);
+    font-size: var(--fs-xs);
+  }
+
   .header-top {
     padding: var(--s-3) var(--s-4);
   }
@@ -2673,6 +2709,7 @@ body[data-font-scale="xl"] .version-parallel-panel__body {
 /* ----------------------------- Print ------------------------------- */
 @media print {
   header,
+  .site-status-notice,
   footer,
   .breadcrumbs,
   .pagination,
