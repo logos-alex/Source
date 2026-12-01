@@ -41,13 +41,73 @@ const SRCSET_RE = /srcset\s*=\s*"([^"]+)"/g;
 const META_URL_RE =
   /<meta[^>]+content\s*=\s*"((?:\/[^"]+"|https?:\/\/[^"]+))"/g;
 const JSONLD_URL_RE = /"(?:url|@id|image|logo|sameAs)"\s*:\s*"([^"]+)"/g;
+const HREF_FRAGMENT_RE = /href\s*=\s*"([^"]*#[^"]*)"/g;
+const ID_ATTR_RE = /\bid\s*=\s*(["'])(.*?)\1/g;
+const idCache = new Map();
 
 function looksLikeInternal(url) {
   return url.startsWith("/") || url.startsWith(sitePrefix);
 }
 
+
+function idsIn(file) {
+  if (idCache.has(file)) return idCache.get(file);
+  const html = readFileSync(file, "utf8");
+  const ids = new Set();
+  let match;
+  ID_ATTR_RE.lastIndex = 0;
+  while ((match = ID_ATTR_RE.exec(html))) ids.add(match[2]);
+  idCache.set(file, ids);
+  return ids;
+}
+
+function resolveHrefFile(url, currentFile) {
+  const pathPart = url.split("#")[0].split("?")[0];
+  if (!pathPart) return currentFile;
+  if (pathPart.startsWith("/")) return toFsPath(pathPart);
+
+  const relativePath = join(dirname(currentFile), pathPart);
+  if (existsSync(relativePath) && statSync(relativePath).isFile()) {
+    return relativePath;
+  }
+  const relativeIndex = join(relativePath, "index.html");
+  if (existsSync(relativeIndex)) return relativeIndex;
+  return null;
+}
+
+function checkHrefFragments(file, html) {
+  let match;
+  HREF_FRAGMENT_RE.lastIndex = 0;
+  while ((match = HREF_FRAGMENT_RE.exec(html))) {
+    const url = match[1];
+    if (
+      !url ||
+      /^(https?:)?\\/\\//.test(url) ||
+      /^(mailto:|tel:|javascript:|data:)/.test(url)
+    ) continue;
+
+    const hashIndex = url.indexOf("#");
+    const fragment = url.slice(hashIndex + 1).split("?")[0];
+    if (!fragment) continue;
+
+    const targetFile = resolveHrefFile(url, file);
+    if (!targetFile || !targetFile.endsWith(".html")) continue;
+    let decoded = fragment;
+    try { decoded = decodeURIComponent(fragment); } catch (_) { /* keep original */ }
+
+    if (!idsIn(targetFile).has(decoded)) {
+      errors.push(
+        `${file}: broken fragment '#${decoded}' in link '${url}' (target: ${targetFile})`,
+      );
+    }
+  }
+}
+
 function check(file) {
   const html = readFileSync(file, "utf8");
+
+  // 0. Local anchor fragments — check that the target id exists.
+  checkHrefFragments(file, html);
 
   // 1. Standard attributes (href, src, action, etc.)
   let m;
