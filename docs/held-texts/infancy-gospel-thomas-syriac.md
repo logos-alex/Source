@@ -1,3 +1,5 @@
+<!-- חומר עבודה ארכיוני: הועבר מחוץ לאתר עד לאימות התעתיק והתרגום. -->
+
 ---
 layout: text-page
 title: "ילדותו של אדוננו ישוע — הנוסח הסורי"
@@ -6,8 +8,8 @@ version: main
 source: aramaic
 figure: talmidei-yeshua
 pageNumber: 1
-draft: false
-comingSoon: false
+draft: true
+comingSoon: true
 permalink: /texts/aramaic/infancy-gospel-thomas-syriac/page-1/
 tags:
   - texts
@@ -17,6 +19,8 @@ description: "קטעים מן הנוסח הסורי של בשורת תומא ע�
 ---
 
 ## ילדותו של אדוננו ישוע — הנוסח הסורי
+
+> **טיוטת עבודה — אינה נוסח מאומת.** זהו תרגום של עד אחד וחלקי בלבד (Add. 14484). הוא טרם הושווה לעדים הסוריים הנוספים, ובפרט לנוסח המלא שב־Vat. Syr. 159 ולמהדורתו הדיפלומטית של Tony Burke.
 
 ### מקור סורי — תעתיק כפי שנמסר
 
