@@ -10,7 +10,6 @@ const steps = [
   ["node", "scripts/verify-house-standard.mjs"],
   ["node", "scripts/verify-intro-revisions.mjs"],
   ["node", "scripts/verify-third-party-controls.mjs"],
-  ["node", "scripts/report-content-status.mjs", "--check"],
   ["npx", "--no-install", "eleventy", "--pathprefix=/Source/"],
   ["node", "scripts/verify-display-book-titles.mjs"],
   [

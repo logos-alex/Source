@@ -8,7 +8,7 @@
     {% set clarity = thirdParty.clarity or {} %}
     {% set disqusConfig = thirdParty.disqus or {} %}
     {% set translate = thirdParty.translate or {} %}
-    {% set defaultDescription = "מסע אל הכתבים הגנוזים והאבודים של המסורת היהודית. תרגומים, ביאורים ועיון בטקסטים שנדחקו אל השוליים." %}
+    {% set defaultDescription = "תרגומים וביאורים של כתבים גנוזים, ספרים חיצוניים ומסורות קדומות שנשתמרו בלשונות שונות ובכתבי־יד." %}
     {% set pageDescription = description or defaultDescription %}
     {% set ogImageUrl = site.origin ~ site.pathPrefix ~ 'assets/og-image.png' %}
     {% set canonicalUrl = site.origin ~ site.pathPrefix %}
@@ -22,7 +22,7 @@
     {% if bEntry and bEntry.versions and version and bEntry.versions[version] and (bEntry.versions | length) > 1 %}
       {% set bName = bName + ", " + bEntry.versions[version].title %}
     {% endif %}
-    <title>{% if page.url == '/' %}אפוקריפה — בית המדרש לספרים חיצוניים{% elif bName and pageNumber and pageNumber != 0 %}{{ title }} — {{ bName }} | אפוקריפה{% else %}{{ title }} | אפוקריפה{% endif %}</title>
+    <title>{% if page.url == '/' %}אפוקריפה — בית המדרש הווירטואלי לכתבים גנוזים{% elif bName and pageNumber and pageNumber != 0 %}{{ title }} — {{ bName }} | אפוקריפה{% else %}{{ title }} | אפוקריפה{% endif %}</title>
 
     {# Pre-paint theme script — prevents flash-of-wrong-theme (FOUC) #}
     <script>
@@ -89,7 +89,7 @@
       {% set jsonLdType = "Article" %}
     {% endif %}
     <meta property="og:type" content="{{ ogType }}">
-    <meta property="og:title" content="{% if page.url == '/' %}אפוקריפה — בית המדרש לספרים חיצוניים{% else %}{{ title }} | אפוקריפה{% endif %}">
+    <meta property="og:title" content="{% if page.url == '/' %}אפוקריפה — בית המדרש הווירטואלי לכתבים גנוזים{% else %}{{ title }} | אפוקריפה{% endif %}">
     <meta property="og:description" content="{{ pageDescription }}">
     <meta property="og:url" content="{{ canonicalUrl }}">
     <meta property="og:site_name" content="אפוקריפה">
@@ -101,7 +101,7 @@
 
     <!-- Twitter/X Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{% if page.url == '/' %}אפוקריפה — בית המדרש לספרים חיצוניים{% else %}{{ title }} | אפוקריפה{% endif %}">
+    <meta name="twitter:title" content="{% if page.url == '/' %}אפוקריפה — בית המדרש הווירטואלי לכתבים גנוזים{% else %}{{ title }} | אפוקריפה{% endif %}">
     <meta name="twitter:description" content="{{ pageDescription }}">
     <meta name="twitter:url" content="{{ canonicalUrl }}">
     <meta name="twitter:image" content="{{ ogImageUrl }}">
@@ -170,7 +170,7 @@
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "אפוקריפה",
-      "alternateName": "בית המדרש לספרים חיצוניים",
+      "alternateName": "בית המדרש הווירטואלי לכתבים גנוזים",
       "url": "{{ site.origin }}{{ site.pathPrefix }}",
       "logo": "{{ site.origin }}{{ site.pathPrefix }}assets/favicon-512.png",
       "description": {{ defaultDescription | jsonify | safe }},
@@ -274,7 +274,7 @@
               <span class="site-brand__mark" aria-hidden="true">{% include "logo-mark.njk" %}</span>
               <span class="site-brand__text">
                 <span class="site-brand__name">אפוקריפה</span>
-                <span class="site-brand__tagline">בית המדרש לספרים חיצוניים</span>
+                <span class="site-brand__tagline">בית המדרש הווירטואלי לכתבים גנוזים</span>
               </span>
             </a>
 
@@ -355,7 +355,7 @@
           <span class="footer-brand__mark" aria-hidden="true">{% include "logo-mark.njk" %}</span>
           <div class="footer-brand__text">
             <span class="footer-brand__name">אפוקריפה</span>
-            <span class="footer-brand__tagline">בית המדרש לספרים חיצוניים</span>
+            <span class="footer-brand__tagline">בית המדרש הווירטואלי לכתבים גנוזים</span>
           </div>
         </div>
 
@@ -373,11 +373,9 @@
             </ul>
           </div>
           <div class="footer-nav__col">
-            <h2 class="footer-nav__heading">המיזם</h2>
+            <h2 class="footer-nav__heading">על האתר</h2>
             <ul>
               <li><a href="{{ '/about/' | url }}">אודות אפוקריפה</a></li>
-              <li><a href="{{ '/license/' | url }}">רישיון ושימוש</a></li>
-              <li><a href="{{ '/privacy/' | url }}">מדיניות פרטיות</a></li>
               <li><a href="{{ '/contact/' | url }}">צור קשר</a></li>
             </ul>
           </div>
@@ -402,13 +400,7 @@
         {% endif %}
 
         <div class="footer-meta">
-          <p>התכנים באתר מופצים בנחלת הכלל (<a href="{{ '/license/' | url }}">CC0 1.0</a>) — ניתן להשתמש, לצטט ולשנות בחופשיות.</p>
-          <p class="c-footer-meta">
-            &copy; אפוקריפה — 2025–{{ buildInfo.buildYear }} ·
-            <a href="{{ '/sitemap.xml' | url }}">Sitemap</a> ·
-            <a href="{{ '/robots.txt' | url }}">Robots</a> ·
-            <a href="{{ '/manifest.json' | url }}">Manifest</a>
-          </p>
+          <p class="c-footer-meta"><a href="{{ '/sitemap.xml' | url }}">מפת האתר</a></p>
         </div>
       </div>
     </footer>

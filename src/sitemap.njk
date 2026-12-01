@@ -39,18 +39,6 @@ eleventyExcludeFromCollections: true
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>{{ site.origin }}{{ '/license/' | url }}</loc>
-    <lastmod>{{ buildInfo.getGitLastModified('src/license.njk') or buildInfo.builtAtUTC }}</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>{{ site.origin }}{{ '/privacy/' | url }}</loc>
-    <lastmod>{{ buildInfo.getGitLastModified('src/privacy.njk') or buildInfo.builtAtUTC }}</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>{{ site.origin }}{{ '/contact/' | url }}</loc>
     <lastmod>{{ buildInfo.getGitLastModified('src/contact.njk') or buildInfo.builtAtUTC }}</lastmod>
     <changefreq>yearly</changefreq>

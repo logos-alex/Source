@@ -979,7 +979,7 @@ const safeStorage = {
 })();
 
 // =====================================================================
-// Third-party services (analytics, clarity, translate) — opt-in only
+// Third-party services: analytics and Clarity load on page start; translation is click-triggered.
 // =====================================================================
 window.__externalScriptRegistry = window.__externalScriptRegistry || new Set();
 

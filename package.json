@@ -1,5 +1,5 @@
 {
-  "name": "logia",
+  "name": "apocrypha",
   "version": "1.0.0",
   "description": "LOGIA — אוצר הכתבים הגנוזים. Hebrew digital archive of apocryphal and pseudepigraphical texts.",
   "private": true,
@@ -42,8 +42,7 @@
     "static-site",
     "archive"
   ],
-  "author": "LOGIA Project",
-  "license": "CC0-1.0",
+  "author": "אפוקריפה",
   "engines": {
     "node": ">=22"
   },
