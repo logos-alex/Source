@@ -6,8 +6,8 @@ version: main
 source: aramaic
 figure: talmidei-yeshua
 pageNumber: 1
-draft: false
-comingSoon: false
+draft: true
+comingSoon: true
 permalink: /texts/aramaic/letters-herod-pilate-syriac/page-1/
 tags:
   - texts
@@ -17,6 +17,8 @@ description: "שתי איגרות אפוקריפיות: הורדוס אל פיל
 ---
 
 ## איגרות הורדוס ופילטוס
+
+> **טיוטת עבודה — אינה נוסח מאומת.** התעתיק והתרגום לא הושוו שורה מול שורה לכתב־היד. יש לבדוק מחדש את נוסח Wright ואת היחס בינו לבין העדים והמהדורות הנוספים לפני שאפשר יהיה להציג תרגום עברי מהימן.
 
 ### מקור סורי — תעתיק כפי שנמסר
 
