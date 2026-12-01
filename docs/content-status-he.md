@@ -4,12 +4,12 @@
 
 | מדד | ערך |
 |---|---:|
-| סה"כ ספרים | 35 |
-| סה"כ פרקים | 170 |
+| סה"כ ספרים | 38 |
+| סה"כ פרקים | 173 |
 | סה"כ הערות שוליים | 120 |
-| סה"כ מילים (בערך) | 53,514 |
-| ספרים עם תצוגה מקבילית | 9 |
-| ספרים בהכנה (comingSoon) | 22 |
+| סה"כ מילים (בערך) | 59,131 |
+| ספרים עם תצוגה מקבילית | 12 |
+| ספרים בהכנה (comingSoon) | 25 |
 
 ## פירוט לפי ספר
 
@@ -32,13 +32,16 @@
 | clementos | geez | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
 | enoch-qumran-aramaic | aramaic | enoch | 0 | 0 | 0 |  | 0 |
 | glia-de-klemis | arabic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
+| infancy-gospel-thomas-syriac | aramaic | talmidei-yeshua | 1 | 0 | 2,063 | ✓ | 0 |
 | ketav-almagal | arabic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
 | ketav-almagal-nusach-b | arabic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
 | klalot-hashvatim | latin | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
+| letters-herod-pilate-syriac | aramaic | talmidei-yeshua | 1 | 0 | 1,803 | ✓ | 0 |
 | maale-yeshayahu | greek | isaiah | 7 | 5 | 2,256 |  | 0 |
 | maase-avraham-sara | arabic | abraham | 8 | 4 | 2,873 |  | 0 |
 | maase-yitzchak | arabic | yitzchak | 4 | 4 | 1,883 |  | 0 |
 | maasei-timotheos | latin | talmidei-yeshua | 5 | 0 | 786 |  | 0 |
+| protevangelium-james-syriac | aramaic | talmidei-yeshua | 1 | 0 | 1,751 | ✓ | 0 |
 | sefer-eliyahu | hebrew | eliyahu | 3 | 0 | 1,001 |  | 0 |
 | sefer-hanoch-a | greek | enoch | 0 | 0 | 0 |  | 0 |
 | sefer-zerubbabel | hebrew | zerubbabel | 0 | 0 | 0 |  | 0 |
