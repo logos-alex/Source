@@ -38,7 +38,9 @@
     },
     "parallelLayout": true,
     "figure": "daniel",
-    "comingSoon": false
+    "comingSoon": false,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "young-daniel-syriac",
@@ -53,17 +55,19 @@
     },
     "parallelLayout": true,
     "figure": "daniel",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "sefer-zerubbabel",
     "title": "ספרא דזרובבל — הנוסח הגדול המתוקן",
     "lang": "hebrew",
-    "description": "ספר זרובבל — הנוסח הגדול המתוקן. חיבור המיוחס לזרובבל בן שאלתיאל, המתאר את מלחמות הגאולה והופעת המשיח באחרית הימים. הועתק ללשון עברי מלשון ארמית.",
+    "description": "ספר זרובבל — הנוסח הגדול המתוקן. חיבור חזיוני עברי המיוחס לזרובבל בן שאלתיאל, המתאר את מלחמות הגאולה והופעת המשיח באחרית הימים.",
     "versions": {
       "main": {
         "title": "הנוסח הגדול המתוקן — מאוחד מארבעה עדי נוסח",
-        "description": "הנוסח הגדול המתוקן, המאחד את עדי הנוסח הידועים. הועתק ללשון עברי מלשון ארמית."
+        "description": "הנוסח הגדול המתוקן, המאחד ארבעה עדי נוסח של החיבור העברי."
       }
     },
     "figure": "zerubbabel",
@@ -95,7 +99,8 @@
       }
     },
     "figure": "talmidei-yeshua",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLabel": "ארמית או סורית"
   },
   {
     "id": "vision-enoch-righteous-armenian",
@@ -166,7 +171,9 @@
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "clementine-r2",
@@ -181,7 +188,9 @@
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "clementine-r3",
@@ -196,7 +205,9 @@
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "clementine-r4",
@@ -211,7 +222,9 @@
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "clementine-homilies",
@@ -226,7 +239,9 @@
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "apokalypsis-esdras",
@@ -284,7 +299,9 @@
     },
     "parallelLayout": true,
     "figure": "moshe",
-    "comingSoon": false
+    "comingSoon": false,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "sichat-moshe-arabic",
@@ -327,7 +344,9 @@
       }
     },
     "figure": "enoch",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "arc-Hebr",
+    "sourceLabel": "ארמית"
   },
   {
     "id": "chazon-daniel-aravi",
@@ -370,7 +389,9 @@
       }
     },
     "figure": "ezra",
-    "comingSoon": true
+    "comingSoon": true,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית"
   },
   {
     "id": "clementine-homilies-greek",
