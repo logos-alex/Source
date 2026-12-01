@@ -4,7 +4,13 @@
       "title": "חיצוניים לתורה",
       "subtitle": "חיבורים המיוחסים לאבות ולמשה — ראשית האמונה, ברית, חזיונות ומסורות אחרית הימים",
       "icon": "📜",
-      "figures": ["abraham", "yitzchak", "yaakov", "enoch", "moshe"],
+      "figures": [
+        "abraham",
+        "yitzchak",
+        "yaakov",
+        "enoch",
+        "moshe"
+      ],
       "books": [
         "apocalypse-abraham",
         "maase-avraham-sara",
@@ -22,14 +28,24 @@
       "title": "חיצוניים לנביאים",
       "subtitle": "חיבורים המיוחסים לנביאי ישראל — עליות שמים, מסירות נפש וחזיונות אחרית הימים",
       "icon": "🔥",
-      "figures": ["isaiah", "eliyahu"],
-      "books": ["maale-yeshayahu", "sefer-eliyahu"]
+      "figures": [
+        "isaiah",
+        "eliyahu"
+      ],
+      "books": [
+        "maale-yeshayahu",
+        "sefer-eliyahu"
+      ]
     },
     "ketuvim": {
       "title": "חיצוניים לכתובים",
       "subtitle": "חיבורים המיוחסים לדמויות הכתובים — דניאל, עזרא וזרובבל — חזיונות גאולה ואחרית הימים",
       "icon": "📖",
-      "figures": ["daniel", "ezra", "zerubbabel"],
+      "figures": [
+        "daniel",
+        "ezra",
+        "zerubbabel"
+      ],
       "books": [
         "apoc-daniel-syriac",
         "young-daniel-syriac",
@@ -46,7 +62,9 @@
       "title": "מתלמידי ישוע הנוצרי",
       "subtitle": "חיבורים מן המסורת הנוצרית הקדומה, ובכללן מסורות המיוחסות לקלמנס ותלמידים מוקדמים",
       "icon": "✝️",
-      "figures": ["talmidei-yeshua"],
+      "figures": [
+        "talmidei-yeshua"
+      ],
       "books": [
         "clementos",
         "tsavaat-yeshua",
@@ -61,7 +79,10 @@
         "ketav-almagal-nusach-b",
         "chazon-kifa-laklemis",
         "glia-de-klemis",
-        "klalot-hashvatim"
+        "klalot-hashvatim",
+        "protevangelium-james-syriac",
+        "infancy-gospel-thomas-syriac",
+        "letters-herod-pilate-syriac"
       ]
     }
   }
