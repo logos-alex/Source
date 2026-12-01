@@ -82,7 +82,7 @@ function checkHrefFragments(file, html) {
     const url = match[1];
     if (
       !url ||
-      /^(https?:)?\\/\\//.test(url) ||
+      /^(https?:)?\/\//.test(url) ||
       /^(mailto:|tel:|javascript:|data:)/.test(url)
     ) continue;
 
