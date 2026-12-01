@@ -178,7 +178,12 @@
       <h2 class="footnotes__heading">הערות וביאורים</h2>
       <ul>
         {% for note in notes %}
-          <li id="note-{{ loop.index }}">{{ note | renderMarkdownInline | safe }} <a href="#ref-{{ loop.index }}" class="note-backlink" aria-label="חזרה להערה {{ loop.index }}">↩</a></li>
+          <li id="note-{{ loop.index }}">
+            {{ note | renderMarkdownInline | safe }}
+            {% if content and content.includes("[" + loop.index + "]") %}
+              <a href="#ref-{{ loop.index }}" class="note-backlink" aria-label="חזרה למקום ההערה {{ loop.index }}">↩</a>
+            {% endif %}
+          </li>
         {% endfor %}
       </ul>
     </div>
