@@ -106,6 +106,19 @@ function checkHrefFragments(file, html) {
 function check(file) {
   const html = readFileSync(file, "utf8");
 
+  // A reading chapter with both a source heading and a Hebrew-translation
+  // heading must be rendered by the parallel source/translation component.
+  // This catches heading-level regressions after duplicate-title normalization.
+  if (html.includes("data-pagefind-body")) {
+    const hasSourceHeading =
+      /<h[2-4][^>]*>מקור (?:ארמי|סורי|יווני|ערבי|לטיני|סלאבי|ארמני|געז|עברי)<\/h[2-4]>/.test(html);
+    const hasTranslationHeading =
+      /<h[2-4][^>]*>תרגום עברי<\/h[2-4]>/.test(html);
+    if (hasSourceHeading && hasTranslationHeading && !html.includes("data-parallel-container")) {
+      errors.push(`${file}: מקור ותרגום עברי קיימים, אך לא נבנתה תצוגה מקבילה`);
+    }
+  }
+
   // 0. Local anchor fragments — check that the target id exists.
   checkHrefFragments(file, html);
 
