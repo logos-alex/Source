@@ -4,11 +4,11 @@
 
 | מדד | ערך |
 |---|---:|
-| סה"כ ספרים | 38 |
-| סה"כ פרקים | 170 |
-| סה"כ הערות שוליים | 120 |
-| סה"כ מילים (בערך) | 53,514 |
-| ספרים עם תצוגה מקבילית | 12 |
+| סה"כ ספרים | 42 |
+| סה"כ פרקים | 174 |
+| סה"כ הערות שוליים | 124 |
+| סה"כ מילים (בערך) | 60,314 |
+| ספרים עם תצוגה מקבילית | 16 |
 | ספרים בהכנה (comingSoon) | 25 |
 
 ## פירוט לפי ספר
@@ -32,6 +32,7 @@
 | clementos | geez | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
 | enoch-qumran-aramaic | aramaic | enoch | 0 | 0 | 0 |  | 0 |
 | glia-de-klemis | arabic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
+| gospel-twelve-apostles-syriac | aramaic | talmidei-yeshua | 1 | 1 | 3,181 | ✓ | 0 |
 | infancy-gospel-thomas-syriac | aramaic | talmidei-yeshua | 0 | 0 | 0 | ✓ | 0 |
 | ketav-almagal | arabic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
 | ketav-almagal-nusach-b | arabic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
@@ -42,6 +43,9 @@
 | maase-yitzchak | arabic | yitzchak | 4 | 4 | 1,883 |  | 0 |
 | maasei-timotheos | latin | talmidei-yeshua | 5 | 0 | 786 |  | 0 |
 | protevangelium-james-syriac | aramaic | talmidei-yeshua | 0 | 0 | 0 | ✓ | 0 |
+| revelation-james-syriac | aramaic | talmidei-yeshua | 1 | 0 | 493 | ✓ | 0 |
+| revelation-john-little-syriac | aramaic | talmidei-yeshua | 1 | 2 | 2,157 | ✓ | 0 |
+| revelation-simon-kepha-syriac | aramaic | talmidei-yeshua | 1 | 1 | 969 | ✓ | 0 |
 | sefer-eliyahu | hebrew | eliyahu | 3 | 0 | 1,001 |  | 0 |
 | sefer-hanoch-a | greek | enoch | 0 | 0 | 0 |  | 0 |
 | sefer-zerubbabel | hebrew | zerubbabel | 0 | 0 | 0 |  | 0 |
@@ -53,5 +57,4 @@
 | vision-daniel-armenian | armenian | daniel | 4 | 31 | 2,283 |  | 0 |
 | vision-enoch-righteous-armenian | armenian | enoch | 0 | 0 | 0 |  | 0 |
 | young-daniel-syriac | aramaic | daniel | 0 | 0 | 0 | ✓ | 0 |
-
 > הדוח נוצר אוטומטית על ידי `npm run report:content`.
