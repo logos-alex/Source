@@ -602,5 +602,73 @@
     },
     "figure": "eliyahu",
     "comingSoon": false
+  },
+  {
+    "id": "gospel-twelve-apostles-syriac",
+    "title": "בשורת שנים־עשר השליחים",
+    "lang": "aramaic",
+    "description": "הבשורה הסורית של שנים־עשר השליחים הקדושים: לידת ישוע, מעשיו, בחירת השליחים וירידת הרוח עליהם.",
+    "versions": {
+      "main": {
+        "title": "הנוסח הסורי",
+        "description": "המקור הסורי והתרגום העברי, על פי העד שבכתב־היד Harris 85."
+      }
+    },
+    "parallelLayout": true,
+    "figure": "talmidei-yeshua",
+    "comingSoon": false,
+    "sourceLang": "syc",
+    "sourceLabel": "סורית"
+  },
+  {
+    "id": "revelation-simon-kepha-syriac",
+    "title": "גילוי שמעון כיפא",
+    "lang": "aramaic",
+    "description": "חזון המיוחס לשמעון כיפא על הנהגת הכנסיות, אובדן האמונה ורדיפת הנאמנים.",
+    "versions": {
+      "main": {
+        "title": "הנוסח הסורי",
+        "description": "המקור הסורי והתרגום העברי, על פי העד שבכתב־היד Harris 85."
+      }
+    },
+    "parallelLayout": true,
+    "figure": "talmidei-yeshua",
+    "comingSoon": false,
+    "sourceLang": "syc",
+    "sourceLabel": "סורית"
+  },
+  {
+    "id": "revelation-james-syriac",
+    "title": "גילוי יעקב השליח",
+    "lang": "aramaic",
+    "description": "חזון המיוחס ליעקב השליח על המלכות העתידה ועל דברי הנבואה שנמסרו על עמו.",
+    "versions": {
+      "main": {
+        "title": "הנוסח הסורי",
+        "description": "המקור הסורי והתרגום העברי, על פי העד שבכתב־היד Harris 85."
+      }
+    },
+    "parallelLayout": true,
+    "figure": "talmidei-yeshua",
+    "comingSoon": false,
+    "sourceLang": "syc",
+    "sourceLabel": "סורית"
+  },
+  {
+    "id": "revelation-john-little-syriac",
+    "title": "גילוי יוחנן הקטן",
+    "lang": "aramaic",
+    "description": "חזון יוחנן בן זבדי על המלכויות, המלחמות והעתים האחרונות.",
+    "versions": {
+      "main": {
+        "title": "הנוסח הסורי",
+        "description": "המקור הסורי והתרגום העברי, על פי העד שבכתב־היד Harris 85."
+      }
+    },
+    "parallelLayout": true,
+    "figure": "talmidei-yeshua",
+    "comingSoon": false,
+    "sourceLang": "syc",
+    "sourceLabel": "סורית"
   }
 ]
