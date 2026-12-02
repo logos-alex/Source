@@ -46,35 +46,35 @@
     "id": "protevangelium-james-syriac",
     "title": "הבשורה על פי יעקב — השריד הסורי",
     "lang": "aramaic",
-    "description": "שריד סורי מן הבשורה על פי יעקב, על פי British Library Add. 14484; התעתיק והתרגום הועברו לבדיקה מחודשת לפני פרסום.",
+    "description": "שריד סורי מן הבשורה על פי יעקב, פרקים יז–כה: הדרך לבית לחם, לידת ישוע, ביקור המגושים וגזירת הורדוס.",
     "versions": {
       "main": {
-        "title": "שריד סורי — פרקים יז–כה",
-        "description": "דף הקריאה הושהה עד לאימות התעתיק הסורי והתרגום העברי."
+        "title": "השריד הסורי — פרקים יז–כה",
+        "description": "התרגום העברי מוצג לצד נוסח המקור הסורי כפי שנדפס אצל Wright."
       }
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true,
+    "comingSoon": false,
     "sourceLang": "syc",
-    "sourceLabel": "סורית (תעתיק)"
+    "sourceLabel": "סורית (נוסח הדפוס)"
   },
   {
     "id": "infancy-gospel-thomas-syriac",
     "title": "ילדותו של אדוננו ישוע — הנוסח הסורי",
     "lang": "aramaic",
-    "description": "המסורת הסורית של בשורת תומא על הילדות; הנוסח העברי יוכן מחדש לאחר השוואת העדים הסוריים, ובהם Add. 14484 ו־Vat. Syr. 159.",
+    "description": "שרידי בשורת תומא על הילדות בנוסח הסורי: פרקים ב–ט, יא–טז ויט; חלקים אחרים אינם מצויים בעד Add. 14484.",
     "versions": {
       "main": {
-        "title": "הנוסח הסורי — קטעים",
-        "description": "הקטע מ־Add. 14484 הושהה עד להשוואת העדים והכנת תרגום עברי בדוק."
+        "title": "הנוסח הסורי — שרידים",
+        "description": "התרגום העברי מוצג לצד נוסח המקור הסורי כפי שנדפס אצל Wright; החלקים החסרים בעד אינם מושלמים."
       }
     },
     "parallelLayout": true,
     "figure": "talmidei-yeshua",
-    "comingSoon": true,
+    "comingSoon": false,
     "sourceLang": "syc",
-    "sourceLabel": "סורית (תעתיק)"
+    "sourceLabel": "סורית (נוסח הדפוס)"
   },
   {
     "id": "letters-herod-pilate-syriac",
