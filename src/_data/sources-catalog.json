@@ -670,5 +670,39 @@
     "comingSoon": false,
     "sourceLang": "syc",
     "sourceLabel": "סורית"
+  },
+  {
+    "id": "maase-yona",
+    "title": "מעשה יונה",
+    "lang": "arabic",
+    "description": "מימר על יונה הנביא ותשובת אנשי נינוה מאת יעקב מסרוג, שנשתמר בנוסח ערבי בכתב־יד פריז. בריחת יונה, תפילתו, תשובת נינוה והמסע לירושלים. הובא ללשון עברית מן הערבית.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי",
+        "description": "הועתק ללשון עברי מלשון ערבית, על פי כתב־יד Paris, BnF, Arabe 74, דפים 51r–78v."
+      }
+    },
+    "figure": "yona",
+    "comingSoon": false,
+    "sources": [
+      "מימר יעקב מסרוג על יונה הנביא ותשובת אנשי נינוה — BnF Arabe 74"
+    ]
+  },
+  {
+    "id": "sipur-iyov",
+    "title": "סיפור איוב",
+    "lang": "arabic",
+    "description": "דרשת שבח על איוב הצדיק, שנשתמרה בערבית בכתב־יד פריז: עמידת איוב בניסיון, ההקבלה לאדם הראשון, צדקת הצדיק וחורבן בית המשתה.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי",
+        "description": "הועתק ללשון עברי מלשון ערבית, על פי כתב־יד Paris, BnF, Arabe 74, דפים 113r–120v."
+      }
+    },
+    "figure": "iyov",
+    "comingSoon": false,
+    "sources": [
+      "דרשת שבח על איוב — BnF Arabe 74"
+    ]
   }
 ]
