@@ -39,12 +39,13 @@
     },
     "ketuvim": {
       "title": "חיצוניים לכתובים",
-      "subtitle": "חיבורים המיוחסים לדמויות הכתובים — דניאל, עזרא וזרובבל — חזיונות גאולה ואחרית הימים",
+      "subtitle": "חיבורים המיוחסים לדמויות הכתובים ועוסקים בהן — דניאל, עזרא, שלמה וזרובבל — חזיונות, מעשים ומסורות אחרית הימים",
       "icon": "📖",
       "figures": [
         "daniel",
         "ezra",
-        "zerubbabel"
+        "zerubbabel",
+        "shlomo"
       ],
       "books": [
         "apoc-daniel-syriac",
@@ -55,7 +56,9 @@
         "chazon-ezra-sofer",
         "apokalypsis-esdras",
         "chazon-ezra-suri",
-        "sefer-zerubbabel"
+        "sefer-zerubbabel",
+        "sigilla-anuli-salomonis",
+        "maase-shlomo-binyan-hamikdash"
       ]
     },
     "talmidei-yeshua": {
