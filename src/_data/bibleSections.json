@@ -30,13 +30,11 @@
       "icon": "🔥",
       "figures": [
         "isaiah",
-        "eliyahu",
-        "yona"
+        "eliyahu"
       ],
       "books": [
         "maale-yeshayahu",
-        "sefer-eliyahu",
-        "maase-yona"
+        "sefer-eliyahu"
       ]
     },
     "ketuvim": {
@@ -46,8 +44,7 @@
       "figures": [
         "daniel",
         "ezra",
-        "zerubbabel",
-        "iyov"
+        "zerubbabel"
       ],
       "books": [
         "apoc-daniel-syriac",
@@ -58,8 +55,7 @@
         "chazon-ezra-sofer",
         "apokalypsis-esdras",
         "chazon-ezra-suri",
-        "sefer-zerubbabel",
-        "sipur-iyov"
+        "sefer-zerubbabel"
       ]
     },
     "talmidei-yeshua": {
@@ -84,13 +80,7 @@
         "chazon-kifa-laklemis",
         "glia-de-klemis",
         "klalot-hashvatim",
-        "protevangelium-james-syriac",
-        "infancy-gospel-thomas-syriac",
-        "letters-herod-pilate-syriac",
-        "gospel-twelve-apostles-syriac",
-        "revelation-simon-kepha-syriac",
-        "revelation-james-syriac",
-        "revelation-john-little-syriac"
+        "letters-herod-pilate-syriac"
       ]
     }
   }
