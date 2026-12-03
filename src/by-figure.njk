@@ -6,7 +6,7 @@ pagination:
 layout: base.njk
 permalink: "/by-figure/{{ figureKey }}/index.html"
 eleventyComputed:
-  title: "כתבים המיוחסים ל{{ figures[figureKey] or figureKey }}"
+  title: "כתבים הקשורים ב{{ figures[figureKey] or figureKey }}"
   description: "חיבורים חיצוניים המיוחסים ל{{ figures[figureKey] or figureKey }} — חזיונות, אפוקליפסות ומדרשים קדומים בתרגום עברי עם ביאורים."
 ---
 
@@ -14,7 +14,7 @@ eleventyComputed:
   <header class="text-header">
     <p class="text-header__eyebrow">דמות</p>
     <h1>{{ title }}</h1>
-    <p>הכתבים בעמוד זה מקובצים לפי הייחוס המסורתי לדמות המקראית. בחרו חיבור כדי לקרוא את ההקדמה והטקסט.</p>
+    <p>הכתבים בעמוד זה מקובצים לפי הקשרם לדמות: ייחוס מסורתי, מסורת הקשורה בשמה או סיפור העוסק בה. עצם הכללתו של חיבור כאן אינה מכריעה בשאלת מחברותו.</p>
   </header>
 
   {% set hasFigureItems = false %}
@@ -28,7 +28,7 @@ eleventyComputed:
             {% if item.data.rarity == "unpublished" %}<span class="book-card__badge book-card__badge--unpublished" title="פרסום ראשון מתוך כתב־יד — לא הודפס מעולם">פרסום ראשון</span>{% endif %}
             {% if item.data.comingSoon %}<span class="book-card__badge book-card__badge--coming-soon" title="החיבור בהכנה">בקרוב</span>{% endif %}
           </h2>
-          <p class="book-card__description">{{ item.data.description or "גילויים נסתרים ומסעות שמימיים המיוחסים לדמותו של " + figures[figureKey] }}</p>
+          <p class="book-card__description">{{ item.data.description or "חיבור הקשור בדמותו של " + figures[figureKey] }}</p>
           {% if item.data.source %}
             {% set langEntry = languages[item.data.source] %}
             {% set langLabel = (langEntry.label if langEntry else item.data.source) %}
