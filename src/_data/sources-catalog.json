@@ -568,5 +568,34 @@
     },
     "figure": "eliyahu",
     "comingSoon": false
+  },
+  {
+    "id": "sigilla-anuli-salomonis",
+    "title": "חותמות טבעתו של שלמה",
+    "lang": "greek",
+    "description": "עדויות ונוסחאות לחותם טבעתו של שלמה: מסורות PQ ו־HI, הוראות הכנת הטבעת בכתב־יד T, נוסחת VT, נוסח C וחילופי V/W. קטע מתוך מהדורת מק׳קאון משנת 1922.",
+    "versions": {
+      "main": {
+        "title": "תרגום עברי מן היוונית",
+        "description": "תרגום העדויות והאפראטוס הביקורתי; הנוסחאות המאגיות נשמרו בתעתיק, והשיבושים והחוסרים סומנו."
+      }
+    },
+    "figure": "shlomo",
+    "comingSoon": false
+  },
+  {
+    "id": "maase-shlomo-binyan-hamikdash",
+    "title": "מעשה שלמה ובניין המקדש",
+    "lang": "greek",
+    "description": "הנער, חותם הטבעת וכינוס השדים — סיפור יווני על שלמה ובניין המקדש, מכתב־יד D ממנזר דיוניסיו בהר אתוס.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי מכתב־יד D",
+        "description": "תרגום עברי של החיבור כפי שנדפס במהדורת מק׳קאון; חילופי נוסח, תיקוני מהדיר וקריאות מסופקות מובחנים מן הטקסט."
+      }
+    },
+    "figure": "shlomo",
+    "comingSoon": false,
+    "manuscript": "Mount Athos, Monē Dionysiou 132, fols. 367r–374v"
   }
 ]
