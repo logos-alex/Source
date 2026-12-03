@@ -152,7 +152,7 @@ eyebrow: "מאמרים ועיונים"
 
 ### מקורות ראשוניים ומהדורות
 
-- **צוואת איוב:** S. P. Brock (ed.), *Testamentum Iobi* (PVTG 2; Leiden: Brill, 1967); תרגום אנגלי: R. P. Spittler, בתוך *Old Testament Pseudepigrapha*, כרך I (1983), עמ׳ 829–868; תרגום עברי: א׳ כהנא, ״דברי איוב״, בתוך *הספרים החיצונים*.
+- **צוואת איוב:** S. P. Brock and J.-C. Picard (eds.), *Testamentum Iobi. Apocalypsis Baruchi graece* (PVTG 2; Leiden: Brill, 1967); תרגום אנגלי: R. P. Spittler, בתוך *Old Testament Pseudepigrapha*, כרך I (1983), עמ׳ 829–868; תרגום עברי: א׳ כהנא, ״דברי איוב״, בתוך *הספרים החיצונים*.
 - **יוחנן כריסוסטומוס:** *Ad populum Antiochenum* (בייחוד דרשות א׳ וה׳, PG 49); *Three Homilies Concerning the Power of Demons*, דרשה ג׳; *Homily 28 on First Corinthians*.
 - **פסאודו־כריסוסטומוס:** ארבע הדרשות על איוב, CPG 4564; BHG 939d–g; PG 56.563–582.
 - **צוואות שלושת האבות:** *Testament of Abraham* (E. P. Sanders, בתוך OTP I, עמ׳ 871–902); הנוסחים הקופטיים של צוואות אברהם, יצחק ויעקב, Vaticanus Copticus 61; G. H. Box, *The Testament of Abraham* (London, 1927), ובנספח תרגומי ס׳ גסלי.
