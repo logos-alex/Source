@@ -597,5 +597,21 @@
     "figure": "shlomo",
     "comingSoon": false,
     "manuscript": "Mount Athos, Monē Dionysiou 132, fols. 367r–374v"
+  },
+  {
+    "id": "shivhei-iyov",
+    "title": "שבחי איוב",
+    "lang": "arabic",
+    "description": "מימר ערבי בשבח איוב, המיוחס בכתב־היד ליוחנן כריסוסטומוס: משל כלי הבושם, השוואה לאדם הראשון, מעשי חסדיו של איוב, המאבק בשטן ואובדן בניו. תרגום עברי על פי כתב־יד פריז BnF Arabe 74.",
+    "rarity": "unpublished",
+    "manuscript": "Paris, BnF, Arabe 74",
+    "versions": {
+      "main": {
+        "title": "תרגום עברי מכתב־יד BnF Arabe 74",
+        "description": "תרגום עברי של המימר הערבי; העדות המסוימת שבכתב־היד מובאת כאן בפרסום ראשון. סימוני העלים הושמטו מגוף הטקסט."
+      }
+    },
+    "figure": "job",
+    "comingSoon": false
   }
 ]

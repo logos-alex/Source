@@ -39,15 +39,17 @@
     },
     "ketuvim": {
       "title": "חיצוניים לכתובים",
-      "subtitle": "חיבורים המיוחסים לדמויות הכתובים ועוסקים בהן — דניאל, עזרא, שלמה וזרובבל — חזיונות, מעשים ומסורות אחרית הימים",
+      "subtitle": "חיבורים המיוחסים לדמויות הכתובים ועוסקים בהן — איוב, דניאל, עזרא, שלמה וזרובבל — חזיונות, מעשים ומסורות אחרית הימים",
       "icon": "📖",
       "figures": [
+        "job",
         "daniel",
         "ezra",
         "zerubbabel",
         "shlomo"
       ],
       "books": [
+        "shivhei-iyov",
         "apoc-daniel-syriac",
         "young-daniel-syriac",
         "vision-daniel-armenian",
