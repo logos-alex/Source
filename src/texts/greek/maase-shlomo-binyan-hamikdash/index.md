@@ -24,7 +24,7 @@ description: "הנער, חותם הטבעת וכינוס השדים — סיפו
 
 ### פרקי החיבור
 
-1. [חכמת שלמה — דוד, נתן ובת שבע]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-1/' | url }})
+1. [ראשית תולדות שלמה — דוד, נתן ובת שבע]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-1/' | url }})
 2. [הנער וחותם הטבעת]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-2/' | url }})
 3. [שלמה והשדים — חקירת אורניאס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-3/' | url }})
 4. [ידיעתם המוקדמת של השדים — מריבת האב והבן]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-4/' | url }})
