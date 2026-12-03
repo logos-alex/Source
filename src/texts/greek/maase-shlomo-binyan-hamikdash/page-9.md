@@ -6,6 +6,7 @@ book: maase-shlomo-binyan-hamikdash
 source: greek
 figure: shlomo
 pageNumber: 9
+appendix: true
 version: main
 draft: false
 comingSoon: false
