@@ -1,3 +1,18 @@
+---
+layout: category-page.njk
+title: "מעשה שלמה ובניין המקדש"
+book: maase-shlomo-binyan-hamikdash
+version: main
+source: greek
+figure: shlomo
+pageNumber: 0
+draft: false
+comingSoon: false
+manuscript: "Mount Athos, Monē Dionysiou 132, fols. 367r–374v"
+tags: [greek, shlomo, texts]
+permalink: /texts/greek/maase-shlomo-binyan-hamikdash/
+description: "הנער, חותם הטבעת וכינוס השדים — סיפור יווני על שלמה ובניין המקדש, מכתב־יד D ממנזר דיוניסיו בהר אתוס."
+---
 **מעשה שלמה ובניין המקדש** הוא סיפור אגדי על שלמה המלך, על בניין בית ה׳ ועל כוחו של המלך להכניע את הרוחות ולרתום אותן למלאכת הבית. במרכזו עומדים חותם שנמסר לשלמה מן השמים, נער אחד ממשרתיו, כינוס השדים, ידיעתם על סדרי העולם ומפגשו של המלך עם כוחות המבקשים להביא חורבן.
 
 ### מסורת שלמה והמקבילות היהודיות
