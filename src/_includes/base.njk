@@ -335,6 +335,7 @@
                     {% endfor %}
                 </div>
             </div>
+            <a href="{{ '/articles/' | url }}" {% if page.url == "/articles/" or page.url == "/articles/homiletic-ark/" %}aria-current="page"{% endif %}>מאמרים</a>
             <a href="{{ '/about/' | url }}" {% if page.url == "/about/" %}aria-current="page"{% endif %}>אודות</a>
             <a href="{{ '/contact/' | url }}" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>צור קשר</a>
             <a href="{{ '/search/' | url }}" class="mobile-search-link" {% if page.url == "/search/" %}aria-current="page"{% endif %}>חיפוש באוצר</a>
@@ -374,6 +375,7 @@
               {% for sectionKey in bibleSectionOrder %}
               <li><a href="{{ ('/texts/#' + sectionKey) | url }}">{{ bibleSections.sections[sectionKey].title }}</a></li>
               {% endfor %}
+              <li><a href="{{ '/articles/' | url }}">מאמרים ועיונים</a></li>
               <li><a href="{{ '/search/' | url }}">חיפוש באוצר</a></li>
               <li><a href="{{ '/updates/' | url }}">מה חדש</a></li>
               <li><a href="{{ '/updates/feed.xml' | url }}">פיד RSS</a></li>
