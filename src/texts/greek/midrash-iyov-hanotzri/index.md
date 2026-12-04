@@ -43,6 +43,7 @@ description: "עיבוד עברי של שלוש דרשות יווניות רצו
 ### יחידות הקריאה
 
 ### דרשה II — איוב בארץ עוץ ומידותיו
+1. [חלק א׳ — ארץ עוץ וייחוס איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-1/' | url }})
 2. [חלק ב׳ — תום, צדקה ויראת האל]({{ '/texts/greek/midrash-iyov-hanotzri/page-2/' | url }})
 3. [חלק ג׳ — עושרו של איוב ומעשי החסד]({{ '/texts/greek/midrash-iyov-hanotzri/page-3/' | url }})
 
