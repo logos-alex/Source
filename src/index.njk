@@ -179,7 +179,7 @@ bodyClass: home-page
           </div>
         </section>
         <section class="home-navigation__group">
-          <h3>לפי שפת המקור</h3>
+          <h3>לפי לשון הכתבים</h3>
           <div class="home-language-list">
             {% for langSlug, langEntry in languages %}
               <a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a>
