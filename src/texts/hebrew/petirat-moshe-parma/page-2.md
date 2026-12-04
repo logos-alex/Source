@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרשה ב — הוויכוח עם האל ובקשת הכניסה לארץ"
+title: "יחידה ב — הוויכוח עם האל ובקשת הכניסה לארץ"
 description: "טענות הקב״ה למשה, בקשתו לעבור את הירדן וראיית הארץ."
 book: petirat-moshe-parma
 source: hebrew
