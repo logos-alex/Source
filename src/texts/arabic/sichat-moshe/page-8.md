@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 8 — חזון ההר והחתימה"
+title: "פרק ח׳ — חזון ההר והחתימה"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
