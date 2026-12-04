@@ -31,8 +31,7 @@ description: "מדרש שבח עצמאי המציב את משה רבנו מעל 
 ### פרקי החיבור
 
 1. [משה מול אדם והאבות]({{ '/texts/hebrew/maalat-moshe/page-1/' | url }})
-2. [משה וששת ימי בראשית]({{ '/texts/hebrew/maalat-moshe/page-2/' | url }})
-3. [דורו של משה והדורות הראשונים]({{ '/texts/hebrew/maalat-moshe/page-3/' | url }})
+2. [משה וששת ימי בראשית ודורו של משה]({{ '/texts/hebrew/maalat-moshe/page-2/' | url }})
 
 ### המאמר על החיבורים החיצוניים בספרות העברית
 
