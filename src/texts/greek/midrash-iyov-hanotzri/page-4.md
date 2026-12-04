@@ -13,7 +13,7 @@ tags:
   - greek
   - job
   - texts
-permalink: /texts/greek/midrash-iyov-hanotzri/page-5/
+permalink: /texts/greek/midrash-iyov-hanotzri/page-4/
 ---
 
 **המשך דרשה III**
