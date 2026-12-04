@@ -1,11 +1,11 @@
 ---
 layout: text-page
-title: "דרשה II — תום, צדקה ויראת האל (חלק ב׳)"
-description: "מידות איוב: תום, צדקה, אמת, יראת האל והתרחקות מן הרע."
+title: "חלק ב׳ — תום, צדקה ויראת האל"
+description: "מידות איוב, יראתו, שלמותו ומעשיו."
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: 2
+pageNumber: "2"
 version: main
 draft: false
 comingSoon: false
