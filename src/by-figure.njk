@@ -6,15 +6,17 @@ pagination:
 layout: base.njk
 permalink: "/by-figure/{{ figureKey }}/index.html"
 eleventyComputed:
-  title: "כתבים הקשורים ב{{ figures[figureKey] or figureKey }}"
-  description: "חיבורים חיצוניים המיוחסים ל{{ figures[figureKey] or figureKey }} — חזיונות, אפוקליפסות ומדרשים קדומים בתרגום עברי עם ביאורים."
+  title: "חיבורים ומסורות — {{ figures[figureKey] or figureKey }}"
+  description: "חיבורים ומסורות הקשורים ב{{ figures[figureKey] or figureKey }} — לפי המקורות, הלשונות והצורות הספרותיות שבהם נשתמרו."
 ---
 
 <div class="text-main category-listing">
+  {% set profile = figureProfiles[figureKey] %}
   <header class="text-header">
-    <p class="text-header__eyebrow">דמות</p>
-    <h1>{{ title }}</h1>
-    <p>הכתבים בעמוד זה מקובצים לפי הקשרם לדמות: ייחוס מסורתי, מסורת הקשורה בשמה או סיפור העוסק בה. עצם הכללתו של חיבור כאן אינה מכריעה בשאלת מחברותו.</p>
+    <p class="text-header__eyebrow">דמויות וייחוסים</p>
+    <h1>{{ figures[figureKey] or figureKey }}</h1>
+    {% if profile and profile.intro %}<p>{{ profile.intro }}</p>{% endif %}
+    {% if profile and profile.connections %}<p>{{ profile.connections }}</p>{% endif %}
   </header>
 
   {% set hasFigureItems = false %}
