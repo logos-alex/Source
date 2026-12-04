@@ -68,10 +68,10 @@ description: "חזון דניאל השביעי — חזון אחרית־הימי
 
 ### פרקי החיבור
 
-1. [פרק א — פסוקים 1–7: גבריאל בא אל דניאל, ארבע־עשרה הערים]({{ '/texts/armenian/vision-daniel-armenian/page-1/' | url }})
-2. [פרק ב — פסוקים 8–14: סימני המלכויות והרעב]({{ '/texts/armenian/vision-daniel-armenian/page-2/' | url }})
-3. [פרק ג — פסוקים 15–21: המתנגד בירושלים]({{ '/texts/armenian/vision-daniel-armenian/page-3/' | url }})
-4. [פרק ד — פסוקים 22–28: הביאה השנייה והמשפט]({{ '/texts/armenian/vision-daniel-armenian/page-4/' | url }})
+1. [פרק א׳ — פסוקים א׳–ז׳: גבריאל בא אל דניאל, ארבע־עשרה הערים]({{ '/texts/armenian/vision-daniel-armenian/page-1/' | url }})
+2. [פרק ב׳ — פסוקים ח׳–י״ד: סימני המלכויות והרעב]({{ '/texts/armenian/vision-daniel-armenian/page-2/' | url }})
+3. [פרק ג׳ — פסוקים ט״ו–כ״א: המתנגד בירושלים]({{ '/texts/armenian/vision-daniel-armenian/page-3/' | url }})
+4. [פרק ד׳ — פסוקים כ״ב–כ״ח: הביאה השנייה והמשפט]({{ '/texts/armenian/vision-daniel-armenian/page-4/' | url }})
 
 [התחל קריאה ←]({{ '/texts/armenian/vision-daniel-armenian/page-1/' | url }})
 
