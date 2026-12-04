@@ -6,6 +6,7 @@ book: tsavaat-moshe
 source: latin
 figure: moshe
 pageNumber: 6
+appendix: true
 version: main
 draft: false
 comingSoon: false
