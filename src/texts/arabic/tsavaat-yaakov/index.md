@@ -71,8 +71,8 @@ description: 'דברי החסד והציווי שמסר יעקב אבינו לב
 
 ### מסגרת המימר — אפילוג וחתימה
 
-6. [אפילוג — קול המספר לאחר מיתת יעקב]({{ '/texts/arabic/tsavaat-yaakov/page-6/' | url }})
-7. [חתימת המימר — דברי מוסר וברכה לקהל]({{ '/texts/arabic/tsavaat-yaakov/page-7/' | url }})
+6. [אפילוג — קול המספר, מוסר והברכה]({{ '/texts/arabic/tsavaat-yaakov/page-6/' | url }})
+7. [חותם המימר — המוסר לבנים והברכה האחרונה]({{ '/texts/arabic/tsavaat-yaakov/page-7/' | url }})
 
 ### נספח — מסגרת המימר הכללית
 
