@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 6 — הבריאה הקדומה וסוד המלאכים"
+title: "פרק ו׳ — הבריאה הקדומה וסוד המלאכים"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
