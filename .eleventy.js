@@ -387,10 +387,18 @@ module.exports = function (eleventyConfig) {
         .filter((item) => !item.data?.draft)
         .filter((item) => !item.data?.appendix)
         .filter((item) => matches(item))
-        .map((item) => ({
-          item,
-          pageNumber: getPageNumber(item, { prefix, book }),
-        }))
+        .map((item) => {
+          const pageNumber = getPageNumber(item, { prefix, book });
+          const explicitReadingOrder = Number(item.data?.readingOrder);
+          return {
+            item,
+            pageNumber,
+            sortOrder:
+              Number.isInteger(explicitReadingOrder) && explicitReadingOrder > 0
+                ? explicitReadingOrder
+                : pageNumber,
+          };
+        })
         .filter(({ pageNumber, item }) => {
           // Warn about items that look like book chapters but have no resolvable pageNumber.
           if (pageNumber === null) {
@@ -408,8 +416,8 @@ module.exports = function (eleventyConfig) {
         })
         .filter(({ pageNumber }) => (includeIndex ? true : pageNumber > 0))
         .sort((a, b) => {
-          const ap = a.pageNumber;
-          const bp = b.pageNumber;
+          const ap = a.sortOrder;
+          const bp = b.sortOrder;
           if (ap !== bp) return ap - bp;
           return (a.item.url || "").localeCompare(b.item.url || "");
         })
