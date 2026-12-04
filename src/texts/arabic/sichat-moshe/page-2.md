@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 2 — שאלות על אומת מוחמד"
+title: "פרק ב׳ — שאלות על אומת מוחמד"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
