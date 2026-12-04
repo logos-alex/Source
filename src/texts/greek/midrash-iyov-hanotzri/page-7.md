@@ -13,7 +13,7 @@ tags:
   - greek
   - job
   - texts
-permalink: /texts/greek/midrash-iyov-hanotzri/page-9/
+permalink: /texts/greek/midrash-iyov-hanotzri/page-7/
 ---
 
 ובאו שלושת רעיו — אליפז, צופר ובלדד, שלושה מלכים אל מלך אחד (שהיה כמלך בין
