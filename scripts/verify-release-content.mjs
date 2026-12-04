@@ -239,7 +239,7 @@ try {
   }
   expectIncludes(
     home,
-    'href="' + withSitePrefix("/texts/") + "#catalog-traditions"',
+    'href="' + withSitePrefix("/texts/") + '#catalog-traditions',
     "full small-apocrypha shelf link",
     homeFile,
     failures,
