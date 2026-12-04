@@ -55,11 +55,16 @@ description: 'תולדות טימותיוס, תלמידו של פאולוס וה
 
 ### פרקי החיבור
 
-1. [פתיחה — ברכת פוליקרטס ופתיחת הדברים]({{ '/texts/latin/maasei-timotheos/page-1/' | url }})
-2. [תולדת טימותיוס ושליחותו]({{ '/texts/latin/maasei-timotheos/page-2/' | url }})
-3. [טימותיוס ויוחנן התיאולוג · סדר חיבור הבשורות]({{ '/texts/latin/maasei-timotheos/page-3/' | url }})
-4. [חג הקטגוגיאות ומסירות־נפשו]({{ '/texts/latin/maasei-timotheos/page-4/' | url }})
-5. [תאריך מסירות־הנפש וחתימה]({{ '/texts/latin/maasei-timotheos/page-5/' | url }})
+הנוסח הלטיני מחולק לשמונה יחידות ממוספרות; כאן נשמרת חלוקה זו, פרק כנגד פרק.
+
+1. [פרק א — פתיחה: ברכת פוליקרטס]({{ '/texts/latin/maasei-timotheos/page-1/' | url }})
+2. [פרק ב — המסגרת והחובה להעלות את מעשי טימותיוס על הכתב]({{ '/texts/latin/maasei-timotheos/page-2/' | url }})
+3. [פרק ג — תולדת טימותיוס ושליחותו]({{ '/texts/latin/maasei-timotheos/page-3/' | url }})
+4. [פרק ד — טימותיוס ויוחנן התיאולוג וסידור הבשורות]({{ '/texts/latin/maasei-timotheos/page-4/' | url }})
+5. [פרק ה — חג הקטגוגיאות באפסוס]({{ '/texts/latin/maasei-timotheos/page-5/' | url }})
+6. [פרק ו — תוכחת טימותיוס ומסירות נפשו]({{ '/texts/latin/maasei-timotheos/page-6/' | url }})
+7. [פרק ז — שובו של יוחנן לאפסוס וראשות הכנסייה]({{ '/texts/latin/maasei-timotheos/page-7/' | url }})
+8. [פרק ח — תאריך מסירות הנפש וחתימת החיבור]({{ '/texts/latin/maasei-timotheos/page-8/' | url }})
 
 ### מקורות
 
