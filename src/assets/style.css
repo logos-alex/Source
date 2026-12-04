@@ -4963,9 +4963,7 @@ html[data-theme="dark"] #disqus_thread iframe {
 }
 .home-page .home-figure-grid a > span {
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
 }
 .home-page .home-figure-grid small {
   flex: 0 0 auto;
