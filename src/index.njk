@@ -78,7 +78,7 @@ bodyClass: home-page
         {% for featuredId in featuredWorks %}
           {% for item in collections.texts %}
             {% if item.data.book == featuredId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
-              <li><a href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></li>
+              <li data-home-featured="{{ featuredId }}"><a href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></li>
             {% endif %}
           {% endfor %}
         {% endfor %}
@@ -101,7 +101,7 @@ bodyClass: home-page
         {% for smallId in smallApocrypha %}
           {% for item in collections.texts %}
             {% if item.data.book == smallId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
-              <li><a href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></li>
+              <li data-home-small-apocrypha="{{ smallId }}"><a href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></li>
             {% endif %}
           {% endfor %}
         {% endfor %}
