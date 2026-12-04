@@ -4,7 +4,7 @@ pagination:
   size: 1
   alias: sectionKey
 layout: base.njk
-permalink: "/by-figure/{{ sectionKey }}/index.html"
+permalink: "/by-section/{{ sectionKey }}/index.html"
 eleventyComputed:
   title: "{{ bibleSections.sections[sectionKey].title }}"
   description: "{{ bibleSections.sections[sectionKey].subtitle }}, בתרגום עברי ומתוך לשון המקור, עם ביאורים והערות."
@@ -67,7 +67,7 @@ eleventyComputed:
     <div class="bible-sections-nav__sections">
       {% for otherKey in bibleSectionOrder %}
         {% if otherKey != sectionKey %}
-          <a href="{{ ('/texts/#' + otherKey) | url }}" class="bible-sections-nav__link">{{ bibleSections.sections[otherKey].title }}</a>
+          <a href="{{ ('/by-section/' + otherKey + '/') | url }}" class="bible-sections-nav__link">{{ bibleSections.sections[otherKey].title }}</a>
         {% endif %}
       {% endfor %}
     </div>
