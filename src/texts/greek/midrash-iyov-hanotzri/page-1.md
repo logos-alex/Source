@@ -5,7 +5,7 @@ description: "פתיחת החיבור, ארץ עוץ, ייחוס איוב ומי
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: "1"
+pageNumber: 1
 version: main
 draft: false
 comingSoon: false
