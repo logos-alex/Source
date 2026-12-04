@@ -49,7 +49,9 @@ function checkFile(file, base) {
   // so duplicate page numbers across versions are not flagged as duplicates.
   const key = `${book}__${version}__${dirname(file)}`;
   if (!books.has(key)) books.set(key, { book, version, pages: [] });
-  books.get(key).pages.push({ n, file });
+  const explicitReadingOrder = readValue(fm, "readingOrder");
+  const readingOrder = explicitReadingOrder ? Number(explicitReadingOrder) : n;
+  books.get(key).pages.push({ n, readingOrder, file });
 }
 
 walk(ROOT);
@@ -70,6 +72,30 @@ for (const [key, { book, version, pages }] of books.entries()) {
     if (!seen.has(expected)) {
       errors.push(
         `${book} (version=${version}): missing pageNumber ${expected}`,
+      );
+    }
+  }
+  const orderSeen = new Map();
+  for (const page of pages) {
+    if (!Number.isInteger(page.readingOrder) || page.readingOrder <= 0) {
+      errors.push(
+        `${book} (version=${version}): invalid readingOrder ${page.readingOrder} (${page.file})`,
+      );
+      continue;
+    }
+    if (orderSeen.has(page.readingOrder)) {
+      errors.push(
+        `${book} (version=${version}): duplicate readingOrder ${page.readingOrder} (${orderSeen.get(page.readingOrder)} and ${page.file})`,
+      );
+    } else {
+      orderSeen.set(page.readingOrder, page.file);
+    }
+  }
+
+  for (let expected = 1; expected <= pages.length; expected++) {
+    if (!orderSeen.has(expected)) {
+      errors.push(
+        `${book} (version=${version}): missing readingOrder ${expected}`,
       );
     }
   }
