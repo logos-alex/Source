@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "חלק ד — מות יצחק והסיום"
+title: "חלק ד — מות יצחק וחתימת המימר"
 book: tsavaat-yitzchak
 version: main
 source: arabic
