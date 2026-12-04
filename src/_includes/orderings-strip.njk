@@ -3,7 +3,7 @@
   <h2 class="library-alt__title">מיונים נוספים</h2>
   <div class="library-alt__row">
     <div class="library-alt__group">
-      <h3>לפי שפת מקור</h3>
+      <h3>לפי לשון הכתבים</h3>
       <p class="lang-strip">
         {% for langSlug, langEntry in languages %}
         <a href="{{ ('/texts/' + langSlug + '/') | url }}" class="lang-strip__link">{{ langEntry.label }}</a>{% if not loop.last %}<span class="lang-strip__sep" aria-hidden="true">·</span>{% endif %}
