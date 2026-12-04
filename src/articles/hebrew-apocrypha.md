@@ -127,6 +127,7 @@ eyebrow: "מאמרים ועיונים"
 ### מחקר
 
 - Hillel I. Newman, “Dating Sefer Zerubavel: Dehistoricizing and Rehistoricizing a Jewish Apocalypse of Late Antiquity,” *Adamantius* 19 (2013), pp. 324–336.
+- Menahem Ben-Sasson, “The Vision of Daniel from the St. Petersburg Genizah,” *Harvard Theological Review* 115, no. 3 (2022), pp. 331–362, [DOI: 10.1017/S0017816022000220](https://doi.org/10.1017/S0017816022000220).
 - Eli Yassif, “Traces of Folk Traditions of the Second Temple Period in Rabbinic Literature,” *Journal of Jewish Studies* 39, no. 2 (1988), pp. 212–233.
 - Aaron Koller, [“A More Religious Megillah: The Jewish-Greek Version of Esther”](https://www.thetorah.com/article/a-more-religious-megillah-the-jewish-greek-version-of-esther), *TheTorah.com* (2014).
 - Ra‘anan Boustan and Patrick G. McCullough, “Apocalyptic Literature and the Study of Early Jewish Mysticism,” בתוך: *The Oxford Handbook of Apocalyptic Literature*.
