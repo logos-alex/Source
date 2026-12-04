@@ -199,25 +199,29 @@ try {
   failures.count += 1;
 }
 
-// דף הבית הוא שער עריכתי: פתיחה מן המקורות, מבוא, חיבורים נבחרים ודרכי עיון.
+// דף הבית — ציטוט, הגדרה קצרה, מן האוסף, מפתח דמויות, מפתח לשונות וחתימה.
 try {
   const homeFile = "_site/index.html";
   const home = readBuiltFile(homeFile);
   const markers = [
     'id="home-title"',
-    'אוצר הכתבים הגנוזים',
-    'class="home-opening-panel"',
+    'class="home-entry-quote"',
     '<summary>ותרגומו</summary>',
-    'class="home-preface"',
+    'class="home-description"',
+    "ספרים חיצוניים ואפוקריפה",
+    "הדים ומקבילות למסורותיהם",
+    "מן האוסף",
     'data-home-featured="apocalypse-abraham"',
     'data-home-featured="apoc-daniel-syriac"',
     'data-home-featured="maase-shlomo-binyan-hamikdash"',
     'data-home-featured="dibre-hayamim-moshe"',
+    'class="home-indexes"',
+    "לפי דמות וייחוס",
+    "לפי לשון המקור",
+    "עברית",
+    "ארמית וסורית",
     'class="home-closing-epigraph"',
     "וְהַשְׁתָּא הָא חַכִּימֵי עָלְמָא",
-    'class="home-navigation"',
-    'class="home-latest"',
-    'חיפוש בכתבים',
   ];
   for (const marker of markers) {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
@@ -227,6 +231,13 @@ try {
   if (featuredCount !== 4) {
     console.error("❌ Expected four curated homepage works, found " + featuredCount);
     failures.count += 1;
+  }
+
+  for (const obsolete of ["פתח דבר מן המקורות", "דברי פתיחה", "על הספרים והמסורות", 'class="home-latest"', 'class="home-navigation"']) {
+    if (home.includes(obsolete)) {
+      console.error("❌ Homepage still contains obsolete introductory block: " + obsolete);
+      failures.count += 1;
+    }
   }
 } catch (error) {
   console.error("❌ " + error.message);
@@ -288,8 +299,6 @@ try {
       failures.count += 1;
     }
   }
-  const home = readBuiltFile("_site/index.html");
-  expectIncludes(home, 'href="/Source/by-type/"', "homepage genre/tradition entry", "_site/index.html", failures);
   const library = readBuiltFile("_site/texts/index.html");
   expectIncludes(library, 'href="/Source/by-type/"', "library genre/tradition entry", "_site/texts/index.html", failures);
 } catch (error) {
