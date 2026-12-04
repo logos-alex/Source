@@ -5,7 +5,8 @@ description: "הכהנים הגדולים, המלכים והרדיפות."
 book: tsavaat-moshe
 source: latin
 figure: moshe
-pageNumber: 6
+pageNumber: 8
+readingOrder: 6
 version: main
 draft: false
 comingSoon: false
