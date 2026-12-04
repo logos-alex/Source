@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרשה א — התחינה וגזרת המוות"
+title: "יחידה א — התחינה וגזרת המוות"
 description: "הודעת מותו של משה ותחנוניו לפני הקב״ה."
 book: petirat-moshe-parma
 source: hebrew
