@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק א — החזון ברומא וגילוי המשיח"
+title: "יחידה א׳ — החזון ברומא וגילוי המשיח"
 description: "תפילתו של זרובבל, מסעו לנינווה ולרומא, ומפגשו עם המשיח הכלוא."
 book: sefer-zerubbabel
 source: hebrew
