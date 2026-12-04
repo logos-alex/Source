@@ -5,7 +5,7 @@ description: "שלושת הרעים, קינת איוב, תשובת האל מן �
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: "7"
+pageNumber: 7
 version: main
 draft: false
 comingSoon: false
