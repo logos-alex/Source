@@ -1,11 +1,11 @@
 ---
 layout: text-page
-title: "דרשה II — ארץ עוץ וייחוס איוב (חלק א׳)"
-description: "פתיחת הדרשה, ארץ עוץ וייחוס איוב דרך עשו."
+title: "חלק א׳ — ארץ עוץ וייחוס איוב"
+description: "פתיחת החיבור, ארץ עוץ, ייחוס איוב ומידותיו."
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: 1
+pageNumber: "1"
 version: main
 draft: false
 comingSoon: false
