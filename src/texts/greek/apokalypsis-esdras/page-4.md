@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק ד — הירידה לשאול וחזיון האנטיכריסט"
+title: "חזיון ד — הירידה לשאול וחזיון האנטיכריסט"
 description: "א וַיֹּאמֶר הַנָּבִיא: אֲדֹנָי, לֹא אֶחְדַּל מִשָּׁפְטֶךָ."
 book: apokalypsis-esdras
 source: greek
