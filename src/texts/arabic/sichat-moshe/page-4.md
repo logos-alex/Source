@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 4 — שכר מצוות ואיסורים"
+title: "פרק ד׳ — שכר מצוות ואיסורים"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
