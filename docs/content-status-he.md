@@ -5,9 +5,9 @@
 | מדד | ערך |
 |---|---:|
 | סה"כ ספרים | 36 |
-| סה"כ פרקים | 173 |
-| סה"כ הערות שוליים | 124 |
-| סה"כ מילים (בערך) | 53,544 |
+| סה"כ פרקים | 172 |
+| סה"כ הערות שוליים | 161 |
+| סה"כ מילים (בערך) | 52,488 |
 | ספרים עם תצוגה מקבילית | 10 |
 | ספרים בהכנה (comingSoon) | 24 |
 
@@ -45,9 +45,9 @@
 | sefer-zerubbabel | hebrew | zerubbabel | 0 | 0 | 0 |  | 0 |
 | sichat-moshe | aramaic | moshe | 9 | 9 | 4,665 | ✓ | 0 |
 | sichat-moshe-arabic | arabic | moshe | 8 | 0 | 6,170 |  | 0 |
-| tsavaat-yaakov | arabic | yaakov | 7 | 0 | 2,072 |  | 0 |
+| tsavaat-yaakov | arabic | yaakov | 6 | 21 | 1,317 |  | 0 |
 | tsavaat-yeshua | aramaic | talmidei-yeshua | 0 | 0 | 0 |  | 0 |
-| tsavaat-yitzchak | arabic | yitzchak | 5 | 0 | 2,634 |  | 0 |
+| tsavaat-yitzchak | arabic | yitzchak | 5 | 16 | 2,333 |  | 0 |
 | vision-daniel-armenian | armenian | daniel | 4 | 31 | 2,283 |  | 0 |
 | vision-enoch-righteous-armenian | armenian | enoch | 0 | 0 | 0 |  | 0 |
 | young-daniel-syriac | aramaic | daniel | 0 | 0 | 0 | ✓ | 0 |
