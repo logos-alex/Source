@@ -4822,3 +4822,179 @@ html[data-theme="dark"] #disqus_thread iframe {
   color: var(--c-accent-ink);
   text-decoration: underline;
 }
+
+
+/* Minimalist home-page sequence: quotation, brief context, selected works, indexes */
+.home-page .home-content {
+  max-width: 1120px;
+  padding: clamp(1.5rem, 4vw, 3rem) var(--s-4) var(--s-7);
+}
+.home-page .home-entry-quote {
+  max-width: 790px;
+  margin: 0 auto clamp(1.5rem, 3vw, 2.4rem);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+}
+.home-page .home-entry-quote .opening-text--transliteration {
+  color: var(--c-text);
+  font-family: var(--font-hebrew-display);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  line-height: 1.95;
+  text-align: center;
+  text-wrap: pretty;
+}
+.home-page .home-entry-quote .opening-text p {
+  margin: 0;
+}
+.home-page .home-entry-quote .opening-source {
+  margin-top: var(--s-2);
+  padding-top: 0;
+  border: 0;
+}
+.home-page .home-entry-quote .opening-source > summary {
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+.home-page .home-entry-quote .opening-source > blockquote {
+  text-align: right;
+}
+.home-page .home-entry-quote cite {
+  display: block;
+  margin-top: var(--s-3);
+  color: var(--c-text-muted);
+  font-size: var(--fs-xs);
+  font-style: normal;
+}
+.home-page .home-description {
+  max-width: 850px;
+  margin: 0 auto clamp(2.5rem, 5vw, 3.6rem);
+  color: var(--c-text-2);
+  font-size: var(--fs-base);
+  line-height: 1.85;
+  text-align: center;
+  text-wrap: pretty;
+}
+.home-page .home-description p {
+  margin: 0;
+}
+.home-page .home-featured {
+  margin: 0 auto clamp(2.7rem, 5vw, 4rem);
+  padding: 0;
+  border: 0;
+}
+.home-page .home-featured__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-3);
+  margin: 0 0 var(--s-3);
+}
+.home-page .home-featured__heading h2,
+.home-page .home-index-group h2 {
+  margin: 0;
+  color: var(--c-text);
+  font-family: var(--font-hebrew-display);
+  font-size: clamp(1.3rem, 2.3vw, 1.65rem);
+  font-weight: 500;
+}
+.home-page .home-featured__heading > a {
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+  text-decoration: none;
+}
+.home-page .home-featured__heading > a:hover {
+  color: var(--c-accent);
+  text-decoration: underline;
+}
+.home-page .home-work-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+.home-page .home-work-card {
+  min-height: 0;
+  padding: var(--s-4);
+  border: 1px solid var(--c-border-soft);
+  border-top: 1px solid var(--c-border-soft);
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+  box-shadow: none;
+}
+.home-page .home-work-card h3 {
+  margin: 0 0 var(--s-2);
+  font-family: var(--font-hebrew-display);
+  font-size: var(--fs-lg);
+  font-weight: 500;
+}
+.home-page .home-work-card__description {
+  margin: 0;
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+}
+.home-page .home-indexes {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: clamp(var(--s-4), 4vw, var(--s-7));
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--c-border-soft);
+}
+.home-page .home-index-group h2 {
+  margin-bottom: var(--s-3);
+}
+.home-page .home-index-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.home-page .home-index-list li {
+  display: inline-flex;
+  align-items: baseline;
+  margin: 0;
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+}
+.home-page .home-index-list li:not(:last-child)::after {
+  content: "·";
+  margin: 0 0.55rem;
+  color: var(--c-border);
+}
+.home-page .home-index-list a {
+  color: var(--c-text-2);
+  text-decoration: none;
+}
+.home-page .home-index-list a:hover {
+  color: var(--c-accent);
+  text-decoration: underline;
+}
+.home-page .home-closing-epigraph {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+@media (max-width: 760px) {
+  .home-page .home-indexes {
+    grid-template-columns: 1fr;
+    gap: var(--s-5);
+  }
+}
+@media (max-width: 560px) {
+  .home-page .home-content {
+    padding: var(--s-4) var(--s-3) var(--s-6);
+  }
+  .home-page .home-work-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-page .home-work-card {
+    padding: var(--s-4);
+  }
+  .home-page .home-entry-quote .opening-text--transliteration {
+    font-size: 1.08rem;
+    line-height: 1.85;
+  }
+}
