@@ -26,7 +26,7 @@ description: "מדרש שבח עצמאי המציב את משה רבנו מעל 
 
 אין זה סיפור על מות משה, אלא מדרש שבח המציג אותו כגדול הצדיקים וכמי שמעלתו מקיפה את הבריאה כולה. קרבתו למסורות פטירת משה בכתבי־יד ובקובצי מדרשים אינה הופכת אותו לחלק מאותו חיבור: הוא מובא כאן בפני עצמו, בהתאם לזהותו ולתוכנו.
 
-הנוסח המובא כאן נשען על שכבת הטקסט של מאגרים, המתעדת את מסורת החיבור בעדים Cambridge University Library, Add. 495 ו־Paris, BnF Heb. 710. יש להבחין בין נוסח זה לבין תעתיק דיפלומטי חדש של כתבי־היד; מקומות שבהם שכבת הטקסט אינה שלמה סומנו בגוף הנוסח ובהערות, ולא הושלמו על דרך ההשערה בלבד.
+נוסח הקריאה המובא כאן מבוסס על התעתיק הדיגיטלי של מפעל המילון ההיסטורי (מאגרים), המיוסד על כתב־היד Cambridge University Library, Add. 495. החיבור מצוי גם בעדים נוספים: Paris, Bibliothèque nationale de France, Hébreu 710, דף 104ב–105ב, ו־British Library, Add. 27089, דפים 108א–109א. בעד הפריזאי נושא הקטע את הכותרת „פטירת משה רבנו עליו השלום”, ובעד הלונדוני „מדרש אחר ממשה רבינו”. אין להסיק מן הכותרות הללו שהקטע הוא חלק ממדרש פטירת משה העוסק במות משה: המחקר מבחין בינו לבין חיבור זה ומזהה אותו כמסורת עצמאית של מעלת משה. הנוסח המובא באתר נשען בשלב זה על התעתיק של עד Cambridge בלבד; טרם נערכה כאן קולציה מלאה מול העדים הפריזאי והלונדוני.
 
 ### פרקי החיבור
 
@@ -39,6 +39,7 @@ description: "מדרש שבח עצמאי המציב את משה רבנו מעל 
 
 ### מקורות
 
-- Cambridge University Library, Add. 495.
-- Paris, Bibliothèque nationale de France, Hébreu 710.
-- מפעל המילון ההיסטורי, [מדרש פטירת משה, נוסח אחר, חלק א׳](https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?mishibbur=887001&page=1).
+- מפעל המילון ההיסטורי, [מדרש פטירת משה, נוסח אחר, חלק א׳](https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?misyzira=887001) — התעתיק הדיגיטלי של העד Cambridge University Library, Add. 495. שם הרשומה במאגר אינו מכריע בזיהוי החיבור.
+- Annabelle Fuchs, [*Weder „Klein“ noch „Midrasch“ – „Mittelalterliche hebräische Bibelerzählungen“ als Gegenentwurf zur Vorstellung von den „Kleinen mittelalterlichen Midraschim“](https://archiv.ub.uni-heidelberg.de/volltextserver/35472/1/Dissertationsschrift%20Annabelle%20Fuchs%20UB%20-%20PDF.A1b.pdf) (Dissertation, Hochschule für Jüdische Studien Heidelberg, 2024), עמ׳ 79, 178–179 — תיאור העדים וההבחנה בין „מעלת משה” לבין מדרש פטירת משה.
+- [The National Library of Israel, Ktiv: British Library, Add. 27089](https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990001222950205171&scope=PNX_MANUSCRIPTS&vid=MANUSCRIPTS) — תיאור הקטע „מדרש אחר ממשה רבינו”, דפים 108א–109א.
+- Paris, Bibliothèque nationale de France, Hébreu 710, דפים 104ב–105ב — העד הפריזאי, כמתואר אצל Fuchs, עמ׳ 79.
