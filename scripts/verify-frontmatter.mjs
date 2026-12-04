@@ -96,6 +96,15 @@ function checkPage(file, frontmatter, base) {
     }
   }
 
+  if (hasKey(frontmatter, "readingOrder")) {
+    const readingOrder = Number(readValue(frontmatter, "readingOrder"));
+    if (!Number.isInteger(readingOrder) || readingOrder <= 0) {
+      errors.push(
+        `${file}: readingOrder must be a positive integer (got '${readValue(frontmatter, "readingOrder")}')`,
+      );
+    }
+  }
+
   // Verify permalink format for chapter pages.
   // Accepts either /texts/<source>/<book>/page-N/ or /texts/<source>/<book>/<version>/page-N/
   if (hasKey(frontmatter, "permalink")) {
