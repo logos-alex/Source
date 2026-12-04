@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק ב — חפציבה, נחמיה בן חושיאל וארמילוס"
+title: "יחידה ב׳ — חפציבה, נחמיה בן חושיאל וארמילוס"
 description: "מטה הישועה, משיח בן יוסף, ארמילוס ומלחמת החורבן."
 book: sefer-zerubbabel
 source: hebrew
