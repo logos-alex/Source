@@ -24,6 +24,12 @@ description: "קטע סיום מנוסח נוסף של מדרש פטירת מש�
 
 הנוסח נשמר כאן כקטע, על פי שכבת הטקסט של מאגרים, בלי להשלים את החסר שקדם לו ובלי להציגו כיצירה שלמה.
 
+### יחידות הקטע
+
+1. [ברכות משה וצערו על הארץ]({{ '/texts/hebrew/petirat-moshe-paris/page-1/' | url }})
+2. [מאבקו של משה במלאך המוות]({{ '/texts/hebrew/petirat-moshe-paris/page-2/' | url }})
+3. [קבלת נשמת משה וקבורתו]({{ '/texts/hebrew/petirat-moshe-paris/page-3/' | url }})
+
 ### מקורות
 
 - Paris, Bibliothèque nationale de France, Hébreu 710, קטע לאחר חסר הקודקס.
