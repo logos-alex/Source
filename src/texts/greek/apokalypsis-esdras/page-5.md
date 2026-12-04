@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק ה — משפטי החוטאים וגן העדן"
+title: "חזיון ה — משפטי החוטאים וגן העדן"
 description: "א וַיֹּאמֶר הַנָּבִיא: רַחֵם, אֲדֹנָי, אֶת דּוֹר הַנּוֹצְרִים."
 book: apokalypsis-esdras
 source: greek
