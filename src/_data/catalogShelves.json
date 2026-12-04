@@ -33,8 +33,7 @@
       "clementine-homilies-greek",
       "ketav-almagal",
       "ketav-almagal-nusach-b",
-      "chazon-kifa-laklemis",
-      "maasei-timotheos"
+      "chazon-kifa-laklemis"
     ]
   },
   "traditions": {
@@ -55,7 +54,8 @@
       "midrash-iyov-hanotzri",
       "letters-herod-pilate-syriac",
       "glia-de-klemis",
-      "klalot-hashvatim"
+      "klalot-hashvatim",
+      "maasei-timotheos"
     ]
   }
 }
