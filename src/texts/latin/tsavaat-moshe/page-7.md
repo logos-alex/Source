@@ -5,7 +5,7 @@ description: "מעשה תקסו ושבעת בניו וקידוש השם."
 book: tsavaat-moshe
 source: latin
 figure: moshe
-pageNumber: 7
+pageNumber: 9
 version: main
 draft: false
 comingSoon: false
