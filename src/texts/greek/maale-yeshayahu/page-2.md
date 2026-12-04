@@ -13,7 +13,7 @@ tags:
   - greek
   - isaiah
   - texts
-permalink: "/texts/greek/maale-yeshayahu/page-2/"
+permalink: /texts/greek/maale-yeshayahu/page-2/
 ---
 
 ## יחידה ב׳ — עליית ישעיהו דרך שבעת השמים
