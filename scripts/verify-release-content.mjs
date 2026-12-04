@@ -276,6 +276,27 @@ try {
   failures.count += 1;
 }
 
+// מפתחות הסוגה והמסורת יוצרים עמודי עיון נפרדים ומקשרים אליהם מדף הספרייה ודף הבית.
+try {
+  const facetIndex = readBuiltFile("_site/by-type/index.html");
+  expectIncludes(facetIndex, "לפי סוגה ומסורת", "facet index", "_site/by-type/index.html", failures);
+  for (const id of ["visions-apocalypses", "testaments", "jewish-midrash", "christian-midrash", "islamic-tradition"]) {
+    const facetFile = `_site/by-type/${id}/index.html`;
+    const facetHtml = readBuiltFile(facetFile);
+    if (!facetHtml) {
+      console.error(`❌ Missing facet page: ${facetFile}`);
+      failures.count += 1;
+    }
+  }
+  const home = readBuiltFile("_site/index.html");
+  expectIncludes(home, 'href="/Source/by-type/"', "homepage genre/tradition entry", "_site/index.html", failures);
+  const library = readBuiltFile("_site/texts/index.html");
+  expectIncludes(library, 'href="/Source/by-type/"', "library genre/tradition entry", "_site/texts/index.html", failures);
+} catch (error) {
+  console.error(`❌ Facet index verification: ${error.message}`);
+  failures.count += 1;
+}
+
 // מפתח הייחוסים חייב להציג גם את הדמויות שכבר יש להן חיבורים פעילים.
 try {
   const figureFile = "_site/by-figure/index.html";
