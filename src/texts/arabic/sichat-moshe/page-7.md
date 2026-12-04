@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 7 — תוכחת 'בן אדם'"
+title: "פרק ז׳ — תוכחת 'בן אדם'"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
