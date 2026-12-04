@@ -13,7 +13,7 @@ tags:
   - greek
   - job
   - texts
-permalink: /texts/greek/midrash-iyov-hanotzri/page-8/
+permalink: /texts/greek/midrash-iyov-hanotzri/page-6/
 notes:
   - "**„ויקח חרס לגרד בו”:** במקור היווני נאמר **ὄστρακον** — שבר כלי חרס; לפיכך יש לקרוא „חרס” ולא „חרש”."
 ---
