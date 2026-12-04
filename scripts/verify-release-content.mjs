@@ -258,15 +258,15 @@ try {
   failures.count += 1;
 }
 
-// קישורי מדפי התנ״ך בפוטר מפנים לעוגנים בספרייה, לא לעמודי דמויות שאינם קיימים.
+// מפתח חלקי המקרא הוא נתיב משני ונפרד ממפתח הדמויות.
 try {
   const homeFile = "_site/index.html";
   const home = readBuiltFile(homeFile);
   for (const key of ["torah", "neviim", "ketuvim", "talmidei-yeshua"]) {
     expectIncludes(
       home,
-      `href="${withSitePrefix("/texts/#" + key)}"`,
-      `footer/library link for section '${key}'`,
+      `href="${withSitePrefix("/by-section/" + key + "/")}"`,
+      `secondary biblical-section link '${key}'`,
       homeFile,
       failures,
     );
