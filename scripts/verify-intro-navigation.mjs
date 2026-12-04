@@ -123,7 +123,7 @@ const customOrderPages = items.filter(
 );
 const checkedOrderGroups = new Map();
 for (const page of customOrderPages) {
-  const key = `${page.data.book}|${page.url.replace(/page-\\d+\\/?$/, "")}`;
+  const key = `${page.data.book}|${page.url.replace(/page-\d+\/?$/, "")}`;
   if (!checkedOrderGroups.has(key)) checkedOrderGroups.set(key, page);
 }
 for (const page of checkedOrderGroups.values()) {
@@ -137,7 +137,7 @@ for (const page of checkedOrderGroups.values()) {
   const expectedPaths = expected.map((item) => item.inputPath);
   if (actualPaths.some((path, index) => path !== expectedPaths[index])) {
     errors.push(
-      `${page.data.book}: bookPages navigation does not follow readingOrder in group '${page.url.replace(/page-\\d+\\/?$/, "")}'`,
+      `${page.data.book}: bookPages navigation does not follow readingOrder in group '${page.url.replace(/page-\d+\/?$/, "")}'`,
     );
   }
 }
