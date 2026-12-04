@@ -83,13 +83,18 @@ function collectBooks(root = ROOT) {
         stats.untranslated += 1;
       }
 
-      // Count notes (block scalar YAML)
-      const notesMatch = fm.match(/^notes:\s*\n((?:\s+-\s.+\n?)+)/m);
-      if (notesMatch) {
-        const noteLines = notesMatch[1]
-          .split("\n")
-          .filter((l) => /^\s+-\s/.test(l));
-        stats.notesCount += noteLines.length;
+      // Count top-level note entries only. Notes may be quoted single-line
+      // strings or block scalars (>- / |); continuation lines are not new notes.
+      // Restrict counting to the notes field so YAML tags and other lists are ignored.
+      const fmLines = fm.split(/\r?\n/);
+      let inNotes = false;
+      for (const line of fmLines) {
+        if (!inNotes) {
+          if (/^notes:\s*$/.test(line)) inNotes = true;
+          continue;
+        }
+        if (/^\S/.test(line)) break;
+        if (/^  -\s+/.test(line)) stats.notesCount += 1;
       }
 
       // Word count (rough — count whitespace-separated tokens in body).
