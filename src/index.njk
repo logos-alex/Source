@@ -30,56 +30,82 @@ bodyClass: home-page
       <p>ספרים חיצוניים הם חיבורים הקשורים למקרא ולדמויותיו — לעיתים מיוחסים להן — ולצדם כתבים מן המסורת הנוצרית הקדומה. הם לא נכללו בקאנון של כ״ד ספרי המקרא, ומעמדם בקאנונים הנוצריים משתנה. הדים ומקבילות להם נשתמרו גם במדרש, בתלמוד, בפרשנות ובספרות האגדה והסוד.</p>
     </section>
 
+    <p class="home-collection-stats">
+      <strong>{{ libraryStats.total }} חיבורים</strong>
+      <span>{{ figureCatalogKeys.length }} דמויות</span>
+      <span>{{ languages | length }} לשונות מקור</span>
+    </p>
+
+    <section class="home-figure-index" aria-labelledby="home-figure-title">
+      <div class="home-section-heading">
+        <h2 id="home-figure-title">לפי דמות</h2>
+      </div>
+      <ul class="home-figure-grid">
+        {% for figureKey in figureCatalogKeys %}
+          {% set status = libraryStats.figureStatus[figureKey] %}
+          {% set figureTotal = status.published + status.inPrep %}
+          <li>
+            <a href="{{ ('/by-figure/' + figureKey + '/') | url }}">
+              <span>{{ figures[figureKey] or figureKey }}</span>
+              <small>{{ figureTotal }} חיבורים</small>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="home-language-index" aria-label="לפי לשון המקור">
+      <h2>לפי לשון המקור</h2>
+      <ul class="home-language-list">
+        {% for langSlug, langEntry in languages %}
+          <li><a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+
     {% set featuredWorks = [
-      {
-        book: "apocalypse-abraham",
-        href: "/texts/slavic/apocalypse-abraham/",
-      },
-      {
-        book: "maase-shlomo-binyan-hamikdash",
-        href: "/texts/greek/maase-shlomo-binyan-hamikdash/",
-      },
-      {
-        book: "apoc-daniel-syriac",
-        href: "/texts/aramaic/apoc-daniel-syriac/",
-      },
-      {
-        book: "dibre-hayamim-moshe",
-        href: "/texts/hebrew/dibre-hayamim-moshe/",
-      }
+      "apocalypse-abraham",
+      "maase-shlomo-binyan-hamikdash",
+      "apoc-daniel-syriac",
+      "dibre-hayamim-moshe"
     ] %}
     <section class="home-featured" aria-labelledby="home-featured-title">
-      <div class="home-featured__heading">
+      <div class="home-section-heading home-featured__heading">
         <h2 id="home-featured-title">מן האוסף</h2>
         <a href="{{ '/texts/' | url }}">לכל החיבורים ←</a>
       </div>
-      <div class="home-work-grid">
-        {% for featured in featuredWorks %}
-          {% set entry = featured.book | bookCatalogEntry %}
-          <article class="home-work-card" data-home-featured="{{ featured.book }}">
-            <h3><a href="{{ featured.href | url }}">{{ entry.title }}</a></h3>
-          </article>
+      <ul class="home-work-list">
+        {% for featuredId in featuredWorks %}
+          {% for item in collections.texts %}
+            {% if item.data.book == featuredId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
+              <li><a href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></li>
+            {% endif %}
+          {% endfor %}
         {% endfor %}
-      </div>
+      </ul>
     </section>
 
-    <section class="home-indexes" aria-label="מפתחות האוצר">
-      <div class="home-index-group">
-        <h2>לפי דמות וייחוס</h2>
-        <ul class="home-index-list">
-          {% for figureKey in figureCatalogKeys %}
-            <li><a href="{{ ('/by-figure/' + figureKey + '/') | url }}">{{ figures[figureKey] or figureKey }}</a></li>
-          {% endfor %}
-        </ul>
+    {% set smallApocrypha = [
+      "maase-avraham-sara",
+      "maase-yitzchak",
+      "midrash-yona-parma",
+      "shivhei-iyov",
+      "midrash-iyov-hanotzri"
+    ] %}
+    <section class="home-small-apocrypha" aria-labelledby="home-small-title">
+      <div class="home-section-heading">
+        <h2 id="home-small-title">אפוקריפים קטנים:</h2>
+        <a href="{{ '/texts/#catalog-traditions' | url }}">לכל האפוקריפים הקטנים ←</a>
       </div>
-      <div class="home-index-group">
-        <h2>לפי לשון המקור</h2>
-        <ul class="home-index-list">
-          {% for langSlug, langEntry in languages %}
-            <li><a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a></li>
+      <ul class="home-small-list">
+        {% for smallId in smallApocrypha %}
+          {% for item in collections.texts %}
+            {% if item.data.book == smallId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
+              <li><a href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></li>
+            {% endif %}
           {% endfor %}
-        </ul>
-      </div>
+        {% endfor %}
+      </ul>
     </section>
 
     <section class="home-closing-epigraph" aria-label="חתימה">
