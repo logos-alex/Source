@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 5 — חכמת אלוהים הנעלמת"
+title: "פרק ה׳ — חכמת אלוהים הנעלמת"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
