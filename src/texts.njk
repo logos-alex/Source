@@ -46,15 +46,16 @@ permalink: /texts/
         {% for bookId in shelf.items %}
           {% set catEntry = bookId | bookCatalogEntry %}
           {% if catEntry and catEntry.comingSoon %}
-            {% set _ = comingBooks.push(catEntry.title) %}
+            {% set _ = comingBooks.push(bookId) %}
           {% endif %}
         {% endfor %}
         {% if comingBooks.length %}
           <details class="library-shelf__coming">
             <summary>בהכנה · {{ comingBooks.length }} חיבורים</summary>
             <ul class="library-coming-list">
-              {% for title in comingBooks %}
-                <li>{{ title }}</li>
+              {% for bookId in comingBooks %}
+                {% set catEntry = bookId | bookCatalogEntry %}
+                <li data-catalog-id="{{ bookId }}" data-catalog-shelf="{{ shelfKey }}">{{ catEntry.title }}</li>
               {% endfor %}
             </ul>
           </details>
