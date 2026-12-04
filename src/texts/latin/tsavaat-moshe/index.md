@@ -56,6 +56,9 @@ description: "שחזור עברי של צוואת משה על פי העד הלט
 - Biblioteca Ambrosiana, Milan, C 73 inf., הפלימפססט הלטיני של צוואת משה.
 - Antonio Maria Ceriani, *Monumenta sacra et profana ex codicibus praesertim Bibliothecae Ambrosianae*, I.1 (Milan, 1861).
 - R. H. Charles, *The Assumption of Moses* (London, 1897).
-- Johannes Tromp, *The Assumption of Moses: A Critical Edition with Commentary* (Leiden: Brill, 1993).
+- Johannes Tromp, *The Assumption of Moses: A Critical Edition with Commentary* (Leiden: Brill, 1993), עמ׳ 115–121.
+- J. Priest, “The Testament of Moses,” בתוך James H. Charlesworth (עורך), *The Old Testament Pseudepigrapha*, כרך א׳ (Garden City, NY: Doubleday, 1983), עמ׳ 919–934, ובייחוד 920–921.
+- John J. Collins, *The Apocalyptic Imagination: An Introduction to Jewish Apocalyptic Literature*, מהדורה שנייה (Grand Rapids: Eerdmans, 1998), עמ׳ 128–130.
+- Marek Parchem, “The Apocalyptic Character of the Testament of Moses,” *The Biblical Annals* 14/3 (2024), עמ׳ 461–480.
 - John J. Collins, “The Testament (Assumption) of Moses,” בתוך *Outside the Old Testament*.
 - Todd R. Hanneken (ed.), *The Jubilees Palimpsest Project* — תיעוד הפלימפססט האמברוזיאני.
