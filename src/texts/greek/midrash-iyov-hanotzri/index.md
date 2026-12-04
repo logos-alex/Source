@@ -58,6 +58,10 @@ description: "שלוש דרשות יווניות רצופות על איוב (CPG
 9. [חלק ב׳ — רעי איוב וקינת יומו]({{ '/texts/greek/midrash-iyov-hanotzri/page-9/' | url }})
 10. [חלק ג׳ — מענה האל והשבת איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-10/' | url }})
 
+### מאמרים לעיון
+
+על הדרשה הנוצרית כמסגרת לשימור חיבורים ומסורות ראו [הדרשה כ״תיבת נח ספרותית״](/Source/articles/homiletic-ark/); לדיון המשלים במסורות ובחיבורים שנשתמרו בספרות העברית ראו [הספרים החיצוניים בספרות העברית](/Source/articles/hebrew-apocrypha/).
+
 ### מקורות
 
 - Juditha Oosterhuis-den Otter, *Four Pseudo-Chrysostomian Homilies on Job (CPG 4564, BHG 939d–g): Transmission, Critical Edition, and Translation* (Amsterdam, 2015), בייחוד עמ׳ 1–5 והמהדורה היוונית.
