@@ -26,7 +26,8 @@
         "petirat-moshe-parma",
         "petirat-moshe-paris",
         "sichat-moshe",
-        "sichat-moshe-arabic"
+        "sichat-moshe-arabic",
+        "dibre-hayamim-moshe"
       ]
     },
     "neviim": {
@@ -41,7 +42,8 @@
       "books": [
         "maale-yeshayahu",
         "sefer-eliyahu",
-        "midrash-yona-parma"
+        "midrash-yona-parma",
+        "maase-yona"
       ]
     },
     "ketuvim": {
