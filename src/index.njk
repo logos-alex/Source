@@ -47,7 +47,7 @@ bodyClass: home-page
           <li>
             <a href="{{ ('/by-figure/' + figureKey + '/') | url }}">
               <span>{{ figures[figureKey] or figureKey }}</span>
-              <small>{{ figureTotal }} חיבורים</small>
+              <small>{% if figureTotal == 1 %}חיבור אחד{% else %}{{ figureTotal }} חיבורים{% endif %}</small>
             </a>
           </li>
         {% endfor %}
