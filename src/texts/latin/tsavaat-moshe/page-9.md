@@ -5,7 +5,7 @@ description: "המלכים הרשעים והצרות העתידות לבוא."
 book: tsavaat-moshe
 source: latin
 figure: moshe
-pageNumber: 9
+pageNumber: 7
 version: main
 draft: false
 comingSoon: false
