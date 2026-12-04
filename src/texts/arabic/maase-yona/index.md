@@ -34,7 +34,8 @@ description: "מימר ערבי־נוצרי על יונה הנביא ותשוב�
 2. [השלכת יונה לים והדג]({{ '/texts/arabic/maase-yona/page-2/' | url }})
 3. [תפילת יונה ונבואות המשיח]({{ '/texts/arabic/maase-yona/page-3/' | url }})
 4. [תשובת נינווה וישועתה]({{ '/texts/arabic/maase-yona/page-4/' | url }})
-5. [הקיקיון, תוכחת האל ומסע אנשי נינווה]({{ '/texts/arabic/maase-yona/page-5/' | url }})
+5. [תוכחת הקיקיון ויונה בעיר]({{ '/texts/arabic/maase-yona/page-5/' | url }})
+6. [הקיקיון, תוכחת האל ומסע אנשי נינווה]({{ '/texts/arabic/maase-yona/page-6/' | url }})
 6. [הערות נוסח וקריאה]({{ '/texts/arabic/maase-yona/notes/' | url }})
 
 ### מקורות
