@@ -69,6 +69,10 @@ function toCollectionItem(file) {
       book: readValue(frontmatter, "book") || undefined,
       draft: readValue(frontmatter, "draft") === "true",
       pageNumber: Number.isInteger(pageNumber) ? pageNumber : undefined,
+      readingOrder: readValue(frontmatter, "readingOrder")
+        ? Number(readValue(frontmatter, "readingOrder"))
+        : undefined,
+      appendix: readValue(frontmatter, "appendix").toLowerCase() === "true",
       title: readValue(frontmatter, "title") || undefined,
     },
   };
@@ -105,6 +109,35 @@ for (const chapter of firstChapters) {
   if (prevPage.inputPath !== expectedIntroPath) {
     errors.push(
       `${chapter.inputPath}: previous page resolves to '${prevPage.inputPath}' instead of '${expectedIntroPath}'`,
+    );
+  }
+}
+
+// Ensure the live bookPages filter honors the optional editorial readingOrder.
+const customOrderPages = items.filter(
+  (item) =>
+    item.data?.readingOrder &&
+    item.data?.pageNumber > 0 &&
+    !item.data?.appendix &&
+    !item.data?.draft,
+);
+const checkedOrderGroups = new Map();
+for (const page of customOrderPages) {
+  const key = `${page.data.book}|${page.url.replace(/page-\\d+\\/?$/, "")}`;
+  if (!checkedOrderGroups.has(key)) checkedOrderGroups.set(key, page);
+}
+for (const page of checkedOrderGroups.values()) {
+  const actual = bookPages(items, page.url, page.data.book, false);
+  const expected = [...actual].sort((a, b) => {
+    const orderA = Number(a.data?.readingOrder || a.data?.pageNumber || 0);
+    const orderB = Number(b.data?.readingOrder || b.data?.pageNumber || 0);
+    return orderA - orderB || (a.url || "").localeCompare(b.url || "");
+  });
+  const actualPaths = actual.map((item) => item.inputPath);
+  const expectedPaths = expected.map((item) => item.inputPath);
+  if (actualPaths.some((path, index) => path !== expectedPaths[index])) {
+    errors.push(
+      `${page.data.book}: bookPages navigation does not follow readingOrder in group '${page.url.replace(/page-\\d+\\/?$/, "")}'`,
     );
   }
 }
