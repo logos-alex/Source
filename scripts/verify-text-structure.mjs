@@ -40,6 +40,11 @@ function checkFile(file, base) {
   const n = Number(readValue(fm, "pageNumber"));
   if (!book || !Number.isInteger(n) || n <= 0) return;
 
+  // Supplementary apparatus pages are linked from the introduction but are
+  // not part of the numbered reading sequence. Do not let an appendix page
+  // create artificial gaps in the main text's pageNumber sequence.
+  if (readValue(fm, "appendix").toLowerCase() === "true") return;
+
   // For books with multiple versions (e.g. apocalypse-abraham), key by book+version+dir
   // so duplicate page numbers across versions are not flagged as duplicates.
   const key = `${book}__${version}__${dirname(file)}`;
