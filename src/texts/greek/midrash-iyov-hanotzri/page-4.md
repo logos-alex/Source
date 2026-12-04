@@ -5,7 +5,7 @@ description: "התייצבות בני האלוהים, הופעת המלשין ו
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: "4"
+pageNumber: 4
 version: main
 draft: false
 comingSoon: false
