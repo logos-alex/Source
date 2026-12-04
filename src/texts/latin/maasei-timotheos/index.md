@@ -76,5 +76,5 @@ BnF lat. 17625 מן המאה העשירית ו־BnF lat. 5300 מן המאה הש
 * Photius, *Bibliotheca*, cod. 254; מהדורת J.-P. Migne, *Patrologiae cursus completus, Series Graeca*, כרך 104 (Paris, 1860), עמ׳ 101–104.
 * Jean Bolland ואחרים (עורכים), *Acta Sanctorum*, Ianuarii, כרך II (Antwerp, 1643), עמ׳ 562–569 — הנוסח הלטיני BHL 8294.
 * Hermann Usener, *Natalicia regis augustissimi Guilelmi imperatoris Germaniae ... insunt Acta S. Timothei* (Bonn, 1877), עמ׳ 7–13 — מהדורה לטינית המשווה דפוסים קודמים עם כתבי־היד C ו־F.
-* Claudio Zamagni, “Passion (ou Actes) de Timothée. Étude des traditions anciennes et édition de la forme BHG 1487,” בתוך *Poussières de christianisme et de judaïsme antiques* (Prahins, 2007), עמ׳ 341–375 — מהדורה ביקורתית של המסורת היוונית.
+* Claudio Zamagni, “Passion (ou Actes) de Timothée. Étude des traditions anciennes et édition de la forme BHG 1487,” בתוך *Poussières de christianisme et de judaïsme antiques* (Prahins, 2007), עמ׳ 341–375; נדפס שוב בתוך *Recherches sur le Nouveau Testament et les apocryphes chrétiens* (Rimini, 2017), עמ׳ 257–301 — מהדורה ביקורתית של המסורת היוונית על יסוד שבעת העדים המפורטים ב־e-Clavis.
 * Cavan Concannon, “Acts of Timothy,” *e-Clavis: Christian Apocrypha* (NASSCAL), סקירת העדים והמהדורות.
