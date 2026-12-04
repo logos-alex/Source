@@ -5,7 +5,7 @@ description: "מראה האדון, ספר מעשי האדם, הציווי לשו
 book: maale-yeshayahu
 source: greek
 figure: isaiah
-pageNumber: "3"
+pageNumber: 3
 version: main
 draft: false
 comingSoon: false
