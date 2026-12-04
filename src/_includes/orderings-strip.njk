@@ -26,5 +26,14 @@
         {% endfor %}
       </p>
     </div>
+    <div class="library-alt__group">
+      <h3>לפי סוגה ומסורת</h3>
+      <p class="lang-strip">
+        <a href="{{ '/by-type/' | url }}" class="lang-strip__link">לכל המפתחות</a>
+        {% for facet in catalogFacets %}
+        <a href="{{ ('/by-type/' + facet.id + '/') | url }}" class="lang-strip__link">{{ facet.title }}</a>
+        {% endfor %}
+      </p>
+    </div>
   </div>
 </section>
