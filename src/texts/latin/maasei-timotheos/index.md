@@ -68,5 +68,8 @@ description: 'תולדות טימותיוס, תלמידו של פאולוס וה
 
 ### מקורות
 
-* הנוסח הלטיני: „מעשי טימותיוס אשר חיבר פוליקרטס בישוף אפסוס”, פרקים א–ח — כפי שנדפסו בכנסייה הלטינית באנטוורפן בשנת 1643, בכרך ינואר של קובץ הקדושים, ביום עשרים וארבעה בינואר.
-* הנוסח היווני שאבד מן העין נודע מדברי פוטיוס, *ביבליותקה*, קודקס 254.
+* Photius, *Bibliotheca*, cod. 254; מהדורת J.-P. Migne, *Patrologiae cursus completus, Series Graeca*, כרך 104 (Paris, 1860), עמ׳ 101–104.
+* Jean Bolland ואחרים (עורכים), *Acta Sanctorum*, Ianuarii, כרך II (Antwerp, 1643), עמ׳ 562–569 — הנוסח הלטיני BHL 8294.
+* Hermann Usener, *Natalicia regis augustissimi Guilelmi imperatoris Germaniae ... insunt Acta S. Timothei* (Bonn, 1877), עמ׳ 7–13 — מהדורה לטינית המשווה דפוסים קודמים עם כתבי־היד C ו־F.
+* Claudio Zamagni, “Passion (ou Actes) de Timothée. Étude des traditions anciennes et édition de la forme BHG 1487,” בתוך *Poussières de christianisme et de judaïsme antiques* (Prahins, 2007), עמ׳ 341–375 — מהדורה ביקורתית של המסורת היוונית.
+* Cavan Concannon, “Acts of Timothy,” *e-Clavis: Christian Apocrypha* (NASSCAL), סקירת העדים והמהדורות.
