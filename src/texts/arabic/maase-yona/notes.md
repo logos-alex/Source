@@ -6,6 +6,7 @@ book: maase-yona
 source: arabic
 figure: yonah
 pageNumber: 7
+appendix: true
 version: main
 draft: false
 comingSoon: false
