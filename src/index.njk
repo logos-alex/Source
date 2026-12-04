@@ -1,188 +1,95 @@
 ---
 layout: base.njk
-title: "דף הבית"
-description: "בית המדרש הווירטואלי לכתבים גנוזים: ספרים חיצוניים, חזיונות ומסורות קדומות שנשתמרו בספרות העברית ובעדים בלשונות שונות."
+title: "אוצר הכתבים הגנוזים"
+description: "ספרים חיצוניים, חזיונות ומסורות יהודיות ונוצריות שנשתמרו בלשונות שונות."
 bodyClass: home-page
 ---
 
 <div class="home-page-layout">
-  <section class="home-masthead" aria-labelledby="home-title">
-    <div class="home-masthead__seal" aria-hidden="true">{% include "logo-mark.njk" %}</div>
-    <p class="home-masthead__eyebrow">בית המדרש הווירטואלי לכתבים גנוזים</p>
-    <h1 id="home-title">אוצר הכתבים הגנוזים</h1>
-    <p class="home-masthead__subtitle">ספרים חיצוניים, חזיונות ומסורות קדומות — בלשון העברית</p>
-    <p class="home-masthead__lead">
-      ספרים, חזיונות, מעשים ומסורות הקשורים למקרא, שנשתמרו בעברית ובעדים בלשונות אחרות, מובאים כאן לקריאה ולעיון.
-    </p>
-    <nav class="home-masthead__actions" aria-label="כניסה לאוצר">
-      <a href="{{ '/texts/' | url }}" class="btn btn--primary">כניסה לספרייה</a>
-      <a href="{{ '/search/' | url }}" class="btn btn--ghost">חיפוש בכתבים</a>
-    </nav>
-    <ul class="home-masthead__facts" aria-label="נתוני הספרייה">
-      <li><strong>{{ libraryStats.published }}</strong><span>חיבורים לקריאה</span></li>
-      <li><strong>{{ libraryStats.publishedLanguages }}</strong><span>לשונות מקור</span></li>
-      <li><strong>{{ libraryStats.publishedFigures }}</strong><span>דמויות וייחוסים</span></li>
-    </ul>
-  </section>
-
-  <div class="home-content">
-    <section class="home-opening-panel" aria-labelledby="home-opening-title">
-      <div class="home-opening-panel__heading">
-        <p class="home-section__eyebrow">פתח דבר מן המקורות</p>
-        <h2 id="home-opening-title">חזון עזרא, פרק י״ד</h2>
-        <p>הספרים הגלויים והגנוזים</p>
-      </div>
-      <section class="home-reading__opening" lang="syc-Hebr" aria-label="חזון עזרא י״ד">
-        <div class="opening-quote">
-          <blockquote class="opening-text opening-text--transliteration" lang="syc-Hebr" dir="rtl">
-            <p>אתכתבו דין בהּנון ארבעין יומְינ׃ תשעין וארבעא כתְבין׃ והוא דכד שלמו ארְבעין יומְינ׃ מלל עמי מרימא ואמר לי׃ מלין עסרין וארבעא כתּבין דכתבתון קדמי׃ סים בגליא׃ ונקרון בהון אילין דשּוין ואילין דלא שּוין מן עמא׃ הלין דין שבעין תטר׃ ותשלם אנון לחכיְמוהי דעמכ׃ בהון אנון גיר שרְינא דסכולתנותא׃ ומבוְעא דחכמתא׃ ונוהרא דידעתא׃</p>
+  <h1 class="sr-only">אוצר הכתבים הגנוזים</h1>
+  <main class="home-content">
+    <section class="home-entry-quote" aria-label="חזון עזרא י״ד">
+      <div class="opening-quote">
+        <blockquote class="opening-text opening-text--transliteration" lang="syc-Hebr" dir="rtl">
+          <p>אתכתבו דין בהּנון ארבעין יומְינ׃ תשעין וארבעא כתְבין׃ והוא דכד שלמו ארְבעין יומְינ׃ מלל עמי מרימא ואמר לי׃ מלין עסרין וארבעא כתּבין דכתבתון קדמי׃ סים בגליא׃ ונקרון בהון אילין דשּוין ואילין דלא שּוין מן עמא׃ הלין דין שבעין תטר׃ ותשלם אנון לחכיְמוהי דעמכ׃ בהון אנון גיר שרְינא דסכולתנותא׃ ומבוְעא דחכמתא׃ ונוהרא דידעתא׃</p>
+        </blockquote>
+        <details class="opening-source">
+          <summary>ותרגומו</summary>
+          <blockquote class="opening-text opening-text--translation" lang="he" dir="rtl">
+            <p>וַיִּכָּתְבוּ בְּאַרְבָּעִים הַיָּמִים הָאֵלֶּה תִּשְׁעִים וְאַרְבָּעָה סְפָרִים.</p>
+            <p>וַיְהִי כַּאֲשֶׁר כָּלוּ אַרְבָּעִים הַיָּמִים, דִּבֶּר עִמִּי הָעֶלְיוֹן וַיֹּאמֶר: אֶת עֶשְׂרִים וְאַרְבָּעָה הַסְּפָרִים אֲשֶׁר כְּתַבְתֶּם רִאשׁוֹנָה שִׂים בַּגָּלוּי, וְיִקְרְאוּ בָהֶם הָרְאוּיִים וְאֵלֶּה אֲשֶׁר אֵינָם רְאוּיִים מִן הָעָם.</p>
+            <p>וְאֶת הַשִּׁבְעִים הָאֵלֶּה תִּשְׁמֹר, וְתִמְסֹר אוֹתָם לְחַכְמֵי עַמְּךָ.</p>
+            <p>כִּי בָהֶם הֵם עוֹרְקֵי הַבִּינָה, וּמַבּוּעֵי הַחָכְמָה, וְאוֹר הַדַּעַת.</p>
           </blockquote>
-          <details class="opening-source">
-            <summary>ותרגומו</summary>
-            <blockquote class="opening-text opening-text--translation" lang="he" dir="rtl">
-              <p>וַיִּכָּתְבוּ בְּאַרְבָּעִים הַיָּמִים הָאֵלֶּה תִּשְׁעִים וְאַרְבָּעָה סְפָרִים.</p>
-              <p>וַיְהִי כַּאֲשֶׁר כָּלוּ אַרְבָּעִים הַיָּמִים, דִּבֶּר עִמִּי הָעֶלְיוֹן וַיֹּאמֶר: אֶת עֶשְׂרִים וְאַרְבָּעָה הַסְּפָרִים אֲשֶׁר כְּתַבְתֶּם רִאשׁוֹנָה שִׂים בַּגָּלוּי, וְיִקְרְאוּ בָהֶם הָרְאוּיִים וְאֵלֶּה אֲשֶׁר אֵינָם רְאוּיִים מִן הָעָם.</p>
-              <p>וְאֶת הַשִּׁבְעִים הָאֵלֶּה תִּשְׁמֹר, וְתִמְסֹר אוֹתָם לְחַכְמֵי עַמְּךָ.</p>
-              <p>כִּי בָהֶם הֵם עוֹרְקֵי הַבִּינָה, וּמַבּוּעֵי הַחָכְמָה, וְאוֹר הַדַּעַת.</p>
-            </blockquote>
-          </details>
-        </div>
-        <cite class="home-reading__cite">— חזון עזרא י״ד</cite>
-      </section>
+        </details>
+      </div>
+      <cite>— חזון עזרא י״ד</cite>
     </section>
 
-    <section class="home-preface" aria-labelledby="home-preface-title">
-      <div class="home-preface__heading">
-        <p class="home-section__eyebrow">דברי פתיחה</p>
-        <h2 id="home-preface-title">על הספרים והמסורות</h2>
-      </div>
-      <div class="home-reading__body" aria-label="מבוא">
-        <p>באוצר נאספו ספרים וחיבורים הקשורים לדמויות ולמסורות שבמקרא, אך אינם נמנים עם כ״ד ספרי המקרא; ולצדם כתבים מן המסורת הנוצרית הקדומה, שמעמדם בקאנונים הנוצריים אינו אחיד. הדים ומקבילות למסורות המצויות בחיבורים אלה נשתמרו גם במקורות היהודיים — במדרש, בתלמוד, בפרשנות ובספרות האגדה והסוד.</p>
-        <p>יש כאן ספרים וחזיונות רחבי יריעה, ולצדם מעשים, מדרשים ומסורות קצרות יותר. כל חיבור מובא מתוך העדים והמהדורות שעליהם הוא נשען, בלשון עברית, ובמקומות המתאימים גם לצד נוסח המקור, עם מבואות, הערות וביאורים.</p>
-      </div>
+    <section class="home-description" aria-label="על האוצר">
+      <p>ספרים וחיבורים הקשורים למקרא ולדמויותיו, לצד כתבים מן המסורת הנוצרית הקדומה, שאינם נמנים עם כ״ד ספרי המקרא או עם הקאנונים הנוצריים השונים. הדים ומקבילות למסורותיהם נשתמרו לאורך ספרות ישראל — במדרש, בתלמוד, בפרשנות ובספרות האגדה והסוד.</p>
     </section>
 
     {% set featuredWorks = [
       {
         book: "apocalypse-abraham",
         href: "/texts/slavic/apocalypse-abraham/",
-        note: "ארבעה נוסחים עבריים על פי עדים סלאביים; מחזון נעוריו של אברהם ועד מראות השמים והגאולה."
+        note: "ארבעה נוסחים סלאביים של חזון עליית אברהם ומראות השמים והגאולה."
       },
       {
         book: "maase-shlomo-binyan-hamikdash",
         href: "/texts/greek/maase-shlomo-binyan-hamikdash/",
-        note: "סיפור יווני על חותם שמימי, כינוס השדים ובניין המקדש, מכתב־יד מהר אתוס."
+        note: "סיפור יווני על טבעת שלמה, כינוס השדים ובניין המקדש."
       },
       {
         book: "apoc-daniel-syriac",
         href: "/texts/aramaic/apoc-daniel-syriac/",
-        note: "חזון סורי־ארמי הנפרש מגלות בבל ועד תחיית המתים וירושלים החדשה."
+        note: "חזון סורי־ארמי על קורות ישראל מפרס ועילם ועד הגאולה."
       },
       {
         book: "dibre-hayamim-moshe",
         href: "/texts/hebrew/dibre-hayamim-moshe/",
-        note: "סיפור עברי רצוף על חיי משה, על פי כתב־יד לונדון משנת 1366."
+        note: "סיפור עברי על חיי משה, מלידתו ועד מותו."
       }
     ] %}
     <section class="home-featured" aria-labelledby="home-featured-title">
-      <div class="home-section-heading">
-        <div>
-          <p class="home-section__eyebrow">מן הספרייה</p>
-          <h2 id="home-featured-title">חיבורים נבחרים</h2>
-          <p>ארבעה חיבורים המציגים פנים שונות של האוצר — בחזון, בסיפור ובמסורת.</p>
-        </div>
-        <a class="home-section-heading__link" href="{{ '/texts/' | url }}">לכל הספרייה ←</a>
+      <div class="home-featured__heading">
+        <h2 id="home-featured-title">מן האוסף</h2>
+        <a href="{{ '/texts/' | url }}">לכל החיבורים ←</a>
       </div>
       <div class="home-work-grid">
         {% for featured in featuredWorks %}
           {% set entry = featured.book | bookCatalogEntry %}
-          {% set langEntry = languages[entry.lang] %}
           <article class="home-work-card" data-home-featured="{{ featured.book }}">
-            <p class="home-work-card__meta">
-              <span>{{ langEntry.label if langEntry else entry.lang }}</span>
-              <span aria-hidden="true">·</span>
-              <span>{{ figures[entry.figure] or entry.figure }}</span>
-            </p>
             <h3><a href="{{ featured.href | url }}">{{ entry.title }}</a></h3>
-            <p class="home-work-card__description">{{ entry.description }}</p>
-            <p class="home-work-card__note">{{ featured.note }}</p>
-            <span class="home-work-card__link">למבוא ולתוכן העניינים</span>
+            <p class="home-work-card__description">{{ featured.note }}</p>
           </article>
         {% endfor %}
       </div>
     </section>
 
-    <section class="home-navigation" aria-labelledby="home-navigation-title">
-      <div class="home-section-heading">
-        <div>
-          <p class="home-section__eyebrow">דרכי העיון</p>
-          <h2 id="home-navigation-title">לפתוח את האוצר</h2>
-        </div>
+    <section class="home-indexes" aria-label="מפתחות האוצר">
+      <div class="home-index-group">
+        <h2>לפי דמות וייחוס</h2>
+        <ul class="home-index-list">
+          {% for figureKey in figureCatalogKeys %}
+            <li><a href="{{ ('/by-figure/' + figureKey + '/') | url }}">{{ figures[figureKey] or figureKey }}</a></li>
+          {% endfor %}
+        </ul>
       </div>
-      <div class="home-navigation__grid">
-        <a class="home-navigation__feature" href="{{ '/texts/' | url }}">
-          <span>הספרייה</span>
-          <strong>כל החיבורים</strong>
-          <small>רשימה אחת של הכתבים והמסורות שבאוצר ←</small>
-        </a>
-        <a class="home-navigation__feature" href="{{ '/by-figure/' | url }}">
-          <span>דמויות וייחוסים</span>
-          <strong>לפי דמות</strong>
-          <small>אברהם, יצחק, יעקב, משה, דניאל, עזרא ואחרים ←</small>
-        </a>
-        <section class="home-navigation__group">
-          <h3>לפי לשון המקור</h3>
-          <div class="home-language-list">
-            {% for langSlug, langEntry in languages %}
-              <a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a>
-            {% endfor %}
-          </div>
-        </section>
-        <section class="home-navigation__group">
-          <h3>לפי חלקי המקרא ומסורות נלוות</h3>
-          <div class="home-navigation__links">
-            {% for sectionKey in bibleSectionOrder %}
-              <a href="{{ ('/by-section/' + sectionKey + '/') | url }}">{{ bibleSections.sections[sectionKey].title }}</a>
-            {% endfor %}
-          </div>
-          <small>מפתח משני לפי מקומה של הדמות במקרא</small>
-        </section>
-        <a class="home-navigation__feature" href="{{ '/by-type/' | url }}">
-          <span>מפתח נוסף</span>
-          <strong>לפי סוגה ומסורת</strong>
-          <small>חזונות, צוואות, מדרשים, מעשים וקורפוסים ←</small>
-        </a>
-        <a class="home-navigation__feature" href="{{ '/search/' | url }}">
-          <span>איתור ועיון</span>
-          <strong>חיפוש באוצר</strong>
-          <small>חיפוש שמות, ביטויים ומילים בגוף הכתבים והביאורים ←</small>
-        </a>
+      <div class="home-index-group">
+        <h2>לפי לשון המקור</h2>
+        <ul class="home-index-list">
+          {% for langSlug, langEntry in languages %}
+            <li><a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a></li>
+          {% endfor %}
+        </ul>
       </div>
     </section>
 
-    <section class="home-latest" aria-labelledby="home-latest-title">
-      <div class="home-section-heading">
-        <div>
-          <p class="home-section__eyebrow">מן הנעשה בבית המדרש</p>
-          <h2 id="home-latest-title">מה חדש</h2>
-        </div>
-        <a class="home-section-heading__link" href="{{ '/updates/' | url }}">לכל העדכונים ←</a>
-      </div>
-      <div class="home-latest__list">
-        {% for item in updates.items %}
-          {% if loop.index <= 2 %}
-            <article class="home-latest__item">
-              <p class="home-latest__meta">{{ item.dateLabel }} · {{ item.category }}</p>
-              <h3>{{ item.title }}</h3>
-              <p>{{ item.summary }}</p>
-            </article>
-          {% endif %}
-        {% endfor %}
-      </div>
-    </section>
     <section class="home-closing-epigraph" aria-label="חתימה">
       <blockquote>וְהַשְׁתָּא הָא חַכִּימֵי עָלְמָא יָדְעִין מִלִּין וְסָתְמִין לוֹן, וּמִתְתַּקְּפֵי בְּפוּלְחָנָא דְּמָארֵיהוֹן.</blockquote>
       <cite>— זוהר, חלק א׳, פרשת נח, דף ע״ב ע״ב</cite>
     </section>
-  </div>
+  </main>
 </div>
