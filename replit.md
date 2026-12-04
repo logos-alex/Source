@@ -72,7 +72,7 @@ src/
 │   ├── geez/clementos/                # 9 pages
 │   └── latin/
 │       ├── chazon-ezra-sofer/         # 8 pages
-│       ├── maasei-timotheos/          # 5 pages
+│       ├── maasei-timotheos/          # 8 pages
 │       └── klalot-hashvatim/          # 14 pages
 ├── by-figure/                 # Figure index pages (abraham, daniel, enoch, ezra, isaiah, zerubbabel, talmidei-yeshua)
 ├── scripts/                   # CI/verify scripts (16 verifiers)
