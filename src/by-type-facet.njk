@@ -1,0 +1,60 @@
+---
+pagination:
+  data: catalogFacets
+  size: 1
+  alias: facet
+layout: base.njk
+permalink: "/by-type/{{ facet.id }}/index.html"
+eleventyComputed:
+  title: "{{ facet.title }}"
+  description: "{{ facet.description }}"
+---
+
+<div class="text-main category-listing">
+  <header class="text-header">
+    <p class="text-header__eyebrow">{{ facet.group }}</p>
+    <h1>{{ facet.title }}</h1>
+    <p>{{ facet.description }}</p>
+  </header>
+
+  <div class="book-list facet-book-list">
+    {% for bookId in facet.items %}
+      {% for item in collections.texts %}
+        {% if item.data.book == bookId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
+          <article class="book-card" data-facet-book="{{ bookId }}">
+            <h2><a class="book-card__primary-link" href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></h2>
+            <p class="book-card__description">{{ item.data.description }}</p>
+            {% if item.data.source %}
+              {% set langEntry = languages[item.data.source] %}
+              <p><small>לשון המקור: {{ langEntry.label if langEntry else item.data.source }}</small></p>
+            {% endif %}
+          </article>
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  </div>
+
+  {% set comingBooks = [] %}
+  {% for bookId in facet.items %}
+    {% set catEntry = bookId | bookCatalogEntry %}
+    {% if catEntry and catEntry.comingSoon %}
+      {% set _ = comingBooks.push(bookId) %}
+    {% endif %}
+  {% endfor %}
+  {% if comingBooks.length %}
+    <details class="library-shelf__coming">
+      <summary>בהכנה · {{ comingBooks.length }} חיבורים</summary>
+      <ul class="library-coming-list">
+        {% for bookId in comingBooks %}
+          {% set catEntry = bookId | bookCatalogEntry %}
+          <li>{{ catEntry.title }}</li>
+        {% endfor %}
+      </ul>
+    </details>
+  {% endif %}
+
+  <nav class="facet-backlinks" aria-label="חזרה למפתחות">
+    <a href="{{ '/by-type/' | url }}">← לכל הסוגות והמסורות</a>
+    <a href="{{ '/texts/' | url }}">אל הספרייה</a>
+  </nav>
+</div>
