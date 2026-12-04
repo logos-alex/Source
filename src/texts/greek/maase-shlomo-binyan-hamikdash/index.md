@@ -45,6 +45,9 @@ description: "הנער, חותם הטבעת וכינוס השדים — סיפו
 6. [הרוח שבארץ ערב — מכתב מלך הערבים ואפיפס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-6/' | url }})
 7. [סמאל, שר השדים]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-7/' | url }})
 8. [גדולתו וחכמתו של שלמה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-8/' | url }})
+
+**הערת סדר:** בסוף היחידה השביעית הובא גם הקטע VIII.4, על פי הצעת מ״ר ג׳יימס; הביאור מובא בנספח חילופי הנוסח והערות המהדיר.
+
 ### נספח — חילופי נוסח והערות המהדיר
 
 [חילופי נוסח והערות המהדיר]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-9/' | url }})
