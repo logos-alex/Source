@@ -13,7 +13,7 @@ tags:
   - greek
   - job
   - texts
-permalink: /texts/greek/midrash-iyov-hanotzri/page-6/
+permalink: /texts/greek/midrash-iyov-hanotzri/page-5/
 ---
 
 יצא, ותחילה מחליף פועל הרעות צורתו כשליח המבשר: הוא הכה את המקנה והוא מבשר המכה!
