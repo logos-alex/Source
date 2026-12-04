@@ -74,6 +74,10 @@ description: 'דברי החסד והציווי שמסר יעקב אבינו לב
 6. [אפילוג — קול המספר לאחר מיתת יעקב]({{ '/texts/arabic/tsavaat-yaakov/page-6/' | url }})
 7. [חתימת המימר — דברי מוסר וברכה לקהל]({{ '/texts/arabic/tsavaat-yaakov/page-7/' | url }})
 
+### נספח — מסגרת המימר הכללית
+
+[הכרזת החג ופתיחת המימרה על מות שלושת האבות — מן הדפים 2v–3r]({{ '/texts/arabic/tsavaat-yaakov/page-8/' | url }})
+
 ### מקורות
 
 * כתב־יד: Paris, BnF, Arabe 132, f.18v–24r (יחידת יעקב); כרזת המימר הכללית: f.2v–3r; מהדורת המקור: [Gallica, ark:/12148/btv1b11004632p](https://gallica.bnf.fr/ark:/12148/btv1b11004632p).
