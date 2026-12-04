@@ -1,63 +1,60 @@
 ---
 layout: base.njk
 title: "הספרייה"
-description: "כל חיבורי אפוקריפה במקום אחד, מסודרים לפי חלקי התנ״ך: תורה, נביאים וכתובים, ולצדם כתבי תלמידי ישוע."
+description: "הספרים החיצוניים, האפוקריפים הקטנים, המדרשים והמסורות שבאוצר — ברשימה אחת ובכמה דרכי עיון."
 permalink: /texts/
 ---
 
 <div class="text-main library-page">
   <header class="text-header">
-    <p class="text-header__eyebrow">הספרייה</p>
+    <p class="text-header__eyebrow">האוצר</p>
     <h1>הספרייה</h1>
-    <p>חיבורים חיצוניים, גנוזים ונשכחים — מסודרים על פי חלקי התנ״ך שאליהם נתייחסו: תורה, נביאים וכתובים; ולצדם כתבי תלמידי ישוע הנוצרי.</p>
+    <p>כל החיבורים שבאוצר, מסודרים בשתי חטיבות ספרותיות. אפשר לעיין ברשימה כולה, או להיכנס דרך דמות, לשון המקור או המסורת שאליה קשור החיבור.</p>
   </header>
 
-  {# --- המדפים: תורה / נביאים / כתובים / תלמידי ישוע --- #}
-  <div class="library-shelves">
-    {% for sectionKey in bibleSectionOrder %}
-      {% set section = bibleSections.sections[sectionKey] %}
-      {% set sectionBooks = section.books or [] %}
-
-      <section class="library-shelf" id="{{ sectionKey }}">
+  <div class="library-shelves library-shelves--catalog">
+    {% for shelfKey in ["books", "traditions"] %}
+      {% set shelf = catalogShelves[shelfKey] %}
+      <section class="library-shelf catalog-shelf catalog-shelf--{{ shelfKey }}" id="catalog-{{ shelfKey }}">
         <header class="library-shelf__head">
-          <div class="library-shelf__icon" aria-hidden="true">{% set iconKey = sectionKey %}{% include "section-icon.njk" %}</div>
-          <h2 class="library-shelf__title">{{ section.title }}</h2>
-          <p class="library-shelf__sub">{{ section.subtitle }}</p>
+          <p class="catalog-shelf__eyebrow">{% if shelfKey == "books" %}החטיבה הראשונה{% else %}החטיבה השנייה{% endif %}</p>
+          <h2 class="library-shelf__title">{{ shelf.title }}</h2>
+          <p class="library-shelf__sub">{{ shelf.description }}</p>
         </header>
 
-        {# --- חיבורים פעילים (טקסט מלא) --- #}
         <div class="library-shelf__active">
-          {% for bookId in sectionBooks %}
+          {% for bookId in shelf.items %}
             {% for item in collections.texts %}
               {% if item.data.book == bookId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
-                <article class="library-book">
+                <article class="library-book" data-catalog-id="{{ bookId }}" data-catalog-shelf="{{ shelfKey }}">
                   <a href="{{ item.url | url }}" class="library-book__link">{{ item | displayBookTitle }}</a>
-                    <p class="library-book__desc">{{ item.data.description }}</p>
-                    <p class="library-book__meta">
-                      {% set langEntry = languages[item.data.source] %}
-                      {{ langEntry.label if langEntry else item.data.source }} · טקסט מלא
-                    </p>
+                  <p class="library-book__desc">{{ item.data.description }}</p>
+                  <p class="library-book__meta">
+                    {% set langEntry = languages[item.data.source] %}
+                    {% set figureLabel = figures[item.data.figure] or item.data.figure %}
+                    {% if langEntry %}{{ langEntry.label }}{% elif item.data.source %}{{ item.data.source }}{% endif %}
+                    {% if langEntry and figureLabel %} · {% endif %}
+                    {% if figureLabel %}ייחוס: {{ figureLabel }}{% endif %}
+                  </p>
                 </article>
               {% endif %}
             {% endfor %}
           {% endfor %}
         </div>
 
-        {# --- חיבורים בהכנה --- #}
         {% set comingBooks = [] %}
-        {% for bookId in sectionBooks %}
+        {% for bookId in shelf.items %}
           {% set catEntry = bookId | bookCatalogEntry %}
           {% if catEntry and catEntry.comingSoon %}
-            {% set _ = comingBooks.push(bookId) %}
+            {% set _ = comingBooks.push(catEntry.title) %}
           {% endif %}
         {% endfor %}
         {% if comingBooks.length %}
           <details class="library-shelf__coming">
             <summary>בהכנה · {{ comingBooks.length }} חיבורים</summary>
             <ul class="library-coming-list">
-              {% for bookId in comingBooks %}
-                {% set catEntry = bookId | bookCatalogEntry %}
-                <li>{{ catEntry.title }}</li>
+              {% for title in comingBooks %}
+                <li>{{ title }}</li>
               {% endfor %}
             </ul>
           </details>
@@ -65,6 +62,8 @@ permalink: /texts/
       </section>
     {% endfor %}
   </div>
+
+  <p class="library-classification-note">ההבחנה בין שתי החטיבות היא ספרותית וקטלוגית, ואינה דירוג של חשיבות. היא אינה נקבעת לפי מספר העמודים בלבד: חיבור יכול להיות ארוך ובכל זאת להשתייך למסורת מדרשית או דרשנית, ואילו יצירה קצרה עשויה לעמוד בפני עצמה כחיבור בעל מסגרת ספרותית שלמה.</p>
 
   {% include "orderings-strip.njk" %}
 </div>
