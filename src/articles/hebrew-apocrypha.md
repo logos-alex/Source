@@ -146,6 +146,7 @@ eyebrow: "מאמרים ועיונים"
 
 ### מקורות עבריים ומדרשיים
 
+- [The Midrash of Ben Sira](https://www.posenlibrary.com/entry/midrash-ben-sira), *The Posen Library of Jewish Culture and Civilization*.
 - *ספר אליהו*, בתוך: אדולף ילינק, *בית המדרש*, חלק ג׳; וכן [הקדמת אוצר המדרשים לספר אליהו](https://www.sefaria.org/Otzar_Midrashim%2C_Sefer_Eliyahu%2C_Introduction.3).
 - *ספר זרובבל*, בתוך: אלי יסיף (מהדיר), *ספר הזכרונות הוא דברי הימים לירחמיאל* (תל אביב, 2001), עמ׳ 427–435; ראו גם את [מחקרו של הילל ניומן על תיארוך ספר זרובבל](https://cris.haifa.ac.il/en/publications/dating-sefer-zerubavel-dehistoricizing-and-rehistoricizing-a-jewi/).
 - [בראשית רבה ס״ח, י״ב](https://www.sefaria.org/Bereshit_Rabbah.68.12?lang=he); בראשית רבה י״ט, י״ב.
