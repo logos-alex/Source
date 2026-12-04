@@ -1,16 +1,18 @@
 {
   "release": {
-    "series": "updates-v5",
-    "id": "2026-08-abraham-focus",
+    "series": "updates-v6",
+    "id": "2026-12-04-new-publications",
     "minimumCardCount": 5
   },
   "upcoming": {
     "title": "בקרוב במאגר",
-    "intro": "הכתבים הבאים כבר נמצאים אצלנו בשלבי הכנה (חומרי מקור נאספו ותועדו) ויתווספו לאתר בהמשך, לפי סדר העבודה:",
+    "intro": "החיבורים הבאים מצויים בשלבי הכנה שונים: מקצתם כבר תועדו או הועתקו, ובאחרים נותרו השוואת עדים, הכרעה ותרגום. הרשימה מבחינה בין מהדורות שטרם הובאו לבין נוסחים שכבר פורסמו:",
     "groups": [
       {
         "source": "מהמקור העברי",
-        "texts": ["ספרא דזרובבל — הנוסח הגדול המתוקן"]
+        "texts": [
+          "ספר זרובבל — הנוסח הגדול המתוקן (מהדורה משולבת מן העדים; להבדיל מנוסח כתב־יד אוקספורד שכבר פורסם)"
+        ]
       },
       {
         "source": "מהמקור הארמי־סורי",
@@ -50,11 +52,245 @@
       },
       {
         "source": "ממקורות נוספים",
-        "texts": ["קלמנטוס (געז)", "חזון חנוך הצדיק (ארמנית)"]
+        "texts": [
+          "קלמנטוס (געז)",
+          "חזון חנוך הצדיק (ארמנית)"
+        ]
       }
     ]
   },
   "items": [
+    {
+      "id": "tsavaat-moshe-2026-12-04",
+      "title": "📜 צוואת משה ועלייתו — נוסח עברי משוחזר",
+      "summary": "הועלה נוסח עברי משוחזר על פי העד הלטיני שבפלימפססט אמברוזיאני C 73 inf. העד נקטע באמצע פרק י״ב, ולכן גוף החיבור מובא כפי שנשתמר ולא מוצג כחיבור שלם; העדויות החיצוניות על סיום היצירה ועל עליית משה מובאות בנפרד. נוספו המבוא, הפרקים והנספח הטקסטואלי.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 13:05:00 GMT",
+      "category": "חיבור חדש",
+      "flags": [
+        "content",
+        "latin",
+        "moshe",
+        "new-text"
+      ],
+      "links": [
+        {
+          "id": "tsavaat-moshe-book",
+          "href": "/texts/latin/tsavaat-moshe/",
+          "label": "קריאה בחיבור ובמבוא"
+        },
+        {
+          "id": "tsavaat-moshe-p1",
+          "href": "/texts/latin/tsavaat-moshe/page-1/",
+          "label": "הפרקים הראשונים"
+        }
+      ]
+    },
+    {
+      "id": "yona-two-traditions-2026-12-04",
+      "title": "📜 שני חיבורים על יונה: נוסח פרמה והמסורת הערבית",
+      "summary": "נוספו שתי מסורות נבדלות על יונה הנביא. „מדרש יונה — נוסח פרמה” הוא ילקוט מורכב מכתב־יד Parma 2295, המשלב חומר מ„מדרש תשובת יונה הנביא” עם פרק י׳ של פרקי דרבי אליעזר; „מעשה יונה” הוא מימר ערבי מכתב־יד BnF Arabe 74, הנשען בעיקר על יעקב מסרוג ומצרף בסופו חטיבה מן המסורת המיוחסת לאפרים הסורי. נוספו הערות נוסח, ותוקן מספור ההערות המקומי בחלקי המימר.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 13:01:00 GMT",
+      "category": "חיבורים חדשים",
+      "flags": [
+        "content",
+        "hebrew",
+        "arabic",
+        "yonah",
+        "new-text"
+      ],
+      "links": [
+        {
+          "id": "midrash-yona-parma-book",
+          "href": "/texts/hebrew/midrash-yona-parma/",
+          "label": "מדרש יונה — נוסח פרמה"
+        },
+        {
+          "id": "maase-yona-book",
+          "href": "/texts/arabic/maase-yona/",
+          "label": "מעשה יונה — הנוסח הערבי"
+        },
+        {
+          "id": "maase-yona-final",
+          "href": "/texts/arabic/maase-yona/page-6/",
+          "label": "חלק ו׳ — חתימת המימר"
+        }
+      ]
+    },
+    {
+      "id": "dibre-hayamim-moshe-2026-12-04",
+      "title": "📜 דברי הימים של משה רבנו — נוסח כתב־יד לונדון",
+      "summary": "הועלה נוסח כתב־היד של „דברי הימים של משה רבנו”, על פי London, Beth Din & Beth Hamidrash Library, Ms. 48, שנכתב בשנת 1366. הסיפור נמשך מלידת משה ועד מותו במדבר, ובכלל זה מסורות על ילדותו, כוש, המטה הקדום, יציאת מצרים והמסעות. נשמר גם סדרו של העד, לרבות סיפור בלעם במצרים והחזרה ממנו אל מעשי משה בכוש, בלי לסדר מחדש את הרצף על פי נוסח הדפוס.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 12:52:30 GMT",
+      "category": "חיבור חדש",
+      "flags": [
+        "content",
+        "hebrew",
+        "moshe",
+        "new-text"
+      ],
+      "links": [
+        {
+          "id": "dibre-hayamim-moshe-book",
+          "href": "/texts/hebrew/dibre-hayamim-moshe/",
+          "label": "קריאה בחיבור"
+        },
+        {
+          "id": "dibre-hayamim-moshe-p1",
+          "href": "/texts/hebrew/dibre-hayamim-moshe/page-1/",
+          "label": "פתיחת החיבור"
+        }
+      ]
+    },
+    {
+      "id": "sefer-zerubbabel-oxford-2026-12-04",
+      "title": "📖 ספר זרובבל — נוסח כתב־יד אוקספורד",
+      "summary": "פורסם נוסח כתב־יד אוקספורד, Bodleian Library, MS Heb. d.11, כפי שנשתמר בתוך „ספר הזכרונות” שנאסף בידי אלעזר בן אשר הלוי. המהדורה מביאה את העד הזה בפני עצמו, בלי למזג לתוכו את ענפי המסירה האחרים של ספר זרובבל; שלושת חלקי החיבור כוללים את החזון ברומא, חפציבה ונחמיה בן חושיאל, המלחמות והגאולה.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 12:50:14 GMT",
+      "category": "מהדורה חדשה",
+      "flags": [
+        "content",
+        "hebrew",
+        "zerubbabel",
+        "new-text"
+      ],
+      "links": [
+        {
+          "id": "sefer-zerubbabel-book",
+          "href": "/texts/hebrew/sefer-zerubbabel/",
+          "label": "קריאה בנוסח אוקספורד"
+        },
+        {
+          "id": "sefer-zerubbabel-p1",
+          "href": "/texts/hebrew/sefer-zerubbabel/page-1/",
+          "label": "החזון ברומא וגילוי המשיח"
+        }
+      ]
+    },
+    {
+      "id": "moshe-midrashim-2026-12-04",
+      "title": "📜 שלושה מדרשים על משה ואהרן — ועוד עד לפטירת משה",
+      "summary": "נוספו „מעלת משה” — מדרש שבח עצמאי על פי עדי Cambridge Add. 495 ו־BnF Heb. 710; „מדרש פטירת אהרן” ו„מדרש פטירת משה — נוסח פרמה”, שתי יחידות נפרדות מאותו קובץ „חופת אליהו” בכתב־יד Parma 2785 משנת 1289; וכן קטע נוסף ממסורת פטירת משה ב־BnF Heb. 710. הקטע הפריזאי מוצג כקטע שנשתמר לאחר חסר בקודקס, ולא כחיבור שלם.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 12:46:00 GMT",
+      "category": "חיבורים חדשים",
+      "flags": [
+        "content",
+        "hebrew",
+        "moshe",
+        "aharon",
+        "new-text"
+      ],
+      "links": [
+        {
+          "id": "maalat-moshe-book",
+          "href": "/texts/hebrew/maalat-moshe/",
+          "label": "מעלת משה"
+        },
+        {
+          "id": "petirat-aharon-book",
+          "href": "/texts/hebrew/petirat-aharon-parma/",
+          "label": "מדרש פטירת אהרן"
+        },
+        {
+          "id": "petirat-moshe-parma-book",
+          "href": "/texts/hebrew/petirat-moshe-parma/",
+          "label": "פטירת משה — נוסח פרמה"
+        },
+        {
+          "id": "petirat-moshe-paris-book",
+          "href": "/texts/hebrew/petirat-moshe-paris/",
+          "label": "קטע מנוסח פריז 710"
+        }
+      ]
+    },
+    {
+      "id": "midrash-iyov-greek-2026-12-04",
+      "title": "📜 מדרש איוב הנוצרי — שלוש דרשות מן היוונית",
+      "summary": "הועלה עיבוד עברי של שלוש דרשות יווניות רצופות על איוב (CPG 4564 II–IV), העוסקות בדמותו ובייחוסו, בניסיון הראשון ובניסיון השני עד להשבתו. הדרשות משלבות מסורות על איוב שאינן מצויות בסיפור המקראי לצד פרשנות נוצרית מובהקת. הן מובאות בנפרד מ„שבחי איוב”, המימר הערבי שכבר מצוי במאגר.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 04:12:00 GMT",
+      "category": "חיבור חדש",
+      "flags": [
+        "content",
+        "greek",
+        "job",
+        "new-text"
+      ],
+      "links": [
+        {
+          "id": "midrash-iyov-greek-book",
+          "href": "/texts/greek/midrash-iyov-hanotzri/",
+          "label": "קריאה בשלוש הדרשות"
+        },
+        {
+          "id": "shivhei-iyov-book",
+          "href": "/texts/arabic/shivhei-iyov/",
+          "label": "שבחי איוב — המימר הערבי"
+        }
+      ]
+    },
+    {
+      "id": "patriarch-homily-boundaries-2026-12-04",
+      "title": "🔍 צוואות יצחק ויעקב — הבהרת גבולות היחידות בכתב־היד",
+      "summary": "המבואות והפרקים הותאמו למבנה מימרת הניחום הערבית על מות אברהם, יצחק ויעקב שבכתב־יד BnF Arabe 132. „צוואת יצחק” ו„צוואת יעקב” מוצגות כשמות עריכתיים ליחידות בתוך מימר אחד, ולא כשלוש יצירות ערביות עצמאיות; הכרזת החג הכללית, האפילוג וחתימת הדרשה הובחנו מגוף הסיפור. מסגרת המימר נשמרת בנפרד, בלי להיטמע בתוך נוסח הצוואה.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Fri, 04 Dec 2026 00:18:00 GMT",
+      "category": "תיקון והבהרת מקור",
+      "flags": [
+        "text-fix",
+        "arabic",
+        "isaac",
+        "jacob",
+        "source-audit"
+      ],
+      "links": [
+        {
+          "id": "tsavaat-yitzchak-book",
+          "href": "/texts/arabic/tsavaat-yitzchak/",
+          "label": "צוואת יצחק — גבולות היחידה"
+        },
+        {
+          "id": "tsavaat-yaakov-book",
+          "href": "/texts/arabic/tsavaat-yaakov/",
+          "label": "צוואת יעקב — גוף הצוואה והמסגרת"
+        },
+        {
+          "id": "homiletic-ark-article",
+          "href": "/articles/homiletic-ark/",
+          "label": "הדרשה כ״תיבת נח ספרותית״"
+        }
+      ]
+    },
+    {
+      "id": "maase-shlomo-source-review-2026-12-03",
+      "title": "🔍 מעשה שלמה ובניין המקדש — בדיקת הנוסח והרחבת המבוא",
+      "summary": "שמונת הפרקים והנספח נבדקו מול מקטע D במהדורת מק׳קאון; מספרי הסעיפים תואמים ולא נמצא קטע עלילתי חסר. המבוא הורחב במקבילות למסורות שלמה שבבן סירא, במלכים, אצל יוסף בן מתתיהו ובתלמוד, וכן הובהרה הזיקה ל„צוואת שלמה” בלי לזהות את כתב־יד D עם אחד מנוסחיה.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Thu, 03 Dec 2026 23:48:37 GMT",
+      "category": "בדיקת נוסח וביאור",
+      "flags": [
+        "text-update",
+        "greek",
+        "shlomo",
+        "source-audit"
+      ],
+      "links": [
+        {
+          "id": "maase-shlomo-book",
+          "href": "/texts/greek/maase-shlomo-binyan-hamikdash/",
+          "label": "המבוא והחיבור"
+        },
+        {
+          "id": "maase-shlomo-p6",
+          "href": "/texts/greek/maase-shlomo-binyan-hamikdash/page-6/",
+          "label": "הרוח שבארץ ערב — אפיפס ואבן הפינה"
+        }
+      ]
+    },
     {
       "id": "site-name-library-shelves-2026-11-24",
       "title": "🛠 שם האתר ומדפי הספרייה",
@@ -62,7 +298,11 @@
       "dateLabel": "נובמבר 2026",
       "pubDateRFC822": "Tue, 24 Nov 2026 12:00:00 GMT",
       "category": "מיתוג ועיצוב",
-      "flags": ["branding", "fix", "ux"],
+      "flags": [
+        "branding",
+        "fix",
+        "ux"
+      ],
       "links": [
         {
           "id": "library-all",
@@ -78,7 +318,12 @@
       "dateLabel": "נובמבר 2026",
       "pubDateRFC822": "Sun, 08 Nov 2026 20:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["content", "hebrew", "eliyahu", "new-text"],
+      "flags": [
+        "content",
+        "hebrew",
+        "eliyahu",
+        "new-text"
+      ],
       "links": [
         {
           "id": "eliyahu-book",
@@ -94,7 +339,12 @@
       "dateLabel": "נובמבר 2026",
       "pubDateRFC822": "Sun, 08 Nov 2026 19:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["content", "aramaic", "daniel", "new-text"],
+      "flags": [
+        "content",
+        "aramaic",
+        "daniel",
+        "new-text"
+      ],
       "links": [
         {
           "id": "daniel-syriac-book",
@@ -115,7 +365,12 @@
       "dateLabel": "נובמבר 2026",
       "pubDateRFC822": "Sun, 08 Nov 2026 18:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["content", "latin", "talmidei-yeshua", "new-text"],
+      "flags": [
+        "content",
+        "latin",
+        "talmidei-yeshua",
+        "new-text"
+      ],
       "links": [
         {
           "id": "timotheos-book",
@@ -136,7 +391,13 @@
       "dateLabel": "נובמבר 2026",
       "pubDateRFC822": "Sun, 08 Nov 2026 17:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["content", "greek", "ezra", "isaiah", "new-text"],
+      "flags": [
+        "content",
+        "greek",
+        "ezra",
+        "isaiah",
+        "new-text"
+      ],
       "links": [
         {
           "id": "esdras-book",
@@ -157,7 +418,12 @@
       "dateLabel": "נובמבר 2026",
       "pubDateRFC822": "Sun, 08 Nov 2026 16:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["content", "armenian", "daniel", "new-text"],
+      "flags": [
+        "content",
+        "armenian",
+        "daniel",
+        "new-text"
+      ],
       "links": [
         {
           "id": "daniel7-book",
@@ -173,7 +439,12 @@
       "dateLabel": "ספטמבר 2026",
       "pubDateRFC822": "Mon, 07 Sep 2026 12:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["content", "arabic", "abraham", "new-text"],
+      "flags": [
+        "content",
+        "arabic",
+        "abraham",
+        "new-text"
+      ],
       "links": [
         {
           "id": "maase-avraham-sara-book",
@@ -194,7 +465,13 @@
       "dateLabel": "ספטמבר 2026",
       "pubDateRFC822": "Mon, 07 Sep 2026 00:00:00 GMT",
       "category": "תיקון נוסח",
-      "flags": ["content", "arabic", "yitzchak", "yaakov", "text-fix"],
+      "flags": [
+        "content",
+        "arabic",
+        "yitzchak",
+        "yaakov",
+        "text-fix"
+      ],
       "links": [
         {
           "id": "yitzchak-p4",
@@ -215,7 +492,12 @@
       "dateLabel": "ספטמבר 2026",
       "pubDateRFC822": "Sun, 07 Sep 2026 00:00:00 GMT",
       "category": "חיבור חדש",
-      "flags": ["content", "arabic", "yaakov", "new-text"],
+      "flags": [
+        "content",
+        "arabic",
+        "yaakov",
+        "new-text"
+      ],
       "links": [
         {
           "id": "yaakov-book",
@@ -236,7 +518,12 @@
       "dateLabel": "ספטמבר 2026",
       "pubDateRFC822": "Sat, 05 Sep 2026 00:00:00 GMT",
       "category": "ביאור חדש",
-      "flags": ["content", "slavic", "abraham", "new-commentary"],
+      "flags": [
+        "content",
+        "slavic",
+        "abraham",
+        "new-commentary"
+      ],
       "links": [
         {
           "id": "avraham-notes-a1",
@@ -257,7 +544,9 @@
       "dateLabel": "ספטמבר 2026",
       "pubDateRFC822": "Sun, 06 Sep 2026 00:00:00 GMT",
       "category": "עדכון נוסח",
-      "flags": ["text-fix"],
+      "flags": [
+        "text-fix"
+      ],
       "links": [
         {
           "id": "sichat-moshe-text",
@@ -273,7 +562,9 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Sun, 23 Aug 2026 00:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["new-text"],
+      "flags": [
+        "new-text"
+      ],
       "links": [
         {
           "id": "tsavaat-yitzchak-text",
@@ -289,7 +580,9 @@
       "dateLabel": "ספטמבר 2026",
       "pubDateRFC822": "Sat, 05 Sep 2026 00:00:00 GMT",
       "category": "תיקון נוסח",
-      "flags": ["text-update"],
+      "flags": [
+        "text-update"
+      ],
       "links": [
         {
           "id": "sichat-moshe-read",
@@ -305,7 +598,9 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Sat, 22 Aug 2026 00:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["new-text"],
+      "flags": [
+        "new-text"
+      ],
       "links": [
         {
           "id": "sichat-moshe-text",
@@ -321,7 +616,9 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Thu, 13 Aug 2026 00:00:00 GMT",
       "category": "טקסט חדש",
-      "flags": ["new-text"]
+      "flags": [
+        "new-text"
+      ]
     },
     {
       "id": "abraham-rebrand-apocrypha",
@@ -330,7 +627,12 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Wed, 13 Aug 2026 00:00:00 GMT",
       "category": "מיתוג ועיצוב",
-      "flags": ["ux", "branding", "slavic", "abraham"]
+      "flags": [
+        "ux",
+        "branding",
+        "slavic",
+        "abraham"
+      ]
     },
     {
       "id": "abraham-c-completed",
@@ -339,7 +641,12 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Wed, 13 Aug 2026 00:00:00 GMT",
       "category": "תוכן ועדכוני נוסח",
-      "flags": ["content", "slavic", "abraham", "new-text"],
+      "flags": [
+        "content",
+        "slavic",
+        "abraham",
+        "new-text"
+      ],
       "links": [
         {
           "id": "abraham-c-index",
@@ -355,7 +662,12 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Wed, 13 Aug 2026 00:00:00 GMT",
       "category": "תוכן ועדכוני נוסח",
-      "flags": ["content", "slavic", "abraham", "fix"],
+      "flags": [
+        "content",
+        "slavic",
+        "abraham",
+        "fix"
+      ],
       "links": [
         {
           "id": "abraham-b-page15",
@@ -371,7 +683,12 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Wed, 13 Aug 2026 00:00:00 GMT",
       "category": "חווית משתמש",
-      "flags": ["ux", "slavic", "abraham", "parallel"],
+      "flags": [
+        "ux",
+        "slavic",
+        "abraham",
+        "parallel"
+      ],
       "links": [
         {
           "id": "abraham-index",
@@ -387,7 +704,12 @@
       "dateLabel": "אוגוסט 2026",
       "pubDateRFC822": "Wed, 13 Aug 2026 00:00:00 GMT",
       "category": "קטלוג ותיעוד",
-      "flags": ["content", "slavic", "abraham", "catalog"]
+      "flags": [
+        "content",
+        "slavic",
+        "abraham",
+        "catalog"
+      ]
     }
   ]
 }
