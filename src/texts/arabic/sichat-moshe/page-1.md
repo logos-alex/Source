@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 1 — פתיחה ושאלות ראשונות"
+title: "פרק א׳ — פתיחה ושאלות ראשונות"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
