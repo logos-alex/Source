@@ -199,7 +199,7 @@ try {
   failures.count += 1;
 }
 
-// דף הבית — ציטוט, הגדרה קצרה, מן האוסף, מפתח דמויות, מפתח לשונות וחתימה.
+// דף הבית — ציטוט, מפתח דמויות מרכזי, מפתח לשונות ומבחר חיבורים.
 try {
   const homeFile = "_site/index.html";
   const home = readBuiltFile(homeFile);
@@ -208,18 +208,23 @@ try {
     'class="home-entry-quote"',
     '<summary>ותרגומו</summary>',
     'class="home-description"',
-    "ספרים חיצוניים ואפוקריפה",
-    "הדים ומקבילות למסורותיהם",
-    "מן האוסף",
-    'data-home-featured="apocalypse-abraham"',
-    'data-home-featured="apoc-daniel-syriac"',
-    'data-home-featured="maase-shlomo-binyan-hamikdash"',
-    'data-home-featured="dibre-hayamim-moshe"',
-    'class="home-indexes"',
-    "לפי דמות וייחוס",
+    "ספרים חיצוניים הם חיבורים",
+    "הדים ומקבילות להם נשתמרו",
+    'class="home-collection-stats"',
+    "47 חיבורים",
+    "15 דמויות",
+    "8 לשונות מקור",
+    'class="home-figure-index"',
+    "לפי דמות",
+    'href="\${withSitePrefix("/by-figure/abraham/")}"',
+    'href="\${withSitePrefix("/by-figure/moshe/")}"',
+    'class="home-language-index"',
     "לפי לשון המקור",
     "עברית",
     "ארמית וסורית",
+    "מן האוסף",
+    "אפוקריפים קטנים:",
+    'href="\${withSitePrefix("/texts/")}#catalog-traditions"',
     'class="home-closing-epigraph"',
     "וְהַשְׁתָּא הָא חַכִּימֵי עָלְמָא",
   ];
@@ -227,15 +232,35 @@ try {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
   }
 
-  const featuredCount = (home.match(/class="home-work-card" data-home-featured=/g) || []).length;
+  const featuredCount = (home.match(/data-home-featured="[^"]+"/g) || []).length;
   if (featuredCount !== 4) {
     console.error("❌ Expected four curated homepage works, found " + featuredCount);
     failures.count += 1;
   }
 
-  for (const obsolete of ["פתח דבר מן המקורות", "דברי פתיחה", "על הספרים והמסורות", 'class="home-latest"', 'class="home-navigation"']) {
+  const smallCount = (home.match(/data-home-small-apocrypha="[^"]+"/g) || []).length;
+  if (smallCount !== 5) {
+    console.error("❌ Expected five small apocrypha on the homepage, found " + smallCount);
+    failures.count += 1;
+  }
+
+  const figureLinks = (home.match(new RegExp('href="' + sitePrefix + '/by-figure/', "g")) || []).length;
+  if (figureLinks < 15) {
+    console.error("❌ Expected all 15 figure links on the homepage, found " + figureLinks);
+    failures.count += 1;
+  }
+
+  for (const obsolete of [
+    "פתח דבר מן המקורות",
+    "דברי פתיחה",
+    "על הספרים והמסורות",
+    'class="home-latest"',
+    'class="home-navigation"',
+    "לפי דמות וייחוס",
+    'class="home-indexes"',
+  ]) {
     if (home.includes(obsolete)) {
-      console.error("❌ Homepage still contains obsolete introductory block: " + obsolete);
+      console.error("❌ Homepage still contains obsolete introductory/navigation block: " + obsolete);
       failures.count += 1;
     }
   }
