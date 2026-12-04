@@ -30,12 +30,24 @@ description: "שחזור עברי של צוואת משה על פי העד הלט
 
 ### פרקי החיבור
 
-1. [פרקים א׳–ה׳ — נאום משה וסקירת תולדות ישראל]({{ '/texts/latin/tsavaat-moshe/page-1/' | url }})
-2. [פרקים ח׳–ט׳ — הרדיפה ומעשה תקסו ושבעת בניו]({{ '/texts/latin/tsavaat-moshe/page-2/' | url }})
-3. [פרקים ו׳–ז׳ — מלכי ישראל ותקופת הרשעה]({{ '/texts/latin/tsavaat-moshe/page-3/' | url }})
-4. [פרקים י׳–י״ב — אחרית הימים ופרידת משה]({{ '/texts/latin/tsavaat-moshe/page-4/' | url }})
-5. [עדויות על סיום צוואת משה ועליית משה]({{ '/texts/latin/tsavaat-moshe/witnesses/' | url }})
-6. [מנגנון הערות והשחזור]({{ '/texts/latin/tsavaat-moshe/notes/' | url }})
+1. [פרק א׳ — נאום משה וסקירת תולדות ישראל]({{ '/texts/latin/tsavaat-moshe/page-1/' | url }})
+2. [פרק ב׳ — הכניסה לארץ וחטאי העם]({{ '/texts/latin/tsavaat-moshe/page-2/' | url }})
+3. [פרק ג׳ — חורבן ירושלים וגלות השבטים]({{ '/texts/latin/tsavaat-moshe/page-3/' | url }})
+4. [פרק ד׳ — תפילת הגולים ושיבת השבטים]({{ '/texts/latin/tsavaat-moshe/page-4/' | url }})
+5. [פרק ה׳ — שחיתות הכהונה והמשפט]({{ '/texts/latin/tsavaat-moshe/page-5/' | url }})
+6. [פרק ח׳ — הרדיפה וגזרת המילה]({{ '/texts/latin/tsavaat-moshe/page-6/' | url }})
+7. [פרק ט׳ — תקסו ושבעת בניו]({{ '/texts/latin/tsavaat-moshe/page-7/' | url }})
+8. [פרק ו׳ — הכהנים הגדולים והמלך הרשע]({{ '/texts/latin/tsavaat-moshe/page-8/' | url }})
+9. [פרק ז׳ — המלכים והצרות באחרית הימים]({{ '/texts/latin/tsavaat-moshe/page-9/' | url }})
+10. [פרק י׳ — שירת הקץ]({{ '/texts/latin/tsavaat-moshe/page-10/' | url }})
+11. [פרק יא׳ — דברי יהושע ופרידת משה]({{ '/texts/latin/tsavaat-moshe/page-11/' | url }})
+12. [פרק יב׳ — הדין והברית באחרית הימים]({{ '/texts/latin/tsavaat-moshe/page-12/' | url }})
+
+### עדויות נלוות ומנגנון הערות
+
+[עדויות על סיום צוואת משה ועליית משה]({{ '/texts/latin/tsavaat-moshe/witnesses/' | url }})
+
+[מנגנון הערות והשחזור]({{ '/texts/latin/tsavaat-moshe/notes/' | url }})
 
 ### מקורות
 
