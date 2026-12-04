@@ -49,7 +49,7 @@ description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פ
 
 ### נספח
 
-[צמתים טעוני דיון]({{ '/texts/slavic/apocalypse-abraham/a/page-18/' | url }})
+[נספח — צמתים טעוני דיון]({{ '/texts/slavic/apocalypse-abraham/a/page-18/' | url }})
 
 ### השוואה לנוסחים אחרים
 
