@@ -51,6 +51,10 @@ description: "מימר ערבי בשבח איוב, המיוחס בכתב־היד
 
 [התחל קריאה ←]({{ '/texts/arabic/shivhei-iyov/page-1/' | url }})
 
+### מאמרים לעיון
+
+על הדרשה הנוצרית כמסגרת לשימור חיבורים ומסורות ראו [הדרשה כ״תיבת נח ספרותית״](/Source/articles/homiletic-ark/); לדיון המשלים במסורות ובחיבורים שנשתמרו בספרות העברית ראו [הספרים החיצוניים בספרות העברית](/Source/articles/hebrew-apocrypha/).
+
 ### מקורות
 
 - כתב־יד: Paris, Bibliothèque nationale de France, **Arabe 74**, ff. 113r–120v.
