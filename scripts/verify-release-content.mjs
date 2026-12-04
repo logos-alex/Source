@@ -233,6 +233,49 @@ try {
   failures.count += 1;
 }
 
+// הספרייה הראשית חייבת להציג כל רשומת קטלוג פעם אחת בלבד, בשתי החטיבות הספרותיות.
+try {
+  const catalog = JSON.parse(fs.readFileSync("src/_data/sources-catalog.json", "utf8"));
+  const shelves = JSON.parse(fs.readFileSync("src/_data/catalogShelves.json", "utf8"));
+  const assigned = [...(shelves.books?.items || []), ...(shelves.traditions?.items || [])];
+  const catalogIds = catalog.map((entry) => entry.id);
+  const duplicates = assigned.filter((id, index) => assigned.indexOf(id) !== index);
+  const missing = catalogIds.filter((id) => !assigned.includes(id));
+  const extra = assigned.filter((id) => !catalogIds.includes(id));
+  if (duplicates.length || missing.length || extra.length) {
+    console.error("❌ Catalog shelf mapping mismatch", { duplicates, missing, extra });
+    failures.count += 1;
+  }
+
+  const libraryFile = "_site/texts/index.html";
+  const library = readBuiltFile(libraryFile);
+  for (const marker of [
+    "ספרים חיצוניים",
+    "אפוקריפים קטנים, מדרשים ומסורות יהודיות ונוצריות",
+    "דרכי עיון נוספות",
+    "לפי דמות וייחוס",
+    "לפי לשון המקור",
+    "לפי חלקי המקרא ומסורות נלוות",
+  ]) {
+    expectIncludes(library, marker, "library catalogue element", libraryFile, failures);
+  }
+
+  for (const id of catalogIds) {
+    const matches = library.match(new RegExp('data-catalog-id="' + id + '"', "g")) || [];
+    if (matches.length !== 1) {
+      console.error(`❌ Expected catalog entry '${id}' exactly once in ${libraryFile}, found ${matches.length}`);
+      failures.count += 1;
+    }
+  }
+  if (library.includes("חיצוניים לתורה") || library.includes("חיצוניים לנביאים") || library.includes("חיצוניים לכתובים")) {
+    console.error("❌ Primary library still displays the old Bible-section hierarchy");
+    failures.count += 1;
+  }
+} catch (error) {
+  console.error(`❌ Library catalogue verification: ${error.message}`);
+  failures.count += 1;
+}
+
 // מפתח הייחוסים חייב להציג גם את הדמויות שכבר יש להן חיבורים פעילים.
 try {
   const figureFile = "_site/by-figure/index.html";
