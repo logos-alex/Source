@@ -216,21 +216,36 @@ try {
     "8 לשונות מקור",
     'class="home-figure-index"',
     "לפי דמות",
-    'href="\${withSitePrefix("/by-figure/abraham/")}"',
-    'href="\${withSitePrefix("/by-figure/moshe/")}"',
+    'class="home-figure-index"',
     'class="home-language-index"',
     "לפי לשון המקור",
     "עברית",
     "ארמית וסורית",
     "מן האוסף",
     "אפוקריפים קטנים:",
-    'href="\${withSitePrefix("/texts/")}#catalog-traditions"',
+    "אפוקריפים קטנים:",
     'class="home-closing-epigraph"',
     "וְהַשְׁתָּא הָא חַכִּימֵי עָלְמָא",
   ];
   for (const marker of markers) {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
   }
+  for (const key of ["abraham", "moshe"]) {
+    expectIncludes(
+      home,
+      'href="' + withSitePrefix("/by-figure/" + key + "/") + '"',
+      "homepage figure link '" + key + "'",
+      homeFile,
+      failures,
+    );
+  }
+  expectIncludes(
+    home,
+    'href="' + withSitePrefix("/texts/") + "#catalog-traditions"',
+    "full small-apocrypha shelf link",
+    homeFile,
+    failures,
+  );
 
   const featuredCount = (home.match(/data-home-featured="[^"]+"/g) || []).length;
   if (featuredCount !== 4) {
