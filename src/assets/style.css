@@ -4728,3 +4728,24 @@ html[data-theme="dark"] #disqus_thread iframe {
   font-size: var(--fs-xs);
   font-style: normal;
 }
+
+/* Two principal literary groups in the unified library */
+.library-shelves--catalog .catalog-shelf {
+  padding-top: var(--s-4);
+}
+.catalog-shelf__eyebrow {
+  margin: 0 0 var(--s-1);
+  color: var(--c-accent);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.05em;
+}
+.library-classification-note {
+  max-width: 900px;
+  margin: var(--s-7) auto var(--s-8);
+  padding: var(--s-4) var(--s-5);
+  border-top: 1px solid var(--c-border-soft);
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.8;
+  text-align: center;
+}
