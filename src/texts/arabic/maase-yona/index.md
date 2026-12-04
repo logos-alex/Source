@@ -41,6 +41,10 @@ description: "מימר ערבי־נוצרי על יונה הנביא ותשוב�
 
 [הערות הנוסח והקריאות המסופקות בכתב־היד]({{ '/texts/arabic/maase-yona/notes/' | url }})
 
+### מאמרים לעיון
+
+על הדרשה הנוצרית כמסגרת לשימור מסורות וחיבורים ראו [הדרשה כ״תיבת נח ספרותית״](/Source/articles/homiletic-ark/); על המסורות המקבילות שנשתמרו בספרות העברית ראו [הספרים החיצוניים בספרות העברית](/Source/articles/hebrew-apocrypha/).
+
 ### מקורות
 
 - כתב־יד Paris, Bibliothèque nationale de France, Arabe 74, ff. 51r–78v (Ancien fonds 151).
