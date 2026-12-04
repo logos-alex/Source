@@ -1,0 +1,141 @@
+[
+  {
+    "id": "visions-apocalypses",
+    "group": "סוגה וצורת החיבור",
+    "title": "חזונות ואפוקליפסות",
+    "description": "חיבורים המתארים מראות שמימיים, תולדות מלכויות, אותות אחרית הימים וגאולה.",
+    "items": [
+      "apocalypse-abraham",
+      "sefer-hanoch-a",
+      "enoch-qumran-aramaic",
+      "vision-enoch-righteous-armenian",
+      "maale-yeshayahu",
+      "sefer-eliyahu",
+      "apoc-daniel-syriac",
+      "vision-daniel-armenian",
+      "young-daniel-syriac",
+      "chazon-daniel-aravi",
+      "chazon-daniel-kopti",
+      "apokalypsis-esdras",
+      "chazon-ezra-sofer",
+      "chazon-ezra-suri",
+      "sefer-zerubbabel"
+    ]
+  },
+  {
+    "id": "testaments",
+    "group": "סוגה וצורת החיבור",
+    "title": "צוואות",
+    "description": "חיבורים המעמידים דברי ציווי, ברכה ומוסר בפי דמות מקראית או דמות קדושה באחרית ימיה.",
+    "items": [
+      "tsavaat-yitzchak",
+      "tsavaat-yaakov",
+      "tsavaat-moshe",
+      "tsavaat-yeshua"
+    ]
+  },
+  {
+    "id": "acts-narratives",
+    "group": "סוגה וצורת החיבור",
+    "title": "מעשים וסיפורים",
+    "description": "הרחבות סיפוריות, מעשי דמויות וסיפורי חיים שנשתמרו במסורות שונות.",
+    "items": [
+      "maase-avraham-sara",
+      "maase-yitzchak",
+      "maase-yona",
+      "maase-shlomo-binyan-hamikdash",
+      "dibre-hayamim-moshe",
+      "maasei-timotheos"
+    ]
+  },
+  {
+    "id": "midrash-homily",
+    "group": "סוגה וצורת החיבור",
+    "title": "מדרשים, דרשות ושבח",
+    "description": "עיבודים מדרשיים לסיפורי המקרא, דרשות, דברי שבח ומסורות פטירה.",
+    "items": [
+      "midrash-yona-parma",
+      "midrash-iyov-hanotzri",
+      "shivhei-iyov",
+      "maalat-moshe",
+      "petirat-aharon-parma",
+      "petirat-moshe-parma",
+      "petirat-moshe-paris",
+      "clementine-homilies",
+      "clementine-homilies-greek"
+    ]
+  },
+  {
+    "id": "dialogues",
+    "group": "סוגה וצורת החיבור",
+    "title": "שיחות ודיאלוגים",
+    "description": "חיבורים הבנויים כשיחה, תפילה או דיאלוג בין אדם לאל.",
+    "items": [
+      "sichat-moshe",
+      "sichat-moshe-arabic"
+    ]
+  },
+  {
+    "id": "letters",
+    "group": "סוגה וצורת החיבור",
+    "title": "איגרות",
+    "description": "איגרות אפוקריפיות ומכתבים המיוחסים לדמויות מן המסורת הנוצרית הקדומה.",
+    "items": [
+      "letters-herod-pilate-syriac"
+    ]
+  },
+  {
+    "id": "clementine-corpus",
+    "group": "קורפוסים ומסורות",
+    "title": "הקורפוס הקלימנטיני",
+    "description": "הכרעות, הומיליות, ספרי קלמנס וחיבורים הקשורים למסורת פטרוס וקלמנס.",
+    "items": [
+      "clementos",
+      "ketav-almagal",
+      "clementine-r1",
+      "clementine-r2",
+      "clementine-r3",
+      "clementine-r4",
+      "clementine-homilies",
+      "clementine-homilies-greek",
+      "ketav-almagal-nusach-b",
+      "chazon-kifa-laklemis",
+      "glia-de-klemis"
+    ]
+  },
+  {
+    "id": "jewish-midrash",
+    "group": "מסורות",
+    "title": "מדרשים ומסורות יהודיים",
+    "description": "מדרשי יונה, משה ואהרן, מסורות פטירה ודברי שבח שנמסרו בספרות היהודית.",
+    "items": [
+      "midrash-yona-parma",
+      "maalat-moshe",
+      "petirat-aharon-parma",
+      "petirat-moshe-parma",
+      "petirat-moshe-paris",
+      "dibre-hayamim-moshe"
+    ]
+  },
+  {
+    "id": "christian-midrash",
+    "group": "מסורות",
+    "title": "מדרש ודרשה מן המסורת הנוצרית",
+    "description": "מסורות על איוב ויונה, דברי שבח ודרשות שנמסרו או יוחסו לחכמי הכנסייה הקדומים.",
+    "items": [
+      "midrash-iyov-hanotzri",
+      "shivhei-iyov",
+      "maase-yona",
+      "maase-avraham-sara"
+    ]
+  },
+  {
+    "id": "islamic-tradition",
+    "group": "מסורות",
+    "title": "מסורת אסלאמית",
+    "description": "הנוסח הערבי־אסלאמי של שיחת משה, על פי כתב־היד BnF Arabe 1945.",
+    "items": [
+      "sichat-moshe-arabic"
+    ]
+  }
+]
