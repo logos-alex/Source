@@ -154,6 +154,11 @@ eyebrow: "מאמרים ועיונים"
 
 ### מחקר
 
+- Tzahi Weiss, [“The Reception of Sefer Yetsirah and Jewish Mysticism in the Early Middle Ages”](https://doi.org/10.1353/jqr.2013.0006), *The Jewish Quarterly Review* 103, no. 1 (2013), pp. 26–46.
+- Phineas Mordell, [“The Origin of Letters and Numerals According to the Sefer Yeṣirah”](https://doi.org/10.2307/1450937), *The Jewish Quarterly Review*, n.s. 3, no. 4 (1913), pp. 517–544; and n.s. 2 (1912), pp. 557–583. Reprinted separately as *The Origin of Letters and Numerals According to the Sefer Yetzirah* (Philadelphia, 1914), pp. 49–50 for the list of books.
+- Cristina Ciucu, *Manuscrits en caractères hébreux conservés dans les bibliothèques publiques de France: Manuscrits de Kabbale I*, notice on BnF Hébreu 763 (Turnhout: Brepols, 2014), pp. 43–44.
+- Malachi Beit-Arié and Benjamin Richler, *Hebrew Manuscripts in the Vatican Library* (Vatican City, 2008), p. 239 (Vat. ebr. 299).
+- Joseph Dan, *The “Unique Cherub” Circle: A School of Mystics and Esoterics in Medieval Germany* (Tübingen: Mohr Siebeck, 1999), pp. 210–220.
 - Hillel I. Newman, “Dating Sefer Zerubavel: Dehistoricizing and Rehistoricizing a Jewish Apocalypse of Late Antiquity,” *Adamantius* 19 (2013), pp. 324–336.
 - Menahem Ben-Sasson, “The Vision of Daniel from the St. Petersburg Genizah,” *Harvard Theological Review* 115, no. 3 (2022), pp. 331–362, [DOI: 10.1017/S0017816022000220](https://doi.org/10.1017/S0017816022000220).
 - Eli Yassif, “Traces of Folk Traditions of the Second Temple Period in Rabbinic Literature,” *Journal of Jewish Studies* 39, no. 2 (1988), pp. 212–233.
