@@ -613,5 +613,61 @@
     },
     "figure": "job",
     "comingSoon": false
+  },
+  {
+    "id": "maalat-moshe",
+    "title": "מעלת משה",
+    "lang": "hebrew",
+    "description": "מדרש שבח עצמאי המציב את משה רבנו מעל אדם הראשון, נח, האבות, יוסף וששת ימי בראשית.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי על פי שכבת הטקסט של מאגרים",
+        "description": "הנוסח כפי שנמסר בעדי Cambridge Add. 495 ו־Paris BnF Heb. 710; מקומות פגומים מסומנים."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": false
+  },
+  {
+    "id": "petirat-aharon-parma",
+    "title": "מדרש פטירת אהרן",
+    "lang": "hebrew",
+    "description": "מדרש על מות אהרן, הסתלקות הבאר וענני הכבוד, פרידת משה ואהרן ומסירת בגדי הכהונה לאלעזר.",
+    "versions": {
+      "main": {
+        "title": "נוסח פרמה",
+        "description": "על פי שכבת הטקסט של מאגרים, המשויכת לכתב־יד Parma, Cod. Parm. 2785."
+      }
+    },
+    "figure": "aharon",
+    "comingSoon": false
+  },
+  {
+    "id": "petirat-moshe-parma",
+    "title": "מדרש פטירת משה — נוסח פרמה",
+    "lang": "hebrew",
+    "description": "נוסח פרמה של מדרש פטירת משה: תחנוני משה, הוויכוח עם הקב״ה, ברכות ישראל ומאבקו במלאך המוות.",
+    "versions": {
+      "main": {
+        "title": "נוסח פרמה",
+        "description": "על פי שכבת הטקסט של מאגרים, כתב־יד Parma, Cod. Parm. 2785."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": false
+  },
+  {
+    "id": "petirat-moshe-paris",
+    "title": "פטירת משה — קטע מנוסח פריז 710",
+    "lang": "hebrew",
+    "description": "קטע סיום מנוסח נוסף של מדרש פטירת משה, שנשתמר בכתב־יד פריז 710 לאחר חסר בקודקס.",
+    "versions": {
+      "main": {
+        "title": "קטע מנוסח פריז",
+        "description": "קטע מן הנוסח שבכתב־יד Paris, BnF Heb. 710; אינו חיבור שלם."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": false
   }
 ]
