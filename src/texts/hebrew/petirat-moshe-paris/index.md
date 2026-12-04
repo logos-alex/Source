@@ -30,6 +30,10 @@ description: "קטע סיום מנוסח נוסף של מדרש פטירת מש�
 2. [מאבקו של משה במלאך המוות]({{ '/texts/hebrew/petirat-moshe-paris/page-2/' | url }})
 3. [קבלת נשמת משה וקבורתו]({{ '/texts/hebrew/petirat-moshe-paris/page-3/' | url }})
 
+### המאמר על החיבורים החיצוניים בספרות העברית
+
+לדיון רחב בספרים, בחזיונות ובמסורות שנשתמרו בספרות העברית, ובדרך שבה חיבורים שלמים נקלטו בקובצי מדרש ואגדה, ראו [הספרים החיצוניים בספרות העברית](/Source/articles/hebrew-apocrypha/).
+
 ### מקורות
 
 - Paris, Bibliothèque nationale de France, Hébreu 710, קטע לאחר חסר הקודקס.
