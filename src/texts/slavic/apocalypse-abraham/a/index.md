@@ -14,7 +14,7 @@ tags:
   - texts
   - sub-intro
 permalink: /texts/slavic/apocalypse-abraham/a/
-description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פנימיים באחת־עשרה יחידות קריאה ונספח."
+description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פנימיים בתשעה עמודי קריאה רציפים ונספח."
 ---
 
 ## חזון אברהם — נוסח א'
@@ -35,22 +35,21 @@ description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פ
 
 ### תוכן הנוסח
 
-בנוסח א׳ שבעה־עשר פרקים פנימיים. החלוקה באתר שומרת על מספרי הפרקים המקוריים; כאשר מעבר בין פרקים חותך מילה או משפט, הפרקים הסמוכים מוצגים יחד ביחידת קריאה אחת. כך נשמר רצף הקריאה בלי לטשטש את מבנה העד.
+בנוסח א׳ שבעה־עשר פרקים פנימיים. לצורך הקריאה הועברו גבולות העמודים אל מקומות שבהם המשפט שלם. יחידות הקריאה מאגדות לעיתים כמה פרקים, ואילו מפת ההשוואה המקבילית שומרת על טווחי המשפטים של כל אחד משבעה־עשר הפרקים המקוריים.
 
 1. [פרק א׳ — בית תרח ואלילי המשפחה]({{ '/texts/slavic/apocalypse-abraham/a/page-1/' | url }})
 2. [פרק ב׳ — הסוחרים והאלילים שנפלו לנהר]({{ '/texts/slavic/apocalypse-abraham/a/page-2/' | url }})
 3. [פרק ג׳ — מחשבות אברהם על אפסות האלילים]({{ '/texts/slavic/apocalypse-abraham/a/page-3/' | url }})
 4. [פרק ד׳ — תוכחת אברהם לתרח]({{ '/texts/slavic/apocalypse-abraham/a/page-4/' | url }})
-5. [פרק ה׳ — בריסת נשרף באש]({{ '/texts/slavic/apocalypse-abraham/a/page-5/' | url }})
-6. [פרקים ו׳–ז׳ — חיפוש האל והקריאה מן השמים]({{ '/texts/slavic/apocalypse-abraham/a/page-6/' | url }})
-7. [פרקים ח׳–ט׳ — המסע אל חורב ועזאזל]({{ '/texts/slavic/apocalypse-abraham/a/page-7/' | url }})
-8. [פרק י׳ — עליית אברהם לשמים]({{ '/texts/slavic/apocalypse-abraham/a/page-8/' | url }})
-9. [פרק י״א — שירת השבח לקדמון ולגיבור]({{ '/texts/slavic/apocalypse-abraham/a/page-9/' | url }})
-10. [פרקים י״ב–י״ד — גן עדן, היכל ומזבח וחזון העמים]({{ '/texts/slavic/apocalypse-abraham/a/page-10/' | url }})
-11. [פרקים ט״ו–י״ז — ארבעת המורדות, האיש הנכלם ועשר המכות]({{ '/texts/slavic/apocalypse-abraham/a/page-11/' | url }})
+5. [פרקים ה׳–ז׳ — בריסת, חיפוש האל והקול מן השמים]({{ '/texts/slavic/apocalypse-abraham/a/page-5/' | url }})
+6. [פרקים ז׳–י״א — המלאך, עזאזל ושירת העלייה]({{ '/texts/slavic/apocalypse-abraham/a/page-6/' | url }})
+7. [פרקים י״א–י״ב — מראות הרקיעים והבריאה]({{ '/texts/slavic/apocalypse-abraham/a/page-7/' | url }})
+8. [פרקים י״ב–י״ד — אדם וחוה, פסל הקנאה וחורבן ההיכל]({{ '/texts/slavic/apocalypse-abraham/a/page-8/' | url }})
+9. [פרקים י״ד–י״ז — גלות, ארבעת המורדות ודין העמים]({{ '/texts/slavic/apocalypse-abraham/a/page-9/' | url }})
 
 ### נספח
-12. [צמתים טעוני דיון]({{ '/texts/slavic/apocalypse-abraham/a/page-18/' | url }})
+
+[צמתים טעוני דיון]({{ '/texts/slavic/apocalypse-abraham/a/page-18/' | url }})
 
 ### השוואה לנוסחים אחרים
 
