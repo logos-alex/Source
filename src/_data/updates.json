@@ -1,7 +1,7 @@
 {
   "release": {
-    "series": "updates-v6",
-    "id": "2026-12-04-new-publications",
+    "series": "updates-v7",
+    "id": "2026-12-05-library-reorganization",
     "minimumCardCount": 5
   },
   "upcoming": {
@@ -60,6 +60,38 @@
     ]
   },
   "items": [
+    {
+      "id": "library-reorganization-2026-12-05",
+      "title": "🛠 הספרייה נבנתה מחדש — שתי חטיבות ודרכי עיון נוספות",
+      "summary": "המדפים הראשיים לפי תורה, נביאים וכתובים הוסרו. כל הכתבים מוצגים עתה בשתי חטיבות: ספרים חיצוניים; אפוקריפים קטנים, מדרשים ומסורות יהודיות ונוצריות. מפתח הדמויות והייחוסים ומדפי לשונות המקור עומדים לצד הרשימה המאוחדת; חלוקת המקרא נשמרה כדרך עיון משנית, ונוספו מפתחות לפי סוגה ומסורת.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "category": "סידור הספרייה",
+      "flags": [
+        "site-update",
+        "catalog",
+        "figures",
+        "languages",
+        "genre"
+      ],
+      "links": [
+        {
+          "id": "library-unified",
+          "href": "/texts/",
+          "label": "אל הספרייה המאוחדת"
+        },
+        {
+          "id": "figures-index",
+          "href": "/by-figure/",
+          "label": "מפתח הדמויות והייחוסים"
+        },
+        {
+          "id": "type-index",
+          "href": "/by-type/",
+          "label": "סוגה ומסורת"
+        }
+      ]
+    },
     {
       "id": "tsavaat-moshe-2026-12-04",
       "title": "📜 צוואת משה ועלייתו — נוסח עברי משוחזר",
