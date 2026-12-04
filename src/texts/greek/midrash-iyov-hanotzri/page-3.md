@@ -5,7 +5,7 @@ description: "רכושו של איוב, נדיבותו לעניים וראשית
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: "3"
+pageNumber: 3
 version: main
 draft: false
 comingSoon: false
