@@ -65,11 +65,11 @@ description: "דברי המוסר והציווי שמסר יצחק לביתו ע
 
 ### פרקי החיבור
 
-1. [הפתיחה — בשורת מיכאל]({{ '/texts/arabic/tsavaat-yitzchak/page-1/' | url }})
+1. [פתיחת המימר ובשורת מיכאל]({{ '/texts/arabic/tsavaat-yitzchak/page-1/' | url }})
 2. [חלק א — דברי יצחק ליעקב והגנאלוגיה]({{ '/texts/arabic/tsavaat-yitzchak/page-2/' | url }})
 3. [חלק ב — הדרשה לכוהן ותחילת החזיון]({{ '/texts/arabic/tsavaat-yitzchak/page-3/' | url }})
 4. [חלק ג — נהר האש, הגיהנום והמפגש בשמים]({{ '/texts/arabic/tsavaat-yitzchak/page-4/' | url }})
-5. [חלק ד — מות יצחק והסיום]({{ '/texts/arabic/tsavaat-yitzchak/page-5/' | url }})
+5. [חלק ד — מות יצחק וחתימת המימר]({{ '/texts/arabic/tsavaat-yitzchak/page-5/' | url }})
 
 ### מקורות
 
