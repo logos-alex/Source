@@ -66,7 +66,7 @@ description: "מעשה אבינו יצחק — סיפור העקידה כפי ש
 
 הסיפור נחלק לארבעה פרקים:
 
-1. [פרק א — בשורת הולד יצחק]({{ '/texts/arabic/maase-yitzchak/page-1/' | url }})
+1. [פרק א — בשורת הולדת יצחק]({{ '/texts/arabic/maase-yitzchak/page-1/' | url }})
 2. [פרק ב — החלומות והציווי]({{ '/texts/arabic/maase-yitzchak/page-2/' | url }})
 3. [פרק ג — הדרך אל ההר]({{ '/texts/arabic/maase-yitzchak/page-3/' | url }})
 4. [פרק ד — העקידה והגאולה]({{ '/texts/arabic/maase-yitzchak/page-4/' | url }})
