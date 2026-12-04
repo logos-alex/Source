@@ -27,29 +27,25 @@ bodyClass: home-page
     </section>
 
     <section class="home-description" aria-label="על האוצר">
-      <p>ספרים חיצוניים ואפוקריפה הם חיבורים הקשורים למקרא ולדמויותיו — לעיתים מיוחסים להן — ולצדם כתבים מן המסורת הנוצרית הקדומה. הם אינם נמנים עם כ״ד ספרי המקרא; מעמדם בקאנונים הנוצריים משתנה ממסורת למסורת. הדים ומקבילות למסורותיהם נשתמרו לאורך ספרות ישראל — במדרש, בתלמוד, בפרשנות ובספרות האגדה והסוד.</p>
+      <p>ספרים חיצוניים הם חיבורים הקשורים למקרא ולדמויותיו — לעיתים מיוחסים להן — ולצדם כתבים מן המסורת הנוצרית הקדומה. הם לא נכללו בקאנון של כ״ד ספרי המקרא, ומעמדם בקאנונים הנוצריים משתנה. הדים ומקבילות להם נשתמרו גם במדרש, בתלמוד, בפרשנות ובספרות האגדה והסוד.</p>
     </section>
 
     {% set featuredWorks = [
       {
         book: "apocalypse-abraham",
         href: "/texts/slavic/apocalypse-abraham/",
-        note: "ארבעה נוסחים סלאביים של חזון עליית אברהם ומראות השמים והגאולה."
       },
       {
         book: "maase-shlomo-binyan-hamikdash",
         href: "/texts/greek/maase-shlomo-binyan-hamikdash/",
-        note: "סיפור יווני על טבעת שלמה, כינוס השדים ובניין המקדש."
       },
       {
         book: "apoc-daniel-syriac",
         href: "/texts/aramaic/apoc-daniel-syriac/",
-        note: "חזון סורי־ארמי על קורות ישראל מפרס ועילם ועד הגאולה."
       },
       {
         book: "dibre-hayamim-moshe",
         href: "/texts/hebrew/dibre-hayamim-moshe/",
-        note: "סיפור עברי על חיי משה, מלידתו ועד מותו."
       }
     ] %}
     <section class="home-featured" aria-labelledby="home-featured-title">
@@ -62,7 +58,6 @@ bodyClass: home-page
           {% set entry = featured.book | bookCatalogEntry %}
           <article class="home-work-card" data-home-featured="{{ featured.book }}">
             <h3><a href="{{ featured.href | url }}">{{ entry.title }}</a></h3>
-            <p class="home-work-card__description">{{ featured.note }}</p>
           </article>
         {% endfor %}
       </div>
