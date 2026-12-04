@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "פרק 3 — מידות ודינים"
+title: "פרק ג׳ — מידות ודינים"
 book: sichat-moshe-arabic
 source: arabic
 figure: moshe
