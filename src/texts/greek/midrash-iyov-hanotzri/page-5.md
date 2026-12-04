@@ -5,7 +5,7 @@ description: "אובדן המקנה והרכוש, בשורות מות הבנים
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: "5"
+pageNumber: 5
 version: main
 draft: false
 comingSoon: false
