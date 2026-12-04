@@ -5,7 +5,8 @@ description: "גזרת המילה, הרדיפות והעינויים."
 book: tsavaat-moshe
 source: latin
 figure: moshe
-pageNumber: 8
+pageNumber: 6
+readingOrder: 8
 version: main
 draft: false
 comingSoon: false
