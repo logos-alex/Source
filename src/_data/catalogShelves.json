@@ -1,0 +1,61 @@
+{
+  "books": {
+    "title": "ספרים חיצוניים",
+    "description": "ספרים וחיבורים בעלי מסגרת ספרותית עצמאית — חזיונות, אפוקליפסות, צוואות, ספרים וקורפוסים רחבי־מבנה.",
+    "items": [
+      "apocalypse-abraham",
+      "tsavaat-yitzchak",
+      "tsavaat-yaakov",
+      "sefer-hanoch-a",
+      "enoch-qumran-aramaic",
+      "vision-enoch-righteous-armenian",
+      "dibre-hayamim-moshe",
+      "tsavaat-moshe",
+      "maale-yeshayahu",
+      "sefer-eliyahu",
+      "apoc-daniel-syriac",
+      "vision-daniel-armenian",
+      "young-daniel-syriac",
+      "chazon-daniel-aravi",
+      "chazon-daniel-kopti",
+      "apokalypsis-esdras",
+      "chazon-ezra-sofer",
+      "chazon-ezra-suri",
+      "sefer-zerubbabel",
+      "maase-shlomo-binyan-hamikdash",
+      "clementos",
+      "tsavaat-yeshua",
+      "clementine-r1",
+      "clementine-r2",
+      "clementine-r3",
+      "clementine-r4",
+      "clementine-homilies",
+      "clementine-homilies-greek",
+      "ketav-almagal",
+      "ketav-almagal-nusach-b",
+      "chazon-kifa-laklemis",
+      "maasei-timotheos"
+    ]
+  },
+  "traditions": {
+    "title": "אפוקריפים קטנים, מדרשים ומסורות יהודיות ונוצריות",
+    "description": "מעשים, הרחבות סיפוריות, דרשות, דברי שבח, מדרשי פטירה ומסורות ממוקדות — שנשתמרו בקבצים ובעדים שונים.",
+    "items": [
+      "maase-avraham-sara",
+      "maase-yitzchak",
+      "sichat-moshe",
+      "sichat-moshe-arabic",
+      "petirat-aharon-parma",
+      "petirat-moshe-parma",
+      "petirat-moshe-paris",
+      "maalat-moshe",
+      "midrash-yona-parma",
+      "maase-yona",
+      "shivhei-iyov",
+      "midrash-iyov-hanotzri",
+      "letters-herod-pilate-syriac",
+      "glia-de-klemis",
+      "klalot-hashvatim"
+    ]
+  }
+}
