@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: "מפתח לפי סוגה ומסורת"
+description: "עיון בחיבורים לפי צורתם הספרותית ולפי המסורת שבה נשתמרו."
+permalink: /by-type/
+---
+
+<div class="text-main category-listing">
+  <header class="text-header">
+    <p class="text-header__eyebrow">מפתחות ומסננים</p>
+    <h1>לפי סוגה ומסורת</h1>
+    <p>מפתחות נוספים לצד הרשימה הכללית, הדמויות ולשונות המקור. חיבור אחד עשוי להופיע בכמה מפתחות, לפי צורתו והמסורות הקשורות בו.</p>
+  </header>
+
+  {% for groupName in ["סוגה וצורת החיבור", "קורפוסים ומסורות", "מסורות"] %}
+    <section class="facet-index-group">
+      <h2>{{ groupName }}</h2>
+      <div class="facet-index-grid">
+        {% for facet in catalogFacets %}
+          {% if facet.group == groupName %}
+            <a class="facet-index-card" href="{{ ('/by-type/' + facet.id + '/') | url }}">
+              <strong>{{ facet.title }}</strong>
+              <span>{{ facet.description }}</span>
+              <small>{{ facet.items.length }} חיבורים ←</small>
+            </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
+  <nav class="facet-backlinks" aria-label="חזרה למפתחות">
+    <a href="{{ '/texts/' | url }}">← אל הספרייה</a>
+  </nav>
+</div>
