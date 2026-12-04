@@ -5,7 +5,7 @@ description: "הניסיון השני, מחלת איוב וישיבתו על ה�
 book: midrash-iyov-hanotzri
 source: greek
 figure: job
-pageNumber: "6"
+pageNumber: 6
 version: main
 draft: false
 comingSoon: false
