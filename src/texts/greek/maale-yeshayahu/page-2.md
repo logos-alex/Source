@@ -5,7 +5,7 @@ description: "עליית ישעיהו דרך הרקיעים, מראה המלאכ
 book: maale-yeshayahu
 source: greek
 figure: isaiah
-pageNumber: "2"
+pageNumber: 2
 version: main
 draft: false
 comingSoon: false
