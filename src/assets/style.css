@@ -4749,3 +4749,76 @@ html[data-theme="dark"] #disqus_thread iframe {
   line-height: 1.8;
   text-align: center;
 }
+
+
+/* Secondary index by literary form and tradition */
+.facet-index-group {
+  max-width: var(--max-w);
+  margin: 0 auto var(--s-7);
+  padding: 0 var(--s-4);
+}
+.facet-index-group > h2 {
+  margin: 0 0 var(--s-4);
+  padding-bottom: var(--s-2);
+  border-bottom: 1px solid var(--c-border-soft);
+  color: var(--c-text);
+  font-family: var(--font-hebrew-display);
+  font-size: var(--fs-xl);
+  font-weight: 500;
+}
+.facet-index-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: var(--s-3);
+}
+.facet-index-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding: var(--s-4);
+  border: 1px solid var(--c-border-soft);
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+  color: var(--c-text);
+  text-decoration: none;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+.facet-index-card:hover,
+.facet-index-card:focus-visible {
+  border-color: var(--c-gold);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.facet-index-card strong {
+  font-family: var(--font-hebrew-display);
+  font-size: var(--fs-lg);
+  font-weight: 500;
+}
+.facet-index-card span {
+  color: var(--c-text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+}
+.facet-index-card small {
+  margin-top: auto;
+  color: var(--c-accent-ink);
+  font-size: var(--fs-xs);
+}
+.facet-backlinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-3) var(--s-5);
+  margin: var(--s-7) 0 var(--s-5);
+  color: var(--c-text-muted);
+  font-size: var(--fs-sm);
+}
+.facet-backlinks a {
+  color: var(--c-text-2);
+  text-decoration: none;
+}
+.facet-backlinks a:hover {
+  color: var(--c-accent-ink);
+  text-decoration: underline;
+}
