@@ -1477,6 +1477,41 @@ main {
   margin-top: var(--s-2);
 }
 
+/* Article index: a broad catalogue page, not a narrow reading column. */
+.articles-page .text-main--narrow {
+  max-width: var(--max-w);
+}
+.articles-page .article-index-intro {
+  max-width: var(--max-w-read);
+}
+.articles-page .article-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: var(--s-6);
+}
+.articles-page .article-list .book-card {
+  min-height: 15rem;
+}
+.articles-page .article-list .book-card h3 {
+  margin: 0 0 var(--s-3);
+}
+.articles-page .article-list .book-card p {
+  flex: 0 0 auto;
+}
+.articles-page .article-list .book-card__meta-link {
+  margin-top: auto;
+  padding-top: var(--s-3);
+}
+
+@media (max-width: 760px) {
+  .articles-page .article-list {
+    grid-template-columns: 1fr;
+  }
+  .articles-page .article-list .book-card {
+    min-height: 0;
+  }
+}
+
 /* --------------------------- Text Page ----------------------------- */
 .text-main > header.text-header {
   margin-bottom: var(--s-6);
