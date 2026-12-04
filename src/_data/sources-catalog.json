@@ -669,5 +669,19 @@
     },
     "figure": "moshe",
     "comingSoon": false
+  },
+  {
+    "id": "midrash-yona-parma",
+    "title": "מדרש יונה — נוסח פרמה",
+    "lang": "hebrew",
+    "description": "ילקוט מדרשי על יונה הנביא ותשובת נינווה, על פי כתב־יד פרמה 2295; משלב את מדרש תשובת יונה הנביא עם פרקי דרבי אליעזר י׳.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי על פי עד פרמה",
+        "description": "נוסח ילקוטי מורכב; החטיבות ומקורותיהן מובחנים במבוא ובהערות."
+      }
+    },
+    "figure": "yonah",
+    "comingSoon": false
   }
 ]
