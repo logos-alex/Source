@@ -63,7 +63,7 @@ description: 'דברי החסד והציווי שמסר יעקב אבינו לב
 
 ### גוף יחידת יעקב
 
-1. [פתיחת היחידה — צו המלאך לכתוב את הצוואה]({{ '/texts/arabic/tsavaat-yaakov/page-1/' | url }})
+1. [פתיחת יחידת יעקב — צו המלאך לכתוב את הצוואה]({{ '/texts/arabic/tsavaat-yaakov/page-1/' | url }})
 2. [חלק א — יעקב במצרים ודברי המלאך אליו]({{ '/texts/arabic/tsavaat-yaakov/page-2/' | url }})
 3. [חלק ב — פרידת המלאך והשבועה ליוסף]({{ '/texts/arabic/tsavaat-yaakov/page-3/' | url }})
 4. [חלק ג — ברכת אפרים ומנשה וברכת השבטים]({{ '/texts/arabic/tsavaat-yaakov/page-4/' | url }})
