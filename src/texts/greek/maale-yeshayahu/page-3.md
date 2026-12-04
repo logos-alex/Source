@@ -13,7 +13,7 @@ tags:
   - greek
   - isaiah
   - texts
-permalink: "/texts/greek/maale-yeshayahu/page-3/"
+permalink: /texts/greek/maale-yeshayahu/page-3/
 ---
 
 ## יחידה ג׳ — מראה האדון, הספר ושיבת ישעיהו
