@@ -331,7 +331,7 @@
                 <div class="dropdown-content">
                     <a href="{{ '/texts/' | url }}">כל הספרייה</a>
                     {% for sectionKey in bibleSectionOrder %}
-                    <a href="{{ ('/texts/#' + sectionKey) | url }}">{{ bibleSections.sections[sectionKey].title }}</a>
+                    <a href="{{ ('/by-section/' + sectionKey + '/') | url }}">{{ bibleSections.sections[sectionKey].title }}</a>
                     {% endfor %}
                 </div>
             </div>
@@ -373,7 +373,7 @@
             <ul>
               <li><a href="{{ '/texts/' | url }}">כל הספרייה</a></li>
               {% for sectionKey in bibleSectionOrder %}
-              <li><a href="{{ ('/texts/#' + sectionKey) | url }}">{{ bibleSections.sections[sectionKey].title }}</a></li>
+              <li><a href="{{ ('/by-section/' + sectionKey + '/') | url }}">{{ bibleSections.sections[sectionKey].title }}</a></li>
               {% endfor %}
               <li><a href="{{ '/articles/' | url }}">מאמרים ועיונים</a></li>
               <li><a href="{{ '/search/' | url }}">חיפוש באוצר</a></li>
