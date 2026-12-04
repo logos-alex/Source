@@ -41,3 +41,4 @@ description: "מדרש על מות אהרן, הסתלקות הבאר וענני 
 
 - כתב־יד Parma, Biblioteca Palatina, Cod. Parm. 2785, „חופת אליהו”, דפים 133v–135v (מספור כתב־היד; דפוס המקור 91–95).
 - [מדרש פטירת אהרן — מאגרים](https://maagarim.hebrew-academy.org.il/Pages/PMain.aspx?mishibbur=885000&page=1).
+- **מקבילה לקטע על החמה והלבנה בלבד:** [מדרש על פטירת אהרן, אוצר מדרשים](https://www.sefaria.org/Otzar_Midrashim%2C_Aharon%2C_Midrash_on_the_Death_of_Aharon.3), על פי „בית המדרש”, חדר א׳. הקטע מובא בנפרד ואינו מיוחס לעד פרמה.
