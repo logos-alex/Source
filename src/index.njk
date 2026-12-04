@@ -138,6 +138,15 @@ bodyClass: home-page
             {% endfor %}
           </div>
         </section>
+        <section class="home-navigation__group">
+          <h3>לפי חלקי המקרא</h3>
+          <div class="home-navigation__links">
+            {% for sectionKey in bibleSectionOrder %}
+              <a href="{{ ('/texts/#' + sectionKey) | url }}">{{ bibleSections.sections[sectionKey].title }}</a>
+            {% endfor %}
+          </div>
+          <small>מפתח משני לפי מקומה של הדמות במקרא</small>
+        </section>
         <a class="home-navigation__feature" href="{{ '/search/' | url }}">
           <span>איתור ועיון</span>
           <strong>חיפוש באוצר</strong>
