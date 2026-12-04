@@ -4700,3 +4700,31 @@ html[data-theme="dark"] #disqus_thread iframe {
     margin-inline-start: 0;
   }
 }
+
+
+/* Closing epigraph on the home page */
+.home-page .home-closing-epigraph {
+  max-width: 820px;
+  margin: var(--s-7) auto var(--s-5);
+  padding: var(--s-5) var(--s-3) 0;
+  border-top: 1px solid var(--c-border-soft);
+  text-align: center;
+}
+.home-page .home-closing-epigraph blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--c-text);
+  font-family: var(--font-hebrew-display);
+  font-size: clamp(1.05rem, 1.9vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.9;
+}
+.home-page .home-closing-epigraph cite {
+  display: block;
+  margin-top: var(--s-2);
+  color: var(--c-text-muted);
+  font-size: var(--fs-xs);
+  font-style: normal;
+}
