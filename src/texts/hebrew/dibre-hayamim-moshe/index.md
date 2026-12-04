@@ -32,11 +32,25 @@ description: "סיפור מדרשי רצוף על משה, מלידתו במצר�
 
 ### פרקי החיבור
 
-1. [חלום פרעה, גזרת ההריגה ולידת משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-1/' | url }})
-2. [ילדות משה, בריחתו וכיבוש כוש]({{ '/texts/hebrew/dibre-hayamim-moshe/page-2/' | url }})
-3. [משה בכוש, בלעם ופרעה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-3/' | url }})
-4. [מדין, המטה ושליחות משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-4/' | url }})
-5. [המכות, יציאת מצרים ומתן התורה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-5/' | url }})
+1. [פרק א — חלום פרעה והטלה המכריע]({{ '/texts/hebrew/dibre-hayamim-moshe/page-1/' | url }})
+2. [פרק ב — גזרת פרעה והמיילדות]({{ '/texts/hebrew/dibre-hayamim-moshe/page-2/' | url }})
+3. [פרק ג — עמרם, יוכבד ולידת משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-3/' | url }})
+4. [פרק ד — הצלת משה בידי בת פרעה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-4/' | url }})
+5. [פרק ה — שמותיו של משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-5/' | url }})
+6. [פרק ו — מבחן העטרה והגחלת]({{ '/texts/hebrew/dibre-hayamim-moshe/page-6/' | url }})
+7. [פרק ז — משה יוצא אל אחיו]({{ '/texts/hebrew/dibre-hayamim-moshe/page-7/' | url }})
+8. [פרק ח — מלחמת כוש ומצור הנחשים]({{ '/texts/hebrew/dibre-hayamim-moshe/page-8/' | url }})
+9. [פרק ט — בריחת משה ומלכותו בכוש]({{ '/texts/hebrew/dibre-hayamim-moshe/page-9/' | url }})
+10. [פרק י — עצת האפרוחים וכיבוש העיר]({{ '/texts/hebrew/dibre-hayamim-moshe/page-10/' | url }})
+11. [פרק יא — בלעם במצרים וגזרת פרעה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-11/' | url }})
+12. [פרק יב — שיבת משה מכוש]({{ '/texts/hebrew/dibre-hayamim-moshe/page-12/' | url }})
+13. [פרק יג — משה ובנות רעואל]({{ '/texts/hebrew/dibre-hayamim-moshe/page-13/' | url }})
+14. [פרק יד — המטה הקדום]({{ '/texts/hebrew/dibre-hayamim-moshe/page-14/' | url }})
+15. [פרק טו — צפורה ובני משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-15/' | url }})
+16. [פרק טז — הסנה ושליחות משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-16/' | url }})
+17. [פרק יז — משה ואהרן לפני פרעה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-17/' | url }})
+18. [פרק יח — מכות מצרים]({{ '/texts/hebrew/dibre-hayamim-moshe/page-18/' | url }})
+19. [פרק יט — יציאת מצרים, המדבר ומות משה]({{ '/texts/hebrew/dibre-hayamim-moshe/page-19/' | url }})
 
 ### מקורות
 
