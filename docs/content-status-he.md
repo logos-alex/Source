@@ -6,7 +6,7 @@
 |---|---:|
 | סה"כ ספרים | 36 |
 | סה"כ פרקים | 173 |
-| סה"כ הערות שוליים | 123 |
+| סה"כ הערות שוליים | 124 |
 | סה"כ מילים (בערך) | 53,544 |
 | ספרים עם תצוגה מקבילית | 10 |
 | ספרים בהכנה (comingSoon) | 24 |
@@ -39,7 +39,7 @@
 | maale-yeshayahu | greek | isaiah | 7 | 5 | 2,256 |  | 0 |
 | maase-avraham-sara | arabic | abraham | 8 | 4 | 2,873 |  | 0 |
 | maase-yitzchak | arabic | yitzchak | 4 | 4 | 1,883 |  | 0 |
-| maasei-timotheos | latin | talmidei-yeshua | 8 | 3 | 816 |  | 0 |
+| maasei-timotheos | latin | talmidei-yeshua | 8 | 4 | 816 |  | 0 |
 | sefer-eliyahu | hebrew | eliyahu | 3 | 0 | 1,001 |  | 0 |
 | sefer-hanoch-a | greek | enoch | 0 | 0 | 0 |  | 0 |
 | sefer-zerubbabel | hebrew | zerubbabel | 0 | 0 | 0 |  | 0 |
