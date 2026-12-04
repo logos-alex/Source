@@ -82,9 +82,9 @@ eyebrow: "מאמרים ועיונים"
 
 דוגמה חשובה מצויה בתוספות היווניות לספר דניאל. לצד נוסח דניאל שבמסורת המסורה נשתמרו ביוונית סיפורים וקטעים נוספים, ובהם תפילת עזריה ושירת שלושת הנערים, סיפור שושנה והזקנים, וסיפור בל והדרקון. אלה אינם קישוטים זעירים לסיפור הקיים, אלא יחידות בעלות עלילה, דמויות ומסגרת משלהן.
 
-**סיפור בל** מספר כיצד דניאל חושף את תרמית כוהני האליל: הם נכנסים בלילה למקדש דרך מעבר נסתר, אוכלים את המזון שהונח לפני הפסל, ואחר כך טוענים שבל הוא שאכלו. הסיפור נשתמר גם בזיקה למקורות יהודיים. בבראשית רבה ס״ח, י״ב נדרש הפסוק ״והנה מלאכי אלהים עולים ויורדים בו״ על דניאל, שעלה והוציא מפי בל את אשר בלע; הדרשה קושרת זאת לפסוק בירמיהו: ״ופקדתי על בל בבבל והוצאתי את בלעו מפיו״ (ירמיהו נ״א, מ״ד). לפנינו לא הסיפור הארוך במלואו, אלא רמיזה מדרשית מובהקת למסורת דניאל ובל.
+**סיפור בל** מספר כיצד דניאל חושף את תרמית כוהני האליל: הם נכנסים בלילה למקדש דרך מעבר נסתר, אוכלים את המזון שהונח לפני הפסל, ואחר כך טוענים שבל הוא שאכלו. הסיפור נשתמר גם בזיקה למקורות יהודיים. ב<a href="https://www.sefaria.org/Bereshit_Rabbah.68.12?lang=he">בראשית רבה ס״ח, י״ב</a> נדרש הפסוק ״והנה מלאכי אלהים עולים ויורדים בו״ על דניאל, שעלה והוציא מפי בל את אשר בלע; הדרשה קושרת זאת לפסוק בירמיהו: ״ופקדתי על בל בבבל והוצאתי את בלעו מפיו״ (ירמיהו נ״א, מ״ד). לפנינו לא הסיפור הארוך במלואו, אלא רמיזה מדרשית מובהקת למסורת דניאל ובל.
 
-יש כאן גם פרט נוסח חשוב. לפי עיונו של אלי יסיף, בכתב־היד הנחשב אמין יותר של בראשית רבה נשמרת הרמיזה הקצרה לבל; התוספת על הדרקון או התנין מופיעה בנוסחים מודפסים מאוחרים יותר, ואין לראות בה בהכרח חלק מן השכבה הקדומה של המדרש. לכן אין לערבב בין המסורת על בל לבין כל פרט מסיפור הדרקון, ואין להפוך את נוסח הדפוס המאוחר לעדות קדומה בלי בדיקה.
+יש כאן גם פרט נוסח חשוב. לפי עיונו של <a href="https://www.academia.edu/76181382/Eli_Yassif_Traces_of_Folk_Traditions_of_the_Second_Temple_Period_in_Rabbinic_Literature_Journal_of_Jewish_Studies_vol_39_no_2_Autumn_1988_212_233">אלי יסיף</a>, בכתב־היד הנחשב אמין יותר של בראשית רבה נשמרת הרמיזה הקצרה לבל; התוספת על הדרקון או התנין מופיעה בנוסחים מודפסים מאוחרים יותר, ואין לראות בה בהכרח חלק מן השכבה הקדומה של המדרש. לכן אין לערבב בין המסורת על בל לבין כל פרט מסיפור הדרקון, ואין להפוך את נוסח הדפוס המאוחר לעדות קדומה בלי בדיקה.
 
 גם סיפור שושנה והזקנים מזמין השוואה למסורות על שני זקנים בבבל שניסו לפתות נשים. אך דמיון זהיר אינו מספיק כדי לקבוע שמדובר באותו סיפור. יסיף מצביע על הדמיון שבמוטיב הזקנים, ובה בעת מזהיר שאין בידינו להוכיח זיקה ספרותית ישירה בין הסיפורים: העלילות והמבנים שונים. זו דוגמה טובה להבחנה הנדרשת בין מסורת מקבילה לבין זהות של מקור.
 
@@ -110,17 +110,17 @@ eyebrow: "מאמרים ועיונים"
 
 ### מקורות עבריים ומדרשיים
 
-- *ספר אליהו*, בתוך: אדולף ילינק, *בית המדרש*, חלק ג׳; וכן הנוסח המובא ב[אוצר המדרשים — ספר אליהו](https://www.sefaria.org/Otzar_Midrashim%2C_Sefer_Eliyahu).
-- *ספר זרובבל*, בתוך: אלי יסיף (מהדיר), *ספר הזכרונות הוא דברי הימים לירחמיאל* (תל אביב, 2001), עמ׳ 427–435.
-- בראשית רבה ס״ח, י״ב; י״ט, י״ב.
+- *ספר אליהו*, בתוך: אדולף ילינק, *בית המדרש*, חלק ג׳; וכן [הקדמת אוצר המדרשים לספר אליהו](https://www.sefaria.org/Otzar_Midrashim%2C_Sefer_Eliyahu%2C_Introduction.3).
+- *ספר זרובבל*, בתוך: אלי יסיף (מהדיר), *ספר הזכרונות הוא דברי הימים לירחמיאל* (תל אביב, 2001), עמ׳ 427–435; ראו גם את [מחקרו של הילל ניומן על תיארוך ספר זרובבל](https://cris.haifa.ac.il/en/publications/dating-sefer-zerubavel-dehistoricizing-and-rehistoricizing-a-jewi/).
+- [בראשית רבה ס״ח, י״ב](https://www.sefaria.org/Bereshit_Rabbah.68.12?lang=he); בראשית רבה י״ט, י״ב.
 - תלמוד בבלי, סנהדרין צ״ג ע״א; תענית כ״ג ע״א.
-- *ספר היכלות* (המכונה במחקר *חנוך השלישי*); Philip S. Alexander, “3 (Hebrew Apocalypse of) Enoch,” בתוך: James H. Charlesworth (ed.), *The Old Testament Pseudepigrapha*, vol. 1 (1983), pp. 223–315.
+- *ספר היכלות* (המכונה במחקר *חנוך השלישי*); Philip S. Alexander, “3 (Hebrew Apocalypse of) Enoch,” בתוך: James H. Charlesworth (ed.), *The Old Testament Pseudepigrapha*, vol. 1 (1983), pp. 223–315. ראו גם את [הערך על חנוך ג׳ בספריית פוזן](https://www.posenlibrary.com/entry/3-enoch).
 
 ### מחקר
 
 - Hillel I. Newman, “Dating Sefer Zerubavel: Dehistoricizing and Rehistoricizing a Jewish Apocalypse of Late Antiquity,” *Adamantius* 19 (2013), pp. 324–336.
 - Eli Yassif, “Traces of Folk Traditions of the Second Temple Period in Rabbinic Literature,” *Journal of Jewish Studies* 39, no. 2 (1988), pp. 212–233.
-- Aaron Koller, “A More Religious Megillah: The Jewish-Greek Version of Esther,” *TheTorah.com* (2014).
+- Aaron Koller, [“A More Religious Megillah: The Jewish-Greek Version of Esther”](https://www.thetorah.com/article/a-more-religious-megillah-the-jewish-greek-version-of-esther), *TheTorah.com* (2014).
 - Ra‘anan Boustan and Patrick G. McCullough, “Apocalyptic Literature and the Study of Early Jewish Mysticism,” בתוך: *The Oxford Handbook of Apocalyptic Literature*.
 - Philip S. Alexander, “3 (Hebrew Apocalypse of) Enoch,” בתוך: *The Old Testament Pseudepigrapha*, vol. 1 (1983), pp. 223–315.
 
