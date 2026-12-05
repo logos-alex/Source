@@ -42,7 +42,7 @@ bodyClass: home-page
         <h3>החיבורים החדשים</h3>
         <ul>
           {% for link in updates.spotlight.links %}
-          <li><a href="{{ link.href | url }}" data-home-spotlight-link="{{ link.id }}">{{ link.label }} <span aria-hidden="true">←</span></a></li>
+          <li><a href="{{ link.href | url }}" data-home-spotlight-link="{{ link.id }}">{{ link.label }}</a></li>
           {% endfor %}
         </ul>
       </div>
