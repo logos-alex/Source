@@ -215,7 +215,7 @@ try {
     "הדים ומקבילות להם נשתמרו",
     'class="home-collection-stats"',
     `${catalogCount} חיבורים`,
-    "15 דמויות",
+    "15 ייחוסים",
     "8 לשונות מקור",
     'class="home-figure-index"',
     "לפי ייחוס",
