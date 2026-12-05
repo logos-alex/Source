@@ -489,6 +489,82 @@ try {
   failures.count += 1;
 }
 
+
+// מאמרים: כל עמודי המדור מסומנים בניווט, וכל עמוד מאמר מופיע במפת האתר.
+try {
+  const articleRoot = "_site/articles";
+  const articleFiles = [];
+  const collectArticleFiles = (directory) => {
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      const fullPath = `${directory}/${entry.name}`;
+      if (entry.isDirectory()) {
+        collectArticleFiles(fullPath);
+      } else if (entry.isFile() && entry.name === "index.html") {
+        articleFiles.push(fullPath);
+      }
+    }
+  };
+  collectArticleFiles(articleRoot);
+
+  if (articleFiles.length === 0) {
+    throw new Error("No built article pages found");
+  }
+
+  const sitemapFile = "_site/sitemap.xml";
+  const sitemap = readBuiltFile(sitemapFile);
+  const sitemapLocations = [
+    ...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g),
+  ].map((match) => match[1]);
+  if (new Set(sitemapLocations).size !== sitemapLocations.length) {
+    console.error("❌ Sitemap contains duplicate URLs");
+    failures.count += 1;
+  }
+
+  for (const file of articleFiles) {
+    const html = readBuiltFile(file);
+    const mainNav = html.match(/<nav id="mainNav"[\s\S]*?<\/nav>/)?.[0] || "";
+    expectIncludes(
+      mainNav,
+      `href="${withSitePrefix("/articles/")}" aria-current="page"`,
+      "current article section in main navigation",
+      file,
+      failures,
+    );
+
+    const route = file
+      .slice("_site".length)
+      .replace(/index\.html$/, "");
+    const publicUrl = `${site.origin}${withSitePrefix(route)}`;
+    expectIncludes(
+      sitemap,
+      `<loc>${publicUrl}</loc>`,
+      "article URL in sitemap",
+      sitemapFile,
+      failures,
+    );
+  }
+
+  const facets = JSON.parse(
+    fs.readFileSync("src/_data/catalogFacets.json", "utf8"),
+  );
+  for (const route of [
+    "/by-type/",
+    ...facets.map((facet) => `/by-type/${facet.id}/`),
+  ]) {
+    const publicUrl = `${site.origin}${withSitePrefix(route)}`;
+    expectIncludes(
+      sitemap,
+      `<loc>${publicUrl}</loc>`,
+      `genre/tradition index URL '${route}' in sitemap`,
+      sitemapFile,
+      failures,
+    );
+  }
+} catch (error) {
+  console.error(`❌ Article navigation and sitemap verification: ${error.message}`);
+  failures.count += 1;
+}
+
 if (failures.count > 0) {
   console.error(
     `\nRelease-content verification failed with ${failures.count} issue(s).`,
