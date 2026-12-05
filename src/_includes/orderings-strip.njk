@@ -1,25 +1,9 @@
-{# --- מיונים נוספים — מדורי עיון משניים --- #}
-<section class="library-alt" aria-label="דרכי עיון נוספות">
-  <h2 class="library-alt__title">דרכי עיון נוספות</h2>
+{# --- מפתחות משלימים — אינם מחליפים את שני מיוני הספרייה הראשיים --- #}
+<section class="library-alt" aria-label="מפתחות משלימים">
+  <h2 class="library-alt__title">מפתחות משלימים</h2>
   <div class="library-alt__row">
     <div class="library-alt__group">
-      <h3>לפי דמות וייחוס</h3>
-      <p class="lang-strip">
-        {% for figureKey in figureCatalogKeys %}
-        <a href="{{ ('/by-figure/' + figureKey + '/') | url }}" class="lang-strip__link">{{ figures[figureKey] or figureKey }}</a>{% if not loop.last %}<span class="lang-strip__sep" aria-hidden="true">·</span>{% endif %}
-        {% endfor %}
-      </p>
-    </div>
-    <div class="library-alt__group">
-      <h3>לפי לשון המקור</h3>
-      <p class="lang-strip">
-        {% for langSlug, langEntry in languages %}
-        <a href="{{ ('/texts/' + langSlug + '/') | url }}" class="lang-strip__link">{{ langEntry.label }}</a>{% if not loop.last %}<span class="lang-strip__sep" aria-hidden="true">·</span>{% endif %}
-        {% endfor %}
-      </p>
-    </div>
-    <div class="library-alt__group">
-      <h3>לפי חלקי המקרא ומסורות נלוות</h3>
+      <h3>לפי חלקי המקרא</h3>
       <p class="lang-strip">
         {% for sectionKey in bibleSectionOrder %}
         <a href="{{ ('/by-section/' + sectionKey + '/') | url }}" class="lang-strip__link">{{ bibleSections.sections[sectionKey].title }}</a>{% if not loop.last %}<span class="lang-strip__sep" aria-hidden="true">·</span>{% endif %}
