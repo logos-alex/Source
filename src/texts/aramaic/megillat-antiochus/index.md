@@ -31,5 +31,4 @@ description: "המגילה הארמית על גזרות אנטיוכוס ומע�
 
 - British Library, Or. 5866, ff. 105v–110r.
 - Menahem Zevi Kaddari, *Megillat Antiochus ha-aramit*, *Bar-Ilan Annual* 1 (1963), pp. 81–105.
-- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/megillat-antiokhus/), הכוללת תעתיק ארמי, תרגום עברי, תרגום יידי ותרגום אנגלי.
 - [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}).
