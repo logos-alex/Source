@@ -6,7 +6,6 @@ version: main
 source: hebrew
 figure: chachmei-yisrael
 pageNumber: 0
-customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -23,9 +22,6 @@ description: "עיבוד מדרשי של מגילת אנטיוכוס, בלשון
 
 הנוסח העברי המובא כאן הוא תעתיק מנוקד שפורסם ב־Open Siddur Project.
 
-### יחידת הקריאה
-
-1. [מעשה חנוכה ב׳ — הנוסח העברי]({{ '/texts/hebrew/maase-hanukkah-b/page-1/' | url }})
 
 ### מקורות
 
