@@ -396,9 +396,21 @@ try {
     const tocHeading = html.indexOf('id="table-of-contents"');
     const tocCount = (html.match(/id="table-of-contents"/g) || []).length;
 
-    if (articleEnd < 0 || tocBlock < articleEnd || tocHeading < articleEnd || tocCount !== 1) {
+    const tocEnd = tocBlock >= 0 ? html.indexOf("</div>", tocBlock) : -1;
+    const tocHtml = tocBlock >= 0 && tocEnd > tocBlock ? html.slice(tocBlock, tocEnd) : "";
+    const misplacedEditorialHeading =
+      /<h[1-6]\\b[^>]*>\\s*(?:מקורות|ה?מאמר(?:ים)?|מהדורת|הערות|נספח|ביבליוגרפיה)/.test(tocHtml);
+
+    if (
+      articleEnd < 0 ||
+      tocBlock < articleEnd ||
+      tocHeading < articleEnd ||
+      tocCount !== 1 ||
+      tocEnd < 0 ||
+      misplacedEditorialHeading
+    ) {
       console.error(
-        `❌ Custom table of contents for ${bookPath} is missing, duplicated, or still inside the introduction body`,
+        `❌ Custom table of contents for ${bookPath} is missing, duplicated, still inside the introduction, or includes following editorial sections`,
       );
       failures.count += 1;
     }
