@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "חלק ג׳ — החסיד העיוור והשולחן מן השמים"
-description: "החסיד העיוור על האי, מעשי עיסא וחתימת הסיפור."
+description: "החסיד העיוור על האי, מעשי ישוע והשולחן מן השמים."
 book: maase-maryam-isa
 source: arabic
 figure: talmidei-yeshua
