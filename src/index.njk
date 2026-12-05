@@ -56,7 +56,7 @@ bodyClass: home-page
 
     <section class="home-figure-index" aria-labelledby="home-figure-title">
       <div class="home-section-heading">
-        <h2 id="home-figure-title">לפי דמות</h2>
+        <h2 id="home-figure-title">לפי ייחוס</h2>
       </div>
       <ul class="home-figure-grid">
         {% for figureKey in figureCatalogKeys %}
@@ -73,7 +73,7 @@ bodyClass: home-page
     </section>
 
     <section class="home-language-index" aria-label="לפי לשון המקור">
-      <h2>לפי לשון המקור</h2>
+      <h2>לפי שפה</h2>
       <ul class="home-language-list">
         {% for langSlug, langEntry in languages %}
           <li><a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a></li>
