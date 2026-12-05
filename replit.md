@@ -4,7 +4,7 @@
 
 ספרייה עברית של ספרים חיצוניים, חזיונות ומסורות קדומות שנשתמרו בלשונות שונות ובכתבי־יד. האתר מציג תרגומים, נוסחים, מבואות וביאורים מתוך העדים והמהדורות ששרדו.
 
-ניווט כפול: לפי לשון הכתבים (8 שפות) ולפי דמות מקראית מייחסת.
+שני צירי המיון העיקריים: לפי ייחוס ולפי שפה. כל דף מיון מפריד בין שתי החטיבות הספרותיות: ספרים חיצוניים; אפוקריפים קטנים, מדרשים ומסורות יהודיות ונוצריות.
 
 **Production:** https://logos-alex.github.io/Source/
 **Repository:** GitHub (with GitHub Actions auto-deploy)
@@ -16,7 +16,7 @@
 ```
 src/
 ├── _data/
-│   ├── figures.json            # figure keys → Hebrew names
+│   ├── figures.json            # attribution keys → Hebrew labels
 │   ├── languages.json          # language keys → Hebrew names
 │   ├── sources-catalog.json    # Full catalog of books with metadata
 │   ├── figureCatalogKeys.json  # List of active figure keys
@@ -74,11 +74,11 @@ src/
 │       ├── chazon-ezra-sofer/         # 8 pages
 │       ├── maasei-timotheos/          # 8 pages
 │       └── klalot-hashvatim/          # 14 pages
-├── by-figure/                 # Figure index pages (abraham, daniel, enoch, ezra, isaiah, zerubbabel, talmidei-yeshua)
+├── by-figure/                 # Attribution index pages (abraham, daniel, enoch, ezra, isaiah, zerubbabel, talmidei-yeshua)
 ├── scripts/                   # CI/verify scripts (16 verifiers)
 ├── index.njk                  # Homepage
-├── texts.njk                  # Source directory (8 languages)
-├── by-figure.njk              # Figure collection pages (pagination)
+├── texts.njk                  # Library catalogue (literary shelves + attribution/language indexes)
+├── by-figure.njk (מפתח לפי ייחוס)              # Attribution collection pages (pagination)
 ├── search.njk                 # Pagefind search page
 ├── updates.njk                # Updates/changelog page
 ├── updates-feed.njk           # RSS feed (/updates/feed.xml)
@@ -133,7 +133,7 @@ src/
 - **Books with chapters:** 25 (across 8 source languages)
 - **Books in index-only/coming-soon:** 1 (tsavaat-yeshua)
 - **Source languages:** Hebrew, Slavic, Aramaic, Arabic, Greek, Armenian, Geez, Latin
-- **Figure categories:** 7 (Abraham, Daniel, Enoch, Ezra, Isaiah, Zerubbabel, Talmidei Yeshua)
+- **Attribution categories:** 7 (Abraham, Daniel, Enoch, Ezra, Isaiah, Zerubbabel, Talmidei Yeshua)
 - **CI verification scripts:** 16 (all pass)
 
 **מקור נתונים מומלץ:** `docs/content-status-he.md` (נוצר ע״י `npm run report:content`)
