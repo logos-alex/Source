@@ -26,6 +26,28 @@ bodyClass: home-page
   </section>
 
   <main class="home-content">
+    {% if updates.spotlight %}
+    <section class="home-current-focus" aria-labelledby="home-current-focus-title" data-home-current-focus="{{ updates.spotlight.id }}">
+      <div class="home-current-focus__intro">
+        <p class="home-current-focus__eyebrow">{{ updates.spotlight.eyebrow }}</p>
+        <h2 id="home-current-focus-title">{{ updates.spotlight.title }}</h2>
+        <p class="home-current-focus__summary">{{ updates.spotlight.summary }}</p>
+        <p class="home-current-focus__note">{{ updates.spotlight.note }}</p>
+        <div class="home-current-focus__actions">
+          <a class="home-current-focus__primary" href="{{ updates.spotlight.primaryLink.href | url }}" data-home-spotlight-primary="{{ updates.spotlight.primaryLink.id }}">{{ updates.spotlight.primaryLink.label }} ←</a>
+          <a class="home-current-focus__all-updates" href="{{ updates.spotlight.updatesLink.href | url }}">{{ updates.spotlight.updatesLink.label }} ←</a>
+        </div>
+      </div>
+      <div class="home-current-focus__works">
+        <h3>החיבורים החדשים</h3>
+        <ul>
+          {% for link in updates.spotlight.links %}
+          <li><a href="{{ link.href | url }}" data-home-spotlight-link="{{ link.id }}">{{ link.label }} <span aria-hidden="true">←</span></a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+    {% endif %}
     <section class="home-entry-quote" aria-label="חזון עזרא י״ד">
       <div class="opening-quote">
         <blockquote class="opening-text opening-text--transliteration" lang="syc-Hebr" dir="rtl">
