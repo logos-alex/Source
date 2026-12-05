@@ -31,5 +31,4 @@ description: "ליקוט מדרשי מורכב המשזר כמה מסורות ע
 
 - יהודה דוד אייזנשטיין, *אוצר המדרשים*, ניו־יורק 1915, עמ׳ 192–194.
 - הערת המקור במהדורה מפנה גם ל*בית המדרש*, חדר א׳, עמ׳ 132, ולכתב־יד Leipzig, Raths-Bibliothek, cod. 12.
-- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/midrash-for-hanukkah/).
 - [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}).
