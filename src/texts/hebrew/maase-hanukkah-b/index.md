@@ -30,5 +30,4 @@ description: "עיבוד מדרשי של מגילת אנטיוכוס, בלשון
 ### מקורות
 
 - יהודה דוד אייזנשטיין, *אוצר המדרשים*, ניו־יורק 1915, עמ׳ 190–192.
-- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/midrash-maaseh-hanukkah-bet-retelling-of-megillat-antiokhus-as-midrash-aggadah/).
 - [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}).
