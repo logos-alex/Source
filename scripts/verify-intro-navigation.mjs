@@ -80,7 +80,12 @@ function toCollectionItem(file) {
 
 walk(ROOT);
 
-const firstChapters = items.filter((item) => item.data?.pageNumber === 1);
+const firstChapters = items.filter(
+  (item) =>
+    item.data?.pageNumber === 1 &&
+    !item.data?.draft &&
+    !item.data?.appendix,
+);
 
 for (const chapter of firstChapters) {
   const pagesInBook = bookPages(items, chapter.url, chapter.data?.book, true);
