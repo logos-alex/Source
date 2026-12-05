@@ -30,5 +30,4 @@ description: "סיפור מדרשי על גזרות היוונים ועל עמי
 ### מקורות
 
 - יהודה דוד אייזנשטיין, *אוצר המדרשים*, ניו־יורק 1915, עמ׳ 189–190.
-- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/midrash-maaseh-hanukkah/).
 - [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}).
