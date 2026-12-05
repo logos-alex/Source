@@ -1,7 +1,7 @@
 {
   "release": {
-    "series": "updates-v8",
-    "id": "2026-12-05-complementary-essays",
+    "series": "updates-v9",
+    "id": "2026-12-05-judith-cheese-tradition",
     "minimumCardCount": 5
   },
   "upcoming": {
@@ -67,6 +67,27 @@
     ]
   },
   "items": [
+    {
+      "id": "judith-cheese-tradition-2026-12-05",
+      "title": "📚 יהודית וחנוכה — בירור מסורת הגבינה",
+      "summary": "נוסף למאמר חנוכה בירור המבחין בין ספר יהודית הקדום לבין עיבודיו היהודיים: בסצנת המשתה הולופרנס שותה יין; בכמה עדי נוסח של פרק י׳ נזכרת גבינה בין המאכלים שיהודית נושאת עמה, ואילו האכלת האויב בגבינה מופיעה במסורות היהודיות של ימי הביניים. הובהרו גם הלביבות והגבינה שבמגילת יהודית, החלב והיין שבמעשה יהודית בחמדת ימים, הזיקה לסיפור יעל וסיסרא והקשר למנהג אכילת הגבינה בחנוכה.",
+      "dateLabel": "5 בדצמבר 2026",
+      "pubDateRFC822": "Sat, 05 Dec 2026 21:20:00 GMT",
+      "category": "הרחבת מאמר",
+      "flags": [
+        "article",
+        "hanukkah",
+        "judith",
+        "source-clarification"
+      ],
+      "links": [
+        {
+          "id": "judith-cheese-article",
+          "href": "/articles/hanukkah-sources/",
+          "label": "לקריאת מאמר ספרות חנוכה"
+        }
+      ]
+    },
     {
       "id": "complementary-essays-2026-12-05",
       "title": "📖 קישורים חדשים בין מאמרי האוצר",
