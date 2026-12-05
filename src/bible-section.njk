@@ -16,53 +16,72 @@ eleventyComputed:
 <div class="text-main library-page">
   <header class="text-header">
     <div class="library-shelf__icon" aria-hidden="true">{% set iconKey = sectionKey %}{% include "section-icon.njk" %}</div>
-    <p class="text-header__eyebrow">לפי חלקי התנ״ך</p>
+    <p class="text-header__eyebrow">מפתח משלים · לפי חלקי המקרא</p>
     <h1>{{ section.title }}</h1>
     <p>{{ section.subtitle }}</p>
   </header>
 
-  {# --- חיבורים פעילים — בסדר הקטלוג, בשפת הספרייה --- #}
-  <div class="library-shelves">
-    <section class="library-shelf">
-      <div class="library-shelf__active">
-        {% for bookId in sectionBooks %}
+  {% set allSectionItems = [] %}
+  <div class="library-shelves library-shelves--catalog">
+    {% for shelfKey in ["books", "traditions"] %}
+      {% set shelf = catalogShelves[shelfKey] %}
+      {% set activeItems = [] %}
+      {% set comingItems = [] %}
+      {% for bookId in shelf.items %}
+        {% if bookId in sectionBooks %}
           {% for item in collections.texts %}
-            {% if item.data.book == bookId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
-              <article class="library-book">
-                <a href="{{ item.url | url }}" class="library-book__link">{{ item | displayBookTitle }}</a>
-                <p class="library-book__desc">{{ item.data.description }}</p>
-                <p class="library-book__meta">
-                  {% set langEntry = languages[item.data.source] %}
-                  {{ langEntry.label if langEntry else item.data.source }} · טקסט מלא
-                </p>
-              </article>
+            {% if item.data.book == bookId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.draft %}
+              {% set _ = allSectionItems.push(item) %}
+              {% if item.data.comingSoon %}
+                {% set _ = comingItems.push(item) %}
+              {% else %}
+                {% set _ = activeItems.push(item) %}
+              {% endif %}
             {% endif %}
           {% endfor %}
-        {% endfor %}
-      </div>
-
-      {# --- חיבורים בהכנה --- #}
-      {% set comingBooks = [] %}
-      {% for bookId in sectionBooks %}
-        {% set catEntry = bookId | bookCatalogEntry %}
-        {% if catEntry and catEntry.comingSoon %}
-          {% set _ = comingBooks.push(catEntry.title) %}
         {% endif %}
       {% endfor %}
-      {% if comingBooks.length %}
-        <details class="library-shelf__coming">
-          <summary>בהכנה · {{ comingBooks.length }} חיבורים</summary>
-          <ul class="library-coming-list">
-            {% for title in comingBooks %}
-              <li>{{ title }}</li>
-            {% endfor %}
-          </ul>
-        </details>
+
+      {% if activeItems.length or comingItems.length %}
+        <section class="library-shelf catalog-shelf catalog-shelf--{{ shelfKey }}" data-catalog-shelf="{{ shelfKey }}">
+          <header class="library-shelf__head">
+            <h2 class="library-shelf__title">{{ shelf.title }}</h2>
+            <p class="library-shelf__sub">{{ shelf.description }}</p>
+          </header>
+          {% if activeItems.length %}
+            <div class="library-shelf__active">
+              {% for item in activeItems %}
+                <article class="library-book" data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">
+                  <a href="{{ item.url | url }}" class="library-book__link">{{ item | displayBookTitle }}</a>
+                  <p class="library-book__desc">{{ item.data.description }}</p>
+                  <p class="library-book__meta">
+                    {% set langEntry = languages[item.data.source] %}
+                    {{ langEntry.label if langEntry else item.data.source }} · {{ figures[item.data.figure] or item.data.figure }}
+                  </p>
+                </article>
+              {% endfor %}
+            </div>
+          {% endif %}
+          {% if comingItems.length %}
+            <details class="library-shelf__coming">
+              <summary>בהכנה · {{ comingItems.length }} חיבורים</summary>
+              <ul class="library-coming-list">
+                {% for item in comingItems %}
+                  <li data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">{{ item | displayBookTitle }}</li>
+                {% endfor %}
+              </ul>
+            </details>
+          {% endif %}
+        </section>
       {% endif %}
-    </section>
+    {% endfor %}
   </div>
 
-  <nav class="bible-sections-nav" aria-label="ניווט בין חלקי התנ״ך">
+  {% if not allSectionItems.length %}
+    <p class="c-muted--italic">לא נמצאו כרגע חיבורים במפתח זה.</p>
+  {% endif %}
+
+  <nav class="bible-sections-nav" aria-label="מפתחות משלימים לפי חלקי המקרא">
     <a href="{{ '/texts/' | url }}" class="bible-sections-nav__back">← אל הספרייה</a>
     <div class="bible-sections-nav__sections">
       {% for otherKey in bibleSectionOrder %}
