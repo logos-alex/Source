@@ -6,7 +6,6 @@ version: main
 source: aramaic
 figure: chachmei-yisrael
 pageNumber: 0
-customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -23,9 +22,6 @@ description: "המגילה הארמית על גזרות אנטיוכוס ומע�
 
 הנוסח המובא כאן מעמיד זה מול זה את התעתיק הארמי ואת התרגום העברי ההיסטורי. התעתיק הארמי בעמוד המקור מיוחס ל־Aharon N. Varady; התרגום העברי מיוחס ל־Tsvi Hirsch Filipowski. יש להבחין בין העד הארמי, מסורת התרגום העברי והמהדורות הביקורתיות המאוחרות, ואין לראות בהם עד אחד.
 
-### יחידת הקריאה
-
-1. [מגילת אנטיוכוס — הנוסח הארמי והתרגום העברי]({{ '/texts/aramaic/megillat-antiochus/page-1/' | url }})
 
 ### מקורות
 
