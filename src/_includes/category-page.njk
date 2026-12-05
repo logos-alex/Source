@@ -2,6 +2,7 @@
 
 {# The page heading carries the work title; remove a repeated opening h2. #}
 {% set content = content | dropDuplicateTitle(title) %}
+{% set bookContent = content | splitBookToc %}
 
 {% block content %}
   {% set chapterPages = collections.all | bookPages(page.url, book, false) | list %}
@@ -39,7 +40,7 @@
     </header>
 
     <div class="text-content">
-      {{ content | renderNoteRefs | scribeMarks | safe }}
+      {{ bookContent.body | renderNoteRefs | scribeMarks | safe }}
     </div>
 
   </article>
@@ -55,7 +56,11 @@
     </div>
   {% endif %}
 
-  {% if not customToc %}
+  {% if bookContent.toc %}
+    <div class="table-of-contents c-section-divider custom-table-of-contents">
+      {{ bookContent.toc | renderNoteRefs | scribeMarks | safe }}
+    </div>
+  {% elif not customToc %}
     <div class="table-of-contents c-section-divider" id="table-of-contents">
       <h2>תוכן העניינים</h2>
       <ul>
