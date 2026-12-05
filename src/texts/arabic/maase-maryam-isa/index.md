@@ -33,4 +33,3 @@ description: "סיפור ערבי־אסלאמי על מרים ועיסא, בתר
 ### מקורות
 
 - Paris, Bibliothèque nationale de France, Arabe 1945, ff. 29v–67r (canvases f0032–f0069).
-- [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}) — לעיון בדוגמאות אחרות למסירת מסורות מקראיות מחוץ לספרות המקרא.
