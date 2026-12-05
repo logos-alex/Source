@@ -231,6 +231,46 @@ try {
   for (const marker of markers) {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
   }
+
+  // המוקד הנוכחי בדף הבית חייב למשוך את נתוניו מעדכון פעיל ולחשוף את כל קישורי החיבורים.
+  if (updates.spotlight) {
+    expectIncludes(
+      home,
+      `data-home-current-focus="${updates.spotlight.id}"`,
+      "homepage current-focus id",
+      homeFile,
+      failures,
+    );
+    expectIncludes(home, "במוקד עכשיו", "homepage current-focus eyebrow", homeFile, failures);
+    expectIncludes(home, updates.spotlight.title, "homepage current-focus title", homeFile, failures);
+    expectIncludes(home, updates.spotlight.note, "homepage current-focus note", homeFile, failures);
+    expectIncludes(
+      home,
+      `data-home-spotlight-primary="${updates.spotlight.primaryLink.id}"`,
+      "homepage current-focus article link",
+      homeFile,
+      failures,
+    );
+    for (const link of updates.spotlight.links || []) {
+      expectIncludes(
+        home,
+        `data-home-spotlight-link="${link.id}"`,
+        `homepage spotlight link '${link.id}'`,
+        homeFile,
+        failures,
+      );
+      expectIncludes(
+        home,
+        `href="${withSitePrefix(link.href)}"`,
+        `homepage spotlight href '${link.href}'`,
+        homeFile,
+        failures,
+      );
+    }
+  } else {
+    console.error("❌ Missing updates.spotlight data for homepage current focus");
+    failures.count += 1;
+  }
   for (const key of ["abraham", "moshe"]) {
     expectIncludes(
       home,
