@@ -31,5 +31,4 @@ description: "מעשה יהודית — ספר חמדת ימים — נוסח ע
 ### מקורות
 
 - הנוסח על פי *חמדת ימים*, חלק ב׳, דפוס איזמיר 1731, עמ׳ 63א–65א; דפוס ונציה 1763, עמ׳ 56א–58א. אותו נוסח נכלל גם כמעשה יהודית, נוסח ב׳, ב*אוצר המדרשים*. תעתיק וניקוד: Isaac Gantwerk Mayer; התרגום האנגלי באותה מהדורה הוא שלו.
-- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hag-habanot/maaseh-yehudit-the-story-of-judith-as-found-in-the-sefer-hemdat-yamim/)
 - רישיון המקור: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
