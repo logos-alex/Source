@@ -1,0 +1,32 @@
+---
+layout: base.njk
+title: "לפי שפה"
+description: "מפתח לשונות המקור של החיבורים והמסורות שבאוצר."
+permalink: /by-language/
+bodyClass: language-index-page
+---
+
+<div class="text-main category-listing">
+  <header class="text-header">
+    <p class="text-header__eyebrow">מפתח הלשונות</p>
+    <h1>לפי שפה</h1>
+    <p>בחרו את לשון המקור או את המסורת הלשונית שבה נשתמר החיבור. בכל מדף נשמרת גם ההבחנה בין ספרים חיצוניים לבין אפוקריפים קטנים, מדרשים ומסורות.</p>
+  </header>
+
+  <section class="facet-index-group" aria-label="לשונות הכתבים">
+    <div class="facet-index-grid">
+      {% for langSlug, langEntry in languages %}
+        <a class="facet-index-card" href="{{ ('/texts/' + langSlug + '/') | url }}">
+          <strong>{{ langEntry.label }}</strong>
+          <span>{{ langEntry.description }}</span>
+          <small>לעיון בכתבים שבלשון זו ←</small>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <nav class="facet-backlinks" aria-label="מעבר בין דרכי המיון">
+    <a href="{{ '/by-figure/' | url }}">לפי ייחוס</a>
+    <a href="{{ '/texts/' | url }}">← אל הספרייה</a>
+  </nav>
+</div>
