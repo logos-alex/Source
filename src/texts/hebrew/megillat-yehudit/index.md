@@ -31,5 +31,4 @@ description: "מגילת יהודית — נוסח עברי מלא."
 ### מקורות
 
 - תעתיק כתב־היד Bodleian Library, MS Heb. e.10, ff. 66v–72v. המעתיק המזוהה בקולופון הוא משה שמואל דסקולה; תעתיק, ניקוד וטעמים: Aharon N. Varady ו־Isaac Gantwerk Mayer; תרגום אנגלי: Susan Weingarten. החיבור מתוארך בכתב־היד לשנת 1402, אך אין בכך לקבוע את זמן חיבורו.
-- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/megillat-yehudit-for-hanukkah/)
 - רישיון המקור: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
