@@ -141,7 +141,7 @@ module.exports = function (eleventyConfig) {
     while ((heading = headingRe.exec(source)) !== null) {
       if (heading.index < afterTitle) continue;
       const label = heading[1].replace(/<[^>]*>/g, " ").replace(/&[^;]+;/g, " ").trim();
-      if (/^(?:מקורות|מאמר(?:ים)?|מהדורת(?:\s|$)|הערות(?:\s|$)|נספח(?:\s|$)|ביבליוגרפיה)/.test(label)) {
+      if (/^(?:מקורות|ה?מאמר(?:ים)?|מהדורת(?:\s|$)|הערות(?:\s|$)|נספח(?:\s|$)|ביבליוגרפיה)/.test(label)) {
         tocEnd = heading.index;
         break;
       }
