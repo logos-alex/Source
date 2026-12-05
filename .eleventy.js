@@ -122,6 +122,39 @@ module.exports = function (eleventyConfig) {
     return out;
   });
 
+  // Move an authored table-of-contents block out of the introduction body.
+  // The next editorial section (sources, articles, edition notes, etc.) remains
+  // in the introduction; the TOC itself is rendered after the complete article.
+  eleventyConfig.addFilter("splitBookToc", (html) => {
+    const source = String(html || "");
+    const marker =
+      /<h[1-6]\b(?=[^>]*\bid\s*=\s*["']table-of-contents["'])[^>]*>[\s\S]*?<\/h[1-6]\s*>/i;
+    const match = marker.exec(source);
+    if (!match) return { body: source, toc: "" };
+
+    const tocStart = match.index;
+    const afterTitle = tocStart + match[0].length;
+    const headingRe = /<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]\s*>/gi;
+    let tocEnd = source.length;
+    let heading;
+
+    while ((heading = headingRe.exec(source)) !== null) {
+      if (heading.index < afterTitle) continue;
+      const label = heading[1].replace(/<[^>]*>/g, " ").replace(/&[^;]+;/g, " ").trim();
+      if (/^(?:מקורות|מאמר(?:ים)?|מהדורת(?:\s|$)|הערות(?:\s|$)|נספח(?:\s|$)|ביבליוגרפיה)/.test(label)) {
+        tocEnd = heading.index;
+        break;
+      }
+    }
+
+    const toc = source.slice(tocStart, tocEnd).trim();
+    const body = (source.slice(0, tocStart) + source.slice(tocEnd))
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+
+    return { body, toc };
+  });
+
   eleventyConfig.addFilter("stripSourceHeadings", (text) => {
     if (!text) return "";
     return String(text).replace(
