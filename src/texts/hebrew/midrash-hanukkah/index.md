@@ -6,7 +6,6 @@ version: main
 source: hebrew
 figure: chachmei-yisrael
 pageNumber: 0
-customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -23,9 +22,6 @@ description: "ליקוט מדרשי מורכב המשזר כמה מסורות ע
 
 הנוסח העברי מובא כאן על פי המהדורה הדיגיטלית של Open Siddur Project.
 
-### יחידת הקריאה
-
-1. [מדרש לחנוכה — הנוסח העברי]({{ '/texts/hebrew/midrash-hanukkah/page-1/' | url }})
 
 ### מקורות
 
