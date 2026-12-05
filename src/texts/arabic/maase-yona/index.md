@@ -1,6 +1,6 @@
 ---
 layout: category-page.njk
-title: "מעשה יונה הנביא"
+title: "מעשה יונה"
 book: maase-yona
 version: main
 source: arabic
