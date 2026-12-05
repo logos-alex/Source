@@ -330,9 +330,8 @@
                 <a href="{{ '/texts/' | url }}" class="dropbtn" aria-haspopup="true" aria-expanded="false">הספרייה</a>
                 <div class="dropdown-content">
                     <a href="{{ '/texts/' | url }}">כל הספרייה</a>
-                    {% for sectionKey in bibleSectionOrder %}
-                    <a href="{{ ('/by-section/' + sectionKey + '/') | url }}">{{ bibleSections.sections[sectionKey].title }}</a>
-                    {% endfor %}
+                    <a href="{{ '/by-figure/' | url }}">לפי ייחוס</a>
+                    <a href="{{ '/by-language/' | url }}">לפי שפה</a>
                 </div>
             </div>
             <a href="{{ '/articles/' | url }}" {% if page.url == "/articles/" or page.url == "/articles/homiletic-ark/" %}aria-current="page"{% endif %}>מאמרים</a>
@@ -369,12 +368,12 @@
 
         <nav class="footer-nav" aria-label="ניווט בפוטר">
           <div class="footer-nav__col">
-            <h2 class="footer-nav__heading">תוכן</h2>
+            <h2 class="footer-nav__heading">הספרייה</h2>
             <ul>
-              <li><a href="{{ '/texts/' | url }}">כל הספרייה</a></li>
-              {% for sectionKey in bibleSectionOrder %}
-              <li><a href="{{ ('/by-section/' + sectionKey + '/') | url }}">{{ bibleSections.sections[sectionKey].title }}</a></li>
-              {% endfor %}
+              <li><a href="{{ '/texts/' | url }}">כל החיבורים</a></li>
+              <li><a href="{{ '/by-figure/' | url }}">לפי ייחוס</a></li>
+              <li><a href="{{ '/by-language/' | url }}">לפי שפה</a></li>
+              <li><a href="{{ '/by-type/' | url }}">מפתחות לפי סוגה ומסורת</a></li>
               <li><a href="{{ '/articles/' | url }}">מאמרים ועיונים</a></li>
               <li><a href="{{ '/search/' | url }}">חיפוש באוצר</a></li>
               <li><a href="{{ '/updates/' | url }}">מה חדש</a></li>
@@ -382,14 +381,15 @@
             </ul>
           </div>
           <div class="footer-nav__col">
-            <h2 class="footer-nav__heading">על האתר</h2>
+            <h2 class="footer-nav__heading">לפי ייחוס</h2>
             <ul>
-              <li><a href="{{ '/about/' | url }}">אודות אפוקריפה</a></li>
-              <li><a href="{{ '/contact/' | url }}">צור קשר</a></li>
+              {% for figureKey in figureCatalogKeys %}
+              <li><a href="{{ ('/by-figure/' + figureKey + '/') | url }}">{{ figures[figureKey] or figureKey }}</a></li>
+              {% endfor %}
             </ul>
           </div>
           <div class="footer-nav__col">
-            <h2 class="footer-nav__heading">לפי לשון הכתבים</h2>
+            <h2 class="footer-nav__heading">לפי שפה</h2>
             <ul>
               {% for langSlug, langEntry in languages %}
               <li><a href="{{ ('/texts/' + langSlug + '/') | url }}">{{ langEntry.label }}</a></li>
