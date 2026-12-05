@@ -128,7 +128,7 @@ Source/
 │   │   ├── version-tabs.njk  # טאבי ניווט בין נוסחים
 │   │   └── disqus.njk        # תגובות (lazy-loaded)
 │   ├── _data/
-│   │   ├── sources-catalog.json          # קטלוג 35 החיבורים
+│   │   ├── sources-catalog.json          # קטלוג 55 הרשומות
 │   │   ├── apocalypse-abraham-alignment.json  # טבלת התאמה בין נוסחים
 │   │   ├── apocalypse-abraham-spans.json # spans להדגשה מדויקת
 │   │   ├── figures.json      # דמויות (אברהם, דניאל, חנוך, וכו')
@@ -159,7 +159,7 @@ Source/
 │   ├── updates.njk           # עדכונים
 │   └── updates-feed.njk      # RSS feed
 ├── scripts/                  # 16 בדיקות אימות CI
-│   ├── ci-verify.mjs         # מריץ את כל 17 הבדיקות
+│   ├── ci-verify.mjs         # מריץ את כל 16 הבדיקות
 │   └── ...
 └── docs/
     └── content-status-he.md  # דוח מצב תוכן
