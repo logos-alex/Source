@@ -218,9 +218,9 @@ try {
     "15 דמויות",
     "8 לשונות מקור",
     'class="home-figure-index"',
-    "לפי דמות",
+    "לפי ייחוס",
     'class="home-language-index"',
-    "לפי לשון המקור",
+    "לפי שפה",
     "עברית",
     "ארמית וסורית",
     "מן האוסף",
@@ -272,6 +272,7 @@ try {
     "על הספרים והמסורות",
     'class="home-latest"',
     'class="home-navigation"',
+    "לפי דמות",
     "לפי דמות וייחוס",
     'class="home-indexes"',
   ]) {
@@ -304,10 +305,11 @@ try {
   for (const marker of [
     "ספרים חיצוניים",
     "אפוקריפים קטנים, מדרשים ומסורות יהודיות ונוצריות",
-    "דרכי עיון נוספות",
-    "לפי דמות וייחוס",
-    "לפי לשון המקור",
-    "לפי חלקי המקרא ומסורות נלוות",
+    'class="library-primary-indexes"',
+    "שתי דרכי העיון העיקריות",
+    "לפי ייחוס",
+    "לפי שפה",
+    "מפתחות משלימים",
   ]) {
     expectIncludes(library, marker, "library catalogue element", libraryFile, failures);
   }
@@ -372,21 +374,47 @@ try {
   failures.count += 1;
 }
 
-// מפתח חלקי המקרא הוא נתיב משני ונפרד ממפתח הדמויות.
+// שני מיוני הספרייה הראשיים — ייחוס ושפה — חייבים להיות נגישים מן התפריט ומדף הספרייה.
 try {
   const homeFile = "_site/index.html";
   const home = readBuiltFile(homeFile);
-  for (const key of ["torah", "neviim", "ketuvim", "talmidei-yeshua"]) {
+  for (const path of ["/by-figure/", "/by-language/"]) {
     expectIncludes(
       home,
-      `href="${withSitePrefix("/by-section/" + key + "/")}"`,
-      `secondary biblical-section link '${key}'`,
+      `href="${withSitePrefix(path)}"`,
+      `primary library index link '${path}'`,
       homeFile,
       failures,
     );
   }
+
+  const libraryFile = "_site/texts/index.html";
+  const library = readBuiltFile(libraryFile);
+  const mainNav = library.match(/<nav id="mainNav"[\\s\\S]*?<\\/nav>/)?.[0] || "";
+  for (const path of ["/by-figure/", "/by-language/"]) {
+    expectIncludes(mainNav, `href="${withSitePrefix(path)}"`, `main menu index '${path}'`, libraryFile, failures);
+  }
+  if (mainNav.includes("/by-section/")) {
+    console.error("❌ Main library menu still exposes the old Bible-section hierarchy");
+    failures.count += 1;
+  }
+
+  const languageIndexFile = "_site/by-language/index.html";
+  const languageIndex = readBuiltFile(languageIndexFile);
+  expectIncludes(languageIndex, "לפי שפה", "language index page", languageIndexFile, failures);
+  expectIncludes(languageIndex, `href="${withSitePrefix("/texts/hebrew/")}"`, "Hebrew language link", languageIndexFile, failures);
+
+  for (const [file, description] of [
+    ["_site/by-figure/moshe/index.html", "attribution page"],
+    ["_site/texts/arabic/index.html", "language page"],
+    ["_site/by-section/torah/index.html", "supplementary Bible-section page"],
+  ]) {
+    const html = readBuiltFile(file);
+    expectIncludes(html, 'data-catalog-shelf="books"', `${description}: external-books shelf`, file, failures);
+    expectIncludes(html, 'data-catalog-shelf="traditions"', `${description}: small-apocrypha and traditions shelf`, file, failures);
+  }
 } catch (error) {
-  console.error("❌ " + error.message);
+  console.error("❌ Primary library navigation verification: " + error.message);
   failures.count += 1;
 }
 
