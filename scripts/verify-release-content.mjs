@@ -390,7 +390,7 @@ try {
 
   const libraryFile = "_site/texts/index.html";
   const library = readBuiltFile(libraryFile);
-  const mainNav = library.match(/<nav id="mainNav"[\\s\\S]*?<\\/nav>/)?.[0] || "";
+  const mainNav = library.match(/<nav id="mainNav"[\s\S]*?<\/nav>/)?.[0] || "";
   for (const path of ["/by-figure/", "/by-language/"]) {
     expectIncludes(mainNav, `href="${withSitePrefix(path)}"`, `main menu index '${path}'`, libraryFile, failures);
   }
