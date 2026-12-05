@@ -52,7 +52,7 @@ apoc-daniel-syriac, young-daniel-syriac, clementine-r1, clementine-r2, clementin
 ### תשתית טכנית מלאה
 
 - **מנוע אתר:** Eleventy 3.x (Nunjucks templates) — 16 בדיקות אימות אוטומטיות
-- **קטלוג:** `src/_data/sources-catalog.json` עם 35 חיבורים, 8 שפות, 10 דמויות מקראיות (וחטיבת תלמידי ישוע), 9 עם `parallelLayout: true`
+- **קטלוג:** `src/_data/sources-catalog.json` עם 35 חיבורים, 8 שפות, 15 ייחוסים, 9 עם `parallelLayout: true`
 - **תבניות Nunjucks:** `base.njk`, `text-page.njk`, `category-page.njk`, `content-page.njk`, `breadcrumbs.njk`, `disqus.njk`, `logo-mark.njk`
 - **עיצוב:** CSS מלא עם CSS variables — RTL, מצב כהה/בהיר, מערכת מרחבית, z-index scale מסודר, תמיכה ב-`prefers-reduced-motion`
 - **פונטים:** Self-hosted — Frank Ruhl Libre (300/400/700), Noto Serif Hebrew (300/400/700), EB Garamond (לוגו לטיני) — WOFF2, עם `unicode-range` לחלוקת טעינה
@@ -80,7 +80,7 @@ apoc-daniel-syriac, young-daniel-syriac, clementine-r1, clementine-r2, clementin
 1. כתוב `index.md` עם מבוא לפי חמשת סעיפי התקן
 2. צור קבצי `page-1.md`, `page-2.md`, … עם הפרקים
 3. צור `main.json` עם `{"version": "main"}`
-4. שנה `comingSoon: false` ב-`index.md` ובקטלוג, והוסף את החיבור למדף המתאים ב-`src/_data/bibleSections.json` (בדיקת ה־CI תעצור אם חיבור פעיל אינו על אף מדף)
+4. שנה `comingSoon: false` ב-`index.md` ובקטלוג, ושייך את החיבור לאחת משתי החטיבות ב-`src/_data/catalogShelves.json` (ספרים חיצוניים או אפוקריפים קטנים, מדרשים ומסורות). `bibleSections.json` משמש למפתחות עיון משלימים בלבד.
 5. הרץ `npm run report:content` והוסף את הדוח המחודש לאותו קומיט
 6. הרץ `npm run ci:verify` — כל 16 הבדיקות חייבות לעבור לפני דחיפה
 
@@ -228,7 +228,7 @@ src/
 ├── _includes/          # תבניות Nunjucks
 ├── assets/             # פונטים, CSS, JS, תמונות
 ├── texts/              # כתבים לפי לשון הכתבים (8 שפות, 38 חיבורים — 13 פעילים)
-├── by-figure/          # כתבים לפי דמות (9 דמויות + חטיבת תלמידי ישוע)
+├── by-figure/          # כתבים לפי ייחוס (9 דמויות + חטיבת תלמידי ישוע)
 ├── about.njk, contact.njk
 ├── index.njk           # דף הבית
 └── search.njk, updates.njk, sitemap.njk
