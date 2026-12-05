@@ -159,10 +159,3 @@ https://archive.org/download/megillat-yehudit-isaac-gantwerk-mayer-2024/Megillat
 (בנשימה אחת) נִשְׁלְמָ֣ה ׀ כְּתִיבַֽת־זֶ֣ה הַסֵּפֶ֗ר עַ֥ל יְדֵ֛י מֹשֶׁ֥ה שְׁמִיאֵ֖ל דֲּאַשְׂק֑וֹלָה בִּשְׁלֹשִׁ֣ים י֔וֹם לַחֹ֖דֶשׁ סִיוָֽן׃ שְׁנָ֣ת ק֗ס֗ה֗ [שְׁתָ֘יִם֮ וַשִׁשִּׁים֒ וּמֵאָ֕ה וַחֲמֵשֶׁ֥ת אֲלָפִ֖ים שָׁנָ֑ה לְמִנְיָ֖ן בְרִיאָ֥ת הָעוֹלָֽם]׃ (עד כאן)
 
 בָּר֥וּךְ הַשֵּׁ֖ם מְלָמֵּ֣ד יָדִ֑י לְקָרֵ֨ב מְרוֹמֵ֝ם עַ֤ל כׇּל־בְּרָכָה֙ וּתְהִלָּ֔ה ׀ אָמֵ֥ן ׀ אָמֵ֖ן ׀ סֶּֽלָה׃
-
-### מקור והערות נוסח
-
-תעתיק כתב־היד Bodleian Library, MS Heb. e.10, ff. 66v–72v. המעתיק המזוהה בקולופון הוא משה שמואל דסקולה; תעתיק, ניקוד וטעמים: Aharon N. Varady ו־Isaac Gantwerk Mayer; תרגום אנגלי: Susan Weingarten. החיבור מתוארך בכתב־היד לשנת 1402, אך אין בכך לקבוע את זמן חיבורו.
-
-- [המהדורה הדיגיטלית המלאה ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/megillat-yehudit-for-hanukkah/)
-- רישיון המקור: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
