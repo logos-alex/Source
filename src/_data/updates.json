@@ -1,7 +1,7 @@
 {
   "release": {
-    "series": "updates-v7",
-    "id": "2026-12-05-library-reorganization",
+    "series": "updates-v8",
+    "id": "2026-12-05-complementary-essays",
     "minimumCardCount": 5
   },
   "upcoming": {
@@ -67,6 +67,37 @@
     ]
   },
   "items": [
+    {
+      "id": "complementary-essays-2026-12-05",
+      "title": "📖 שני מאמרים משלימים — זיכרון יהודי ודרשה נוצרית",
+      "summary": "דף המאמרים אורגן כך שיציג שני צירי עיון משלימים: שימורם של ספרים, חזיונות ומסורות חוץ־מקראיים בארון הספרים היהודי; ושימורם ועיצובם של חיבורים אפוקריפיים בדרשות, במימרות ובמסגרות ליטורגיות נוצריות. מאמר ספרות חנוכה נקשר אליהם כמקרה בוחן ממוקד. עודכנו ההפניות ההדדיות בין המאמרים וקישורי הקריאה.",
+      "dateLabel": "דצמבר 2026",
+      "pubDateRFC822": "Sat, 05 Dec 2026 18:20:00 GMT",
+      "category": "סידור מאמרים וקישורים",
+      "flags": [
+        "article",
+        "site-update",
+        "research",
+        "crosslinks"
+      ],
+      "links": [
+        {
+          "id": "essay-hebrew-apocrypha",
+          "href": "/articles/hebrew-apocrypha/",
+          "label": "הספרים החיצוניים בספרות העברית"
+        },
+        {
+          "id": "essay-homiletic-ark",
+          "href": "/articles/homiletic-ark/",
+          "label": "הדרשה כ״תיבת נח ספרותית״"
+        },
+        {
+          "id": "essay-hanukkah-sources",
+          "href": "/articles/hanukkah-sources/",
+          "label": "ספרות חנוכה"
+        }
+      ]
+    },
     {
       "id": "maase-yona-revision-2026-12-05",
       "title": "📜 מעשה יונה — נוסח עברי חדש בשש פרשות",
