@@ -6,7 +6,6 @@ version: main
 source: hebrew
 figure: chachmei-yisrael
 pageNumber: 0
-customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -23,9 +22,6 @@ description: "סיפור מדרשי על גזרות היוונים ועל עמי
 
 הנוסח העברי מובא כאן בשלמותו, על פי התעתיק הדיגיטלי של Open Siddur Project, שנערך על פי הדפוס שב*אוצר המדרשים*.
 
-### יחידת הקריאה
-
-1. [מעשה חנוכה א׳ — הנוסח העברי]({{ '/texts/hebrew/maase-hanukkah-a/page-1/' | url }})
 
 ### מקורות
 
