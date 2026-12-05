@@ -9,8 +9,34 @@ permalink: /texts/
   <header class="text-header">
     <p class="text-header__eyebrow">האוצר</p>
     <h1>הספרייה</h1>
-    <p>כל החיבורים שבאוצר, מסודרים בשתי חטיבות ספרותיות. אפשר לעיין ברשימה כולה, או להיכנס דרך דמות, לשון המקור או המסורת שאליה קשור החיבור.</p>
+    <p>החיבורים שבאוצר מסודרים בשתי חטיבות ספרותיות. שתי דרכי העיון העיקריות הן לפי ייחוס ולפי שפה; חלוקות נוספות משמשות מפתחות משלימים בלבד.</p>
   </header>
+
+  <section class="library-primary-indexes" aria-label="דרכי העיון העיקריות">
+    <h2 class="library-primary-indexes__title">שתי דרכי העיון העיקריות</h2>
+    <div class="library-primary-indexes__grid">
+      <section class="library-primary-indexes__group" aria-labelledby="library-attribution-title">
+        <h3 id="library-attribution-title">לפי ייחוס</h3>
+        <p>עיון בחיבורים על פי הדמות או המסורת שאליה הם מיוחסים ונקשרים.</p>
+        <p class="lang-strip">
+          <a href="{{ '/by-figure/' | url }}" class="lang-strip__link">לכל הייחוסים</a>
+          {% for figureKey in figureCatalogKeys %}
+          <a href="{{ ('/by-figure/' + figureKey + '/') | url }}" class="lang-strip__link">{{ figures[figureKey] or figureKey }}</a>
+          {% endfor %}
+        </p>
+      </section>
+      <section class="library-primary-indexes__group" aria-labelledby="library-language-title">
+        <h3 id="library-language-title">לפי שפה</h3>
+        <p>עיון לפי לשון המקור או המסורת הלשונית שבה נשתמר החיבור.</p>
+        <p class="lang-strip">
+          <a href="{{ '/by-language/' | url }}" class="lang-strip__link">לכל הלשונות</a>
+          {% for langSlug, langEntry in languages %}
+          <a href="{{ ('/texts/' + langSlug + '/') | url }}" class="lang-strip__link">{{ langEntry.label }}</a>
+          {% endfor %}
+        </p>
+      </section>
+    </div>
+  </section>
 
   <div class="library-shelves library-shelves--catalog">
     {% for shelfKey in ["books", "traditions"] %}
