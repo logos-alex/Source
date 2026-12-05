@@ -241,10 +241,3 @@ permalink: /texts/aramaic/megillat-antiochus/page-1/
 מִן־הָעֵת הַהִיא וְעַד־הָעוֺלָם לֺא יָסוּרוּ מֵהֶם אֲשֶׁר הָיוּ בְּבֵית מִקְדָּשָׁם הַכֹּהֲנִים וְהַלְוִיִּם וְחַכְמֵיהֶם אֲשֶׁר קִיְּמוּ עֲלֵיהֶם וְעַל־בְּנֵי בְנֵיהֶם עַד־עוֺלָם׃‏)
 
 (האל אשר עשה עמהם נס ופלא, הוא יעשה לנו נסים ונפלאות, ויקוים בנו מקרא שכתוב "כימי צאתך מארץ מצרים אראנו נפלאות".‏)
-
-### מקור והערות נוסח
-
-תעתיק הנוסח הארמי: Aharon N. Varady; התרגום העברי מיוחס בעמוד המקור ל־Tsvi Hirsch Filipowski. הנוסח הארמי והתרגום העברי מובאים כאן כפי שנמסרו במהדורה המקוונת. לצד נוסח זה יש להשוות את העד British Library, Or. 5866, ff. 105v–110r, ואת מהדורת מנחם צבי קדרי משנת 1963.
-
-- [הנוסח המלא ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/megillat-antiokhus/)
-- רישיון המקור: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
