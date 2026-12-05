@@ -7,7 +7,7 @@ source: greek
 figure: moshe
 pageNumber: 4
 version: main
-draft: false
+draft: true
 comingSoon: false
 tags: [greek, moshe, texts]
 permalink: /texts/greek/maase-moshe-yehoshua/page-4/
