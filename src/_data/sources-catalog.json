@@ -725,5 +725,20 @@
     },
     "figure": "moshe",
     "comingSoon": false
+  },
+  {
+    "id": "maase-moshe-yehoshua",
+    "title": "מעשה משה ויהושע",
+    "lang": "greek",
+    "description": "חטיבה יוונית מתוך Palaea Historica: מות משה, סיפורי יהושע, רחב ויריחו, עכר והגבעונים, מעשה אהדור וראשית פרשת יפתח. על פי Vassiliev, Anecdota Graeco-Byzantina I, עמ׳ 257–264.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי על פי המהדורה היוונית",
+        "description": "תרגום עברי של Narratio de Moyse et Josue (BHG 2277). מספור 154 יחידות ה־XML נשמר; קטעי האפרטוס הביקורתי והערות המהדיר מובחנים מגוף הסיפור."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": false,
+    "manuscript": "Paris, BnF, MS grec 1611, ff. 31v–33v"
   }
 ]
