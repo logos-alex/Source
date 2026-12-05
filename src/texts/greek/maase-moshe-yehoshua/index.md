@@ -6,7 +6,6 @@ version: main
 source: greek
 figure: moshe
 pageNumber: 0
-customToc: true
 draft: false
 comingSoon: false
 manuscript: "Paris, BnF, MS grec 1611, ff. 31v–33v"
@@ -24,15 +23,6 @@ description: "חטיבה יוונית מתוך Palaea Historica, על משה, י
 ### מקומו במסורת
 
 החיבור משלב סיפורי מקרא עם הרחבות ביזנטיות ועם קריאה מוסרית נוצרית־נזירית. בפרשת משה מופיע המאבק על גופו, המוכר גם ממסורת יהודה 9, אך כאן המלאך מיכאל הוא הבא לגנוז את הגוף. בפרשת יהושע מתרחבים סיפורי רחב, הירדן ויריחו; פרשת הגבעונים מקבלת פירוש אלגורי מפורש, והגבעונים נעשים משל לתאוות ולמחשבות הרעות. בהמשך נמסר סיפור אהדור וגוט, שבו מסורת על אהוד בן גרא מתערבת במסורת עין־דור שבתהלים פ״ג, י״א, ובסופו נפתח מעשה יפתח.
-
-### תוכן העניינים
-
-<h3 id="table-of-contents">תוכן העניינים</h3>
-
-1. [משה מסתלק ויהושע מקבל את העם]({{ '/texts/greek/maase-moshe-yehoshua/page-1/' | url }})
-2. [יהושע, רחב, מעבר הירדן וכיבוש יריחו]({{ '/texts/greek/maase-moshe-yehoshua/page-2/' | url }})
-3. [עכר, העי והגבעונים]({{ '/texts/greek/maase-moshe-yehoshua/page-3/' | url }})
-4. [אהדור, גוט ויפתח]({{ '/texts/greek/maase-moshe-yehoshua/page-4/' | url }})
 
 ### הערות על שמות וסיום הקטע
 
