@@ -5,36 +5,31 @@ book: maase-yehudit
 version: main
 source: hebrew
 figure: judith
-relatedFigures:
-  - chachmei-yisrael
 pageNumber: 0
 customToc: true
 draft: false
 comingSoon: false
 tags:
   - hebrew
-  - judith
   - hanukkah
+  - judith
   - texts
 permalink: /texts/hebrew/maase-yehudit/
-description: "נוסח מעשה יהודית שנשתמר בספר חמדת ימים, חלק ב׳."
+description: "מעשה יהודית — ספר חמדת ימים — נוסח עברי מלא."
 ---
 
-## מעשה יהודית שבספר חמדת ימים
+## מעשה יהודית — ספר חמדת ימים
 
-**מעשה יהודית** שב*ספר חמדת ימים* הוא עיבוד נפרד של סיפור יהודית, שנשתמר בתוך קובץ מנהגים, תיקונים וענייני תפילה. הנוסח מצוי בחלק השני של *חמדת ימים*: בדפוס איזמיר משנת 1731, עמ׳ 63a–65a; ובדפוס ונציה משנת 1763, עמ׳ 56a–58a. בכמה כותרות בדפוס איזמיר הוא מכונה *מעשה האישה היהודית*.
+מעשה יהודית שבספר חמדת ימים הוא נוסח יהודי מאוחר של סיפור יהודית, שנשתמר בחיבור המנהגים והכוונות *חמדת ימים*. נוסח זה נבדל ממגילת יהודית העברית מימי הביניים ומספר יהודית היווני, ויש לו זיקה למסורת הספר היווני כפי שעובדה במסירה היהודית המאוחרת.
 
-החיבור נדפס גם ב*אוצר המדרשים* של יהודה דוד אייזנשטיין בשם „מעשה יהודית, נוסח ב׳”. הוא אינו זהה למגילת יהודית העברית הימי־ביניימית, ואף אינו ספר יהודית היווני עצמו.
+הנוסח העברי מובא כאן במלואו, על פי התעתיק הדיגיטלי של Open Siddur Project.
 
-### הנוסח
+### יחידת הקריאה
 
-**[לקריאת מעשה יהודית שבספר חמדת ימים באתר Open Siddur](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hag-habanot/maaseh-yehudit-the-story-of-judith-as-found-in-the-sefer-hemdat-yamim/)**
-
-התעתיק והתרגום האנגלי באתר נעשו בידי Isaac Gantwerk Mayer; המחבר ההיסטורי אינו ידוע. הפרסום המקוון שותף ברישיון CC BY-SA 4.0.
+1. [מעשה יהודית — ספר חמדת ימים — הנוסח העברי]({{ '/texts/hebrew/maase-yehudit/page-1/' | url }})
 
 ### מקורות
 
-- *חמדת ימים*, חלק ב׳, איזמיר 1731, עמ׳ 63a–65a.
-- *חמדת ימים*, חלק ב׳, ונציה 1763, עמ׳ 56a–58a.
-- יהודה דוד אייזנשטיין, *אוצר המדרשים*, „מעשה יהודית — נוסח ב׳”.
-- [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}).
+- הנוסח על פי *חמדת ימים*, חלק ב׳, דפוס איזמיר 1731, עמ׳ 63א–65א; דפוס ונציה 1763, עמ׳ 56א–58א. אותו נוסח נכלל גם כמעשה יהודית, נוסח ב׳, ב*אוצר המדרשים*. תעתיק וניקוד: Isaac Gantwerk Mayer; התרגום האנגלי באותה מהדורה הוא שלו.
+- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hag-habanot/maaseh-yehudit-the-story-of-judith-as-found-in-the-sefer-hemdat-yamim/)
+- רישיון המקור: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
