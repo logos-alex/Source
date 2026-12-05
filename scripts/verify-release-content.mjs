@@ -203,9 +203,9 @@ try {
 try {
   const homeFile = "_site/index.html";
   const home = readBuiltFile(homeFile);
-  const publishedCount = JSON.parse(
+  const catalogCount = JSON.parse(
     fs.readFileSync("src/_data/sources-catalog.json", "utf8"),
-  ).filter((entry) => !entry.comingSoon).length;
+  ).length;
   const markers = [
     'id="home-title"',
     'class="home-entry-quote"',
@@ -214,7 +214,7 @@ try {
     "ספרים חיצוניים הם חיבורים",
     "הדים ומקבילות להם נשתמרו",
     'class="home-collection-stats"',
-    `${publishedCount} חיבורים`,
+    `${catalogCount} חיבורים`,
     "15 דמויות",
     "8 לשונות מקור",
     'class="home-figure-index"',
