@@ -12,45 +12,68 @@ eleventyComputed:
 
 <div class="text-main category-listing">
   <header class="text-header">
-    <p class="text-header__eyebrow">{{ facet.group }}</p>
+    <p class="text-header__eyebrow">מפתח משלים · {{ facet.group }}</p>
     <h1>{{ facet.title }}</h1>
     <p>{{ facet.description }}</p>
   </header>
 
-  <div class="book-list facet-book-list">
-    {% for bookId in facet.items %}
-      {% for item in collections.texts %}
-        {% if item.data.book == bookId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
-          <article class="book-card" data-facet-book="{{ bookId }}">
-            <h2><a class="book-card__primary-link" href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></h2>
-            <p class="book-card__description">{{ item.data.description }}</p>
-            {% if item.data.source %}
-              {% set langEntry = languages[item.data.source] %}
-              <p><small>לשון המקור: {{ langEntry.label if langEntry else item.data.source }}</small></p>
+  {% set allFacetItems = [] %}
+  <div class="library-shelves library-shelves--catalog">
+    {% for shelfKey in ["books", "traditions"] %}
+      {% set shelf = catalogShelves[shelfKey] %}
+      {% set activeItems = [] %}
+      {% set comingItems = [] %}
+      {% for bookId in shelf.items %}
+        {% if bookId in facet.items %}
+          {% for item in collections.texts %}
+            {% if item.data.book == bookId and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.draft %}
+              {% set _ = allFacetItems.push(item) %}
+              {% if item.data.comingSoon %}
+                {% set _ = comingItems.push(item) %}
+              {% else %}
+                {% set _ = activeItems.push(item) %}
+              {% endif %}
             {% endif %}
-          </article>
+          {% endfor %}
         {% endif %}
       {% endfor %}
+
+      {% if activeItems.length or comingItems.length %}
+        <section class="library-shelf catalog-shelf catalog-shelf--{{ shelfKey }}" data-catalog-shelf="{{ shelfKey }}">
+          <header class="library-shelf__head">
+            <h2 class="library-shelf__title">{{ shelf.title }}</h2>
+            <p class="library-shelf__sub">{{ shelf.description }}</p>
+          </header>
+          {% if activeItems.length %}
+            <div class="book-list facet-book-list">
+              {% for item in activeItems %}
+                <article class="book-card" data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">
+                  <h2><a class="book-card__primary-link" href="{{ item.url | url }}">{{ item | displayBookTitle }}</a></h2>
+                  <p class="book-card__description">{{ item.data.description }}</p>
+                  {% if item.data.source %}
+                    {% set langEntry = languages[item.data.source] %}
+                    <p><small>לשון המקור: {{ langEntry.label if langEntry else item.data.source }}</small></p>
+                  {% endif %}
+                </article>
+              {% endfor %}
+            </div>
+          {% endif %}
+          {% if comingItems.length %}
+            <details class="library-shelf__coming">
+              <summary>בהכנה · {{ comingItems.length }} חיבורים</summary>
+              <ul class="library-coming-list">
+                {% for item in comingItems %}
+                  <li data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">{{ item | displayBookTitle }}</li>
+                {% endfor %}
+              </ul>
+            </details>
+          {% endif %}
+        </section>
+      {% endif %}
     {% endfor %}
   </div>
-
-  {% set comingBooks = [] %}
-  {% for bookId in facet.items %}
-    {% set catEntry = bookId | bookCatalogEntry %}
-    {% if catEntry and catEntry.comingSoon %}
-      {% set _ = comingBooks.push(bookId) %}
-    {% endif %}
-  {% endfor %}
-  {% if comingBooks.length %}
-    <details class="library-shelf__coming">
-      <summary>בהכנה · {{ comingBooks.length }} חיבורים</summary>
-      <ul class="library-coming-list">
-        {% for bookId in comingBooks %}
-          {% set catEntry = bookId | bookCatalogEntry %}
-          <li>{{ catEntry.title }}</li>
-        {% endfor %}
-      </ul>
-    </details>
+  {% if not allFacetItems.length %}
+    <p class="c-muted--italic">לא נמצאו כרגע חיבורים במפתח זה.</p>
   {% endif %}
 
   <nav class="facet-backlinks" aria-label="חזרה למפתחות">
