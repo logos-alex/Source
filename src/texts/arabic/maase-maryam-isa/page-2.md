@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "חלק ב׳ — נס הצבעי ומעשי עיסא"
-description: "נס הצבעי היהודי והאותות הנעשים על ידי עיסא."
+description: "נס הצבעי היהודי והאותות המיוחסים לישוע."
 book: maase-maryam-isa
 source: arabic
 figure: talmidei-yeshua
