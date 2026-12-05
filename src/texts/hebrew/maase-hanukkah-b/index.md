@@ -14,21 +14,21 @@ tags:
   - hanukkah
   - texts
 permalink: /texts/hebrew/maase-hanukkah-b/
-description: "עיבוד מדרשי של מגילת אנטיוכוס בלשון אגדה."
+description: "עיבוד מדרשי של מגילת אנטיוכוס, בלשון אגדה ובהרחבות משלו."
 ---
 
 ## מעשה חנוכה ב׳ — מדרש אגדה
 
-**מעשה חנוכה ב׳** הוא עיבוד מדרשי של מגילת אנטיוכוס. הוא מספר מחדש את המאורעות בלשון אגדה ומרחיב את הסיפור בפרטים ובמוטיבים שאינם זהים לנוסח הארמי. משום כך יש לשמרו כחיבור בפני עצמו, ולא למזגו בתוך מגילת אנטיוכוס.
+חיבור זה מספר מחדש את מעשה מגילת אנטיוכוס בלשון מדרש ואגדה. הוא כולל הרחבות ספרותיות ומוטיבים שאינם מצויים במגילה הארמית עצמה, ולפיכך יש לראות בו חיבור נפרד ולא נוסח חלופי של המגילה.
 
-הנוסח נדפס ב*אוצר המדרשים* של יהודה דוד אייזנשטיין, ניו־יורק 1915, עמ׳ 190–192.
+הנוסח העברי המובא כאן הוא תעתיק מנוקד שפורסם ב־Open Siddur Project.
 
-### הנוסח
+### יחידת הקריאה
 
-**[לקריאת מעשה חנוכה ב׳ באתר Open Siddur](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/midrash-maaseh-hanukkah-bet-retelling-of-megillat-antiokhus-as-midrash-aggadah/)**
+1. [מעשה חנוכה ב׳ — הנוסח העברי]({{ '/texts/hebrew/maase-hanukkah-b/page-1/' | url }})
 
 ### מקורות
 
 - יהודה דוד אייזנשטיין, *אוצר המדרשים*, ניו־יורק 1915, עמ׳ 190–192.
-- [מגילת אנטיוכוס]({{ '/texts/aramaic/megillat-antiochus/' | url }}).
+- [המהדורה הדיגיטלית ב־Open Siddur Project](https://opensiddur.org/readings-and-sourcetexts/readings/jewish-readings/hanukkah-readings/midrash-maaseh-hanukkah-bet-retelling-of-megillat-antiokhus-as-midrash-aggadah/).
 - [מאמר המבוא לספרות חנוכה]({{ '/articles/hanukkah-sources/' | url }}).
