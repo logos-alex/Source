@@ -1,33 +1,54 @@
-{# --- ספרי שפה — כרטיסים בשפת הספרייה (לפני include: הגדירו langSlug) --- #}
-<div class="library-shelves">
-  <section class="library-shelf">
-    <div class="library-shelf__active">
+{# --- מדף לשון — כל לשון מוצגת בשתי החטיבות הספרותיות של האוצר --- #}
+<div class="library-shelves library-shelves--catalog">
+  {% set allLanguageItems = [] %}
+  {% for shelfKey in ["books", "traditions"] %}
+    {% set shelf = catalogShelves[shelfKey] %}
+    {% set activeItems = [] %}
+    {% set comingItems = [] %}
+    {% for bookId in shelf.items %}
       {% for item in collections.texts %}
-        {% if item.data.source == langSlug and item.data.book and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and not item.data.comingSoon %}
-          <article class="library-book">
-            <a href="{{ item.url | url }}" class="library-book__link">{{ item | displayBookTitle }}</a>
-            <p class="library-book__desc">{{ item.data.description }}</p>
-            <p class="library-book__meta">ייחוס: {{ figures[item.data.figure] or item.data.figure }} · טקסט מלא</p>
-          </article>
+        {% if item.data.book == bookId and item.data.source == langSlug and item.data.book and not item.data.draft and (item.data.pageNumber == 0 or not item.data.pageNumber) and not (item.data.tags | hasTag("sub-intro")) %}
+          {% set _ = allLanguageItems.push(item) %}
+          {% if item.data.comingSoon %}
+            {% set _ = comingItems.push(item) %}
+          {% else %}
+            {% set _ = activeItems.push(item) %}
+          {% endif %}
         {% endif %}
       {% endfor %}
-    </div>
-
-    {% set comingBooks = [] %}
-    {% for item in collections.texts %}
-      {% if item.data.source == langSlug and item.data.book and item.data.pageNumber == 0 and not (item.data.tags | hasTag("sub-intro")) and item.data.comingSoon %}
-        {% set _ = comingBooks.push(item | displayBookTitle) %}
-      {% endif %}
     {% endfor %}
-    {% if comingBooks.length %}
-      <details class="library-shelf__coming">
-        <summary>בהכנה · {{ comingBooks.length }} חיבורים</summary>
-        <ul class="library-coming-list">
-          {% for title in comingBooks %}
-            <li>{{ title }}</li>
-          {% endfor %}
-        </ul>
-      </details>
+
+    {% if activeItems.length or comingItems.length %}
+      <section class="library-shelf catalog-shelf catalog-shelf--{{ shelfKey }}" data-catalog-shelf="{{ shelfKey }}">
+        <header class="library-shelf__head">
+          <h2 class="library-shelf__title">{{ shelf.title }}</h2>
+          <p class="library-shelf__sub">{{ shelf.description }}</p>
+        </header>
+        {% if activeItems.length %}
+          <div class="library-shelf__active">
+            {% for item in activeItems %}
+              <article class="library-book" data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">
+                <a href="{{ item.url | url }}" class="library-book__link">{{ item | displayBookTitle }}</a>
+                <p class="library-book__desc">{{ item.data.description }}</p>
+                <p class="library-book__meta">ייחוס: {{ figures[item.data.figure] or item.data.figure }} · טקסט מלא</p>
+              </article>
+            {% endfor %}
+          </div>
+        {% endif %}
+        {% if comingItems.length %}
+          <details class="library-shelf__coming">
+            <summary>בהכנה · {{ comingItems.length }} חיבורים</summary>
+            <ul class="library-coming-list">
+              {% for item in comingItems %}
+                <li data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">{{ item | displayBookTitle }}</li>
+              {% endfor %}
+            </ul>
+          </details>
+        {% endif %}
+      </section>
     {% endif %}
-  </section>
+  {% endfor %}
+  {% if not allLanguageItems.length %}
+    <p class="c-muted--italic">לא נמצאו כרגע חיבורים בלשון זו.</p>
+  {% endif %}
 </div>
