@@ -51,6 +51,40 @@ eleventyExcludeFromCollections: true
     <priority>0.5</priority>
   </url>
 
+  {# Articles — index and individual essays #}
+  <url>
+    <loc>{{ site.origin }}{{ '/articles/' | url }}</loc>
+    <lastmod>{{ buildInfo.getGitLastModified('src/articles/index.njk') or buildInfo.builtAtUTC }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  {% for item in collections.all %}
+    {% if item.url and item.url.slice(0, 10) == '/articles/' and item.url != '/articles/' and not item.data.draft %}
+    <url>
+      <loc>{{ site.origin }}{{ item.url | url }}</loc>
+      <lastmod>{{ buildInfo.getGitLastModified(item.inputPath) or buildInfo.builtAtUTC }}</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+    {% endif %}
+  {% endfor %}
+
+  {# Genre and tradition indexes — main index and generated facet pages #}
+  <url>
+    <loc>{{ site.origin }}{{ '/by-type/' | url }}</loc>
+    <lastmod>{{ buildInfo.getGitLastModified('src/by-type/index.njk') or buildInfo.builtAtUTC }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  {% for facet in catalogFacets %}
+  <url>
+    <loc>{{ site.origin }}{{ ('/by-type/' + facet.id + '/') | url }}</loc>
+    <lastmod>{{ buildInfo.getGitLastModified('src/_data/catalogFacets.json') or buildInfo.builtAtUTC }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  {% endfor %}
+
   {# Language category pages — dynamically from languages.json #}
   {% for langSlug, langEntry in languages %}
   <url>
