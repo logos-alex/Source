@@ -25,11 +25,15 @@ description: "חטיבה מתוך Palaea Historica; הנוסח העברי הקו
 
 ### מצב העדים והמהדורות
 
-הייחוס הקודם לכתב־היד **Paris, BnF, MS grec 1611, ff. 31v–33v** הוסר: הוא הופיע בכותרת קובץ ה־OCP, אך אינו מזוהה בעמודי ואסילייב עצמם כעד שעליו מבוסס הדפוס. לפי תיאור התמלול המתוקן באתר Fontes, הדפוס נשען על עד וינאי ומשלים בסוגריים חסרים מתוך עד ותיקני נוסף; אולם מספרי המדף המדויקים של העדים טרם אומתו כאן באופן עצמאי. לפיכך אין אנו מציגים כרגע את BnF Grec 1611 ככתב־היד של החטיבה.
+הייחוס הקודם לכתב־היד **Paris, BnF, MS grec 1611, ff. 31v–33v** הוסר: הוא הופיע בכותרת קובץ ה־OCP, אך אינו העד שעליו מבוססת מהדורת ואסילייב. לפי מחקר מאוחר על מסירת *Palaea Historica*, מהדורת ואסילייב נשענת בעיקר על כתב־היד הווינאי **Cod. Vindob. theol. 247**, מן המאה הט״ז. החסרים שבעד זה הושלמו במהדורה מתוך **Cod. Ottobonianus 205**, שווסקיליב מתארו כעד ותיקני נוסף; מחקר מאוחר מתארך אותו לסוף המאה הט״ז. ואסילייב ציין גם עדים יווניים נוספים: **Cod. Marciana 501** מן המאות הי״ב–י״ג, **Marciana 21** מן המאה הט״ז ו־**Cod. Vindobonensis 119** מן המאות הט״ו–ט״ז. אין פירוש הדבר שכל העדים הללו הועמדו במהדורת 1893 בקולציה מלאה: נוסח הדפוס נשען על העד הווינאי, וההשלמות מסומנות ומיוסדות על העד הנוסף. בהמשך המחקר נזכרו גם עדים נוספים, ובהם Paris, BnF, Cod. Gr. 36 ו־Panaghia gr. 68.
+
+לעניין החטיבה הנדונה, גבול העבודה הוא עמ׳ 257–265 של הדפוס. בתעתיק הארכיוני של עמ׳ 265 מסתיימת פרשת יפתח ובתו, ולאחריה מתחילה כותרת חדשה: **Περὶ τοῦ Μανωέ** — „על מנוח”. לפיכך החטיבה תסתיים לפני כותרת זו. תעתיקי OCR ו־TEI מסייעים באיתור הקטעים ובבדיקת גבולותיהם בלבד; אין הם תחליף לקריאה בדפוס ובכתב־היד, ואין לבסס על שיבושי OCR השלמות או ניסוח עברי.
 
 ### מקורות לבדיקה
 
 - A. Vassiliev, *Anecdota Graeco-Byzantina*, I (Moscow, 1893), עמ׳ 257–265, בתוך *Palaea Historica*.
 - [סריקת מהדורת ואסילייב (1893)](https://upload.wikimedia.org/wikipedia/commons/b/b8/Vasilev_A._Anecdota_Graeco-Byzantina_Sbornik.pdf).
-- [Online Critical Pseudepigrapha — Narratio de Moyse et Josue](https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/blob/954a1f0/static/docs/tei/NarrMois.xml) — קובץ OCR/TEI שנעזרנו בו לאיתור הקטע, אך אינו תמלול נקי ואין להסתמך עליו כטקסט בסיס.
-- [Fontes — Greek Narrative of Moses and Joshua](https://fontes.page/texts/greek-narratio-de-moyse/) — תמלול דיגיטלי מתוקן מול דפוס ואסילייב (עודכן בנובמבר 2026); האתר עצמו מציין שהבדיקה נעשתה בסיוע בינה מלאכותית ולא נבדקה בידי מומחה.
+- Małgorzata Skowronek, *Palaea Historica. The Second Slavic Translation: Commentary and Text* (Łódź, 2016), עמ׳ 23–24 — תיאור העד הווינאי שעליו נשענה מהדורת ואסילייב, העד המשלים Ottobonianus 205 והעדים הנוספים.
+- [סריקת מהדורת ואסילייב ב־Internet Archive](https://archive.org/details/anecdotagraecoby00vass), *Anecdota Graeco-Byzantina*, I (1893).
+- [Online Critical Pseudepigrapha — Narratio de Moyse et Josue](https://github.com/OnlineCriticalPseudepigrapha/Online-Critical-Pseudepigrapha/blob/954a1f0/static/docs/tei/NarrMois.xml) — קובץ OCR/TEI שנעזרנו בו לאיתור הקטע, אך הוא משובש ואינו תמלול נקי; אין להסתמך עליו כטקסט בסיס.
+- [Fontes — Greek Narrative of Moses and Joshua](https://fontes.page/texts/greek-narratio-de-moyse/) — תמלול דיגיטלי של עמ׳ 257–264 בלבד, המסייע באיתור אך מציין במפורש שהניתוח נעשה בסיוע בינה מלאכותית ולא נבדק בידי מומחה.
