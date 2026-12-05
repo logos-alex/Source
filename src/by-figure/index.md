@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-title: "כתבים לפי ייחוס"
-description: "מפתח הדמויות והייחוסים שבאוצר הכתבים: חיבורים ומסורות לפי הדמויות שאליהן הם קשורים."
+title: "לפי ייחוס"
+description: "מפתח הייחוסים שבאוצר: חיבורים וסיפורים המיוחסים לדמויות מקראיות ולמסורות הקשורות בהן."
 draft: false
 bodyClass: figure-index-page
 permalink: /by-figure/
@@ -9,9 +9,9 @@ permalink: /by-figure/
 
 <div class="text-main category-listing">
   <header class="text-header">
-    <p class="text-header__eyebrow">מפתח הדמויות והייחוסים</p>
-    <h1>לפי דמות וייחוס</h1>
-    <p>בחרו דמות כדי לעיין בחיבורים ובמסורות שנקשרו בשמה — בייחוס, בסיפור, בחזון או במסורת שהועברה בשמה.</p>
+    <p class="text-header__eyebrow">מפתח הייחוסים</p>
+    <h1>לפי ייחוס</h1>
+    <p>בחרו ייחוס כדי לעיין בחיבורים ובמסורות שנקשרו בו — ביצירה המיוחסת לדמות, בסיפור על אודותיה או במסורת שנמסרה בשמה.</p>
   </header>
 
   <section class="figure-index-shelf" aria-label="רשימת דמויות וייחוסים">
