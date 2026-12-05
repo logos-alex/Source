@@ -349,6 +349,65 @@ try {
   failures.count += 1;
 }
 
+// כל תוכני העניינים הידניים במבואות חייבים להופיע לאחר גוף המאמר, לא בתוכו.
+try {
+  const customTocPages = [
+    "hebrew/petirat-moshe-paris",
+    "hebrew/maalat-moshe",
+    "hebrew/sefer-eliyahu",
+    "arabic/maase-yitzchak",
+    "hebrew/midrash-yona-parma",
+    "arabic/maase-yona",
+    "arabic/sichat-moshe",
+    "aramaic/sichat-moshe",
+    "greek/apokalypsis-esdras",
+    "slavic/apocalypse-abraham/d",
+    "hebrew/sefer-zerubbabel",
+    "arabic/shivhei-iyov",
+    "hebrew/petirat-aharon-parma",
+    "latin/tsavaat-moshe",
+    "arabic/tsavaat-yaakov",
+    "hebrew/petirat-moshe-parma",
+    "latin/maasei-timotheos",
+    "slavic/apocalypse-abraham/a",
+    "greek/maale-yeshayahu",
+    "slavic/apocalypse-abraham/b",
+    "arabic/tsavaat-yitzchak",
+    "arabic/maase-avraham-sara",
+    "greek/midrash-iyov-hanotzri",
+    "slavic/apocalypse-abraham/c",
+    "hebrew/dibre-hayamim-moshe",
+    "armenian/vision-daniel-armenian",
+    "aramaic/apoc-daniel-syriac",
+    "greek/maase-shlomo-binyan-hamikdash",
+  ];
+
+  for (const bookPath of customTocPages) {
+    const file = `_site/texts/${bookPath}/index.html`;
+    const html = readBuiltFile(file);
+    if (!html) {
+      console.error(`❌ Missing custom-TOC book page: ${file}`);
+      failures.count += 1;
+      continue;
+    }
+
+    const articleEnd = html.indexOf("</article>");
+    const tocBlock = html.indexOf('class="table-of-contents c-section-divider custom-table-of-contents"');
+    const tocHeading = html.indexOf('id="table-of-contents"');
+    const tocCount = (html.match(/id="table-of-contents"/g) || []).length;
+
+    if (articleEnd < 0 || tocBlock < articleEnd || tocHeading < articleEnd || tocCount !== 1) {
+      console.error(
+        `❌ Custom table of contents for ${bookPath} is missing, duplicated, or still inside the introduction body`,
+      );
+      failures.count += 1;
+    }
+  }
+} catch (error) {
+  console.error(`❌ Custom table-of-contents verification: ${error.message}`);
+  failures.count += 1;
+}
+
 // מפתח הייחוסים חייב להציג גם את הדמויות שכבר יש להן חיבורים פעילים.
 try {
   const figureFile = "_site/by-figure/index.html";
