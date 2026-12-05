@@ -565,6 +565,22 @@ try {
   failures.count += 1;
 }
 
+
+ // מעשה יונה: הנוסח החדש מחולק לשש פרשות; אין להשאיר פרקים מן הנוסח הקודם.
+ try {
+   const yonaIndexFile = "_site/texts/arabic/maase-yona/index.html";
+   const yonaIndex = readBuiltFile(yonaIndexFile);
+   for (let i = 1; i <= 6; i++) {
+     expectIncludes(yonaIndex, `href="${withSitePrefix(`/texts/arabic/maase-yona/page-${i}/`)}"`, `Maase Yona section ${i} in table of contents`, yonaIndexFile, failures);
+     const chapterFile = `_site/texts/arabic/maase-yona/page-${i}/index.html`;
+     if (!readBuiltFile(chapterFile)) { console.error(`❌ Missing new Maase Yona section: ${chapterFile}`); failures.count += 1; }
+   }
+   for (let i = 7; i <= 12; i++) {
+     const obsoleteFile = `_site/texts/arabic/maase-yona/page-${i}/index.html`;
+     if (fs.existsSync(obsoleteFile)) { console.error(`❌ Obsolete Maase Yona page from previous version still exists: ${obsoleteFile}`); failures.count += 1; }
+   }
+ } catch (error) { console.error(`❌ Maase Yona replacement verification: ${error.message}`); failures.count += 1; }
+
 if (failures.count > 0) {
   console.error(
     `\nRelease-content verification failed with ${failures.count} issue(s).`,
