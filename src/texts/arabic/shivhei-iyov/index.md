@@ -6,6 +6,7 @@ version: main
 source: arabic
 figure: job
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 rarity: unpublished
@@ -42,14 +43,13 @@ description: "מימר ערבי בשבח איוב, המיוחס בכתב־היד
 
 המימר שלפנינו הוא דוגמה למסורת שבח על איוב שנשתמרה בלשון הערבית ובמסגרת דרשנית המיוחסת לכריסוסטומוס. לדיון רחב יותר בדרשה ככלי לשימור מסורות וחיבורים חוץ־מקראיים, ובייחוד במסורות איוב ובמקבילותיהן היהודיות, ראו [הדרשה כ״תיבת נח ספרותית״]({{ '/articles/homiletic-ark/' | url }}).
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 1. [חלק א — עדות איוב ואדם הראשון]({{ '/texts/arabic/shivhei-iyov/page-1/' | url }})
 2. [חלק ב — צדקותו ומעשי החסד של איוב]({{ '/texts/arabic/shivhei-iyov/page-2/' | url }})
 3. [חלק ג — מלחמת השטן ותחבולת המבשר]({{ '/texts/arabic/shivhei-iyov/page-3/' | url }})
 4. [חלק ד — איוב ובניו וחתימת השבח]({{ '/texts/arabic/shivhei-iyov/page-4/' | url }})
 
-[התחל קריאה ←]({{ '/texts/arabic/shivhei-iyov/page-1/' | url }})
 
 ### מאמרים לעיון
 

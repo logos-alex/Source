@@ -6,6 +6,7 @@ version: main
 source: latin
 figure: talmidei-yeshua
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -58,7 +59,7 @@ BnF lat. 17625 מן המאה העשירית ו־BnF lat. 5300 מן המאה הש
 ושופכים דם. טימותיוס יוצא להוכיחם, והם הורגים אותו. זהו תיאורו של מחבר החיבור;
 אין לראות בו לבדו עדות מספקת לכל פרטי החג ההיסטורי.
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 הנוסח הלטיני מחולק לשמונה יחידות ממוספרות; כאן נשמרת חלוקה זו, פרק כנגד פרק.
 

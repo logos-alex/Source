@@ -6,6 +6,7 @@ version: main
 source: aramaic
 figure: daniel
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -67,7 +68,7 @@ description: "חזון דניאל הנביא בארץ פרס ועילם: מגל�
 
 החיבור מעוצב כעדות נבואית בגוף ראשון מפי דניאל: הוא פותח ב“אנא דניאל” ושב אל קולו של הנביא בכל מפנה. לצד מסורות על ציון החרבה והנבנית, הגולה המתקבצת והמתים הקמים, משולבים בו מוטיבים מקראיים ואפוקליפטיים לצד תפיסות שנתגבשו בנוסח הסורי שבו נמסר.
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 1. [פרק א — נבוכדנצר וירושלים]({{ '/texts/aramaic/apoc-daniel-syriac/page-1/' | url }})
 2. [פרק ב — הגולה בבבל וחכמת דניאל]({{ '/texts/aramaic/apoc-daniel-syriac/page-2/' | url }})

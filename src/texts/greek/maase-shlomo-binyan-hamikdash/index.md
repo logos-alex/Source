@@ -6,6 +6,7 @@ version: main
 source: greek
 figure: shlomo
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 manuscript: "Mount Athos, Monē Dionysiou 132, fols. 367r–374v"
@@ -35,7 +36,7 @@ description: "הנער, חותם הטבעת וכינוס השדים — סיפו
 
 החיבור נמסר בכתב־יד D, קודקס 132 ממנזר דיוניסיו בהר אתוס, בדפים 367r–374v; כתב־היד מתוארך למאות הט״ז–י״ז. תאריך כתב־היד אינו קובע את זמן היווצרות המסורת או את מועד חיבור הסיפור.
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 1. [ראשית תולדות שלמה — דוד, נתן ובת שבע]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-1/' | url }})
 2. [הנער וחותם הטבעת]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-2/' | url }})

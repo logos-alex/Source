@@ -6,6 +6,7 @@ version: main
 source: arabic
 figure: abraham
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -60,7 +61,7 @@ description: "סיפור ירידתם של אברהם ושרה למצרים: ה�
 
 הסיפור נמסר בכתב־היד בשם מאר אפרים הסורי, בתוך מסורת ערבית של סיפורי אבות והרחבות דרשניות. על מקומה של דרשת האבות בשימור מסורות חוץ־מקראיות, ועל הדרך שבה מימרות ודרשות נעשו כלי למסירת סיפורים שלמים, ראו [הדרשה כ״תיבת נח ספרותית״]({{ '/articles/homiletic-ark/' | url }}).
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 1. [הפתיחה — ברכת מאר אפרים והיציאה למצרים]({{ '/texts/arabic/maase-avraham-sara/page-1/' | url }})
 2. [חלק א — דמעות אברהם בגבול מצרים ושבועת שרה]({{ '/texts/arabic/maase-avraham-sara/page-2/' | url }})
@@ -80,4 +81,3 @@ description: "סיפור ירידתם של אברהם ושרה למצרים: ה�
 * כתב־יד: Paris, BnF, Arabe 132, חיבור 5, f. 80v–84r (קנבסים 83–90 בסריקת Gallica; מהדורת המקור: [ark:/12148/btv1b11004632p](https://gallica.bnf.fr/ark:/12148/btv1b11004632p)).
 * תיאור כתב־היד: [Biblissima — Paris, BnF, Arabe 132](https://iiif.biblissima.fr/collections/manifest/2b5c7cff621ccff22b18a4428b02d3c740b6dc47).
 
-[התחל קריאה ←]({{ '/texts/arabic/maase-avraham-sara/page-1/' | url }})

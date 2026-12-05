@@ -6,6 +6,7 @@ version: main
 source: arabic
 figure: yitzchak
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -62,7 +63,7 @@ description: "מעשה אבינו יצחק — סיפור העקידה כפי ש
 
 כתב־היד שבו נשתמר מעשה יצחק הוא אסופה ערבית נוצרית של חזיונות, מעשי קדושים וסיפורי אבות. הסיפור אינו מוצג כאן כאחת מצוואות האבות, אך הוא שייך לאותו מרחב של הרחבות מקראיות וסיפורי מופת שנמסרו בקובצי קריאה דרשניים. ראו [הדרשה כ״תיבת נח ספרותית״]({{ '/articles/homiletic-ark/' | url }}).
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 הסיפור נחלק לארבעה פרקים:
 
@@ -71,7 +72,6 @@ description: "מעשה אבינו יצחק — סיפור העקידה כפי ש
 3. [פרק ג — הדרך אל ההר]({{ '/texts/arabic/maase-yitzchak/page-3/' | url }})
 4. [פרק ד — העקידה והגאולה]({{ '/texts/arabic/maase-yitzchak/page-4/' | url }})
 
-[התחל קריאה ←]({{ '/texts/arabic/maase-yitzchak/page-1/' | url }})
 
 ### מאמר משלים
 

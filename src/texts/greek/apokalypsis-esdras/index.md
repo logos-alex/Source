@@ -6,6 +6,7 @@ version: main
 source: greek
 figure: ezra
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -55,7 +56,7 @@ description: "חזון עזרא היווני: עליית עזרא הסופר ל�
 בדורות של מעתיקים. ולצד אלה יש בו בבירור גם את מסגרת האמונה הנוצרית: השילוש
 בחתימתו, הצלב, החומץ והרֹאשׁ שבתהלים, פאולוס ויוחנן, ודמות האנטיכריסט על סימניו.
 
-### שבעת החזיונות
+<h3 id="table-of-contents">שבעת החזיונות</h3>
 
 1. [חזיון א — עליית עזרא והדין עם האל]({{ '/texts/greek/apokalypsis-esdras/page-1/' | url }})
 2. [חזיון ב — הוויכוח על אדם, על סדום ועל יום הדין]({{ '/texts/greek/apokalypsis-esdras/page-2/' | url }})

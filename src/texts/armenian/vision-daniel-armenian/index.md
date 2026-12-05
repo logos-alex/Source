@@ -6,6 +6,7 @@ version: main
 source: armenian
 figure: daniel
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -66,14 +67,13 @@ description: "חזון דניאל השביעי — חזון אחרית־הימי
 ובדורות שלאחריה — בקיצור הימים נשתמרה אף בלשון חז״ל התקווה שהקב״ה
 מקצר את הקץ. ולצד זה באו בו רכיבים שאינם מדרכי ישראל, כפי שנתבאר.
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 1. [פרק א׳ — פסוקים א׳–ז׳: גבריאל בא אל דניאל, ארבע־עשרה הערים]({{ '/texts/armenian/vision-daniel-armenian/page-1/' | url }})
 2. [פרק ב׳ — פסוקים ח׳–י״ד: סימני המלכויות והרעב]({{ '/texts/armenian/vision-daniel-armenian/page-2/' | url }})
 3. [פרק ג׳ — פסוקים ט״ו–כ״א: המתנגד בירושלים]({{ '/texts/armenian/vision-daniel-armenian/page-3/' | url }})
 4. [פרק ד׳ — פסוקים כ״ב–כ״ח: הביאה השנייה והמשפט]({{ '/texts/armenian/vision-daniel-armenian/page-4/' | url }})
 
-[התחל קריאה ←]({{ '/texts/armenian/vision-daniel-armenian/page-1/' | url }})
 
 ### מקורות
 

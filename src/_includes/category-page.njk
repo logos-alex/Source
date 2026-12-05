@@ -34,7 +34,6 @@
         <nav class="text-header__actions" aria-label="קריאה בחיבור">
           <a href="{{ chapterPages[0].url | url }}" class="btn btn--primary">התחל קריאה ←</a>
           <a href="#table-of-contents" class="text-header__toc-link">תוכן העניינים</a>
-          <span class="text-header__chapter-count">{{ chapterPages.length }} פרקים</span>
         </nav>
       {% endif %}
     </header>
@@ -56,37 +55,21 @@
     </div>
   {% endif %}
 
-  <div class="table-of-contents c-section-divider" id="table-of-contents">
-    <h2>תוכן העניינים</h2>
-    <ul>
-      {% for item in chapterPages %}
-        {% if item.url != page.url %}
-          <li><a href="{{ item.url | url }}">{{ item | chapterDisplayTitle(book) }}</a></li>
-        {% endif %}
-      {% endfor %}
-    </ul>
+  {% if not customToc %}
+    <div class="table-of-contents c-section-divider" id="table-of-contents">
+      <h2>תוכן העניינים</h2>
+      <ul>
+        {% for item in chapterPages %}
+          {% if item.url != page.url %}
+            <li><a href="{{ item.url | url }}">{{ item | chapterDisplayTitle(book) }}</a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
 
-    {% if chapterPages.length == 0 %}
-      <p class="c-muted--italic">פרקי החיבור יתווספו בהמשך.</p>
-    {% endif %}
-  </div>
-
-  {% if chapterPages.length > 0 %}
-    <nav class="pagination" aria-label="ניווט">
-      <span></span>
-      <div class="toc-dropdown">
-        <a href="{{ page.url | url }}" class="home-link">תוכן העניינים</a>
-        <div class="toc-dropdown-content">
-          <div class="toc-dropdown-header">פרקים בטקסט</div>
-          <ul>
-            {% for item in chapterPages %}
-              <li><a href="{{ item.url | url }}">{{ item | chapterDisplayTitle(book) }}</a></li>
-            {% endfor %}
-          </ul>
-        </div>
-      </div>
-      <a href="{{ chapterPages[0].url | url }}" class="next">התחל קריאה ←</a>
-    </nav>
+      {% if chapterPages.length == 0 %}
+        <p class="c-muted--italic">פרקי החיבור יתווספו בהמשך.</p>
+      {% endif %}
+    </div>
   {% endif %}
 
     {# --- אזור התגובות --- #}

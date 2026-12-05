@@ -6,6 +6,7 @@ version: main
 source: greek
 figure: job
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -40,7 +41,7 @@ description: "חיבור עברי רצוף על איוב, על פי מסורת �
 
 לדיון רחב יותר באופן שבו מסגרות דרשניות שימרו מסורות וחיבורים חוץ־מקראיים, ובכלל זה מסורות איוב, ראו [הדרשה כ״תיבת נח ספרותית״]({{ '/articles/homiletic-ark/' | url }}).
 
-### יחידות הקריאה
+<h3 id="table-of-contents">יחידות הקריאה</h3>
 
 החיבור מחולק לשבע יחידות קריאה רצופות, לפי מהלך הסיפור והעיון:
 

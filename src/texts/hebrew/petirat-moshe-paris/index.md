@@ -6,6 +6,7 @@ version: main
 source: hebrew
 figure: moshe
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -24,7 +25,7 @@ description: "קטע סיום מנוסח נוסף של מדרש פטירת מש�
 
 הנוסח נשמר כאן כקטע, על פי שכבת הטקסט של מאגרים, בלי להשלים את החסר שקדם לו ובלי להציגו כיצירה שלמה.
 
-### יחידות הקטע
+<h3 id="table-of-contents">יחידות הקטע</h3>
 
 1. [ברכות משה וצערו על הארץ]({{ '/texts/hebrew/petirat-moshe-paris/page-1/' | url }})
 2. [מאבקו של משה במלאך המוות]({{ '/texts/hebrew/petirat-moshe-paris/page-2/' | url }})

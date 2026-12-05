@@ -6,6 +6,7 @@ version: main
 source: hebrew
 figure: moshe
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -30,7 +31,7 @@ description: "סיפור מדרשי רצוף על משה, מלידתו במצר�
 
 הנוסח העברי המובא כאן נשען על שכבת הטקסט של מאגרים, המשויכת לכתב־יד Ms. 48. יש להבחין בינה לבין תעתיק דיפלומטי חדש שנעשה ישירות מן הדפים. מקום אחד שבו שכבת הטקסט מסמנת מילים שאינן ניתנות לקריאה נשמר בסוגריים מרובעים; השלמות והשערות מובחנות מקריאת העד.
 
-### פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
 1. [פרק א — חלום פרעה והטלה המכריע]({{ '/texts/hebrew/dibre-hayamim-moshe/page-1/' | url }})
 2. [פרק ב — גזרת פרעה והמיילדות]({{ '/texts/hebrew/dibre-hayamim-moshe/page-2/' | url }})
