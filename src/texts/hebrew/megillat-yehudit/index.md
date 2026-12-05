@@ -6,7 +6,6 @@ version: main
 source: hebrew
 figure: judith
 pageNumber: 0
-customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -24,9 +23,6 @@ description: "מגילת יהודית — נוסח עברי מלא."
 
 הנוסח העברי מובא כאן במלואו, על פי התעתיק הדיגיטלי של Open Siddur Project.
 
-### יחידת הקריאה
-
-1. [מגילת יהודית — הנוסח העברי]({{ '/texts/hebrew/megillat-yehudit/page-1/' | url }})
 
 ### מקורות
 
