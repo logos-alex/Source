@@ -6,7 +6,25 @@ bodyClass: home-page
 ---
 
 <div class="home-page-layout">
-  <h1 id="home-title" class="sr-only">אוצר הכתבים הגנוזים</h1>
+  <section class="home-masthead" aria-labelledby="home-title">
+    <div class="home-masthead__seal" aria-hidden="true">{% include "logo-mark.njk" %}</div>
+    <p class="home-masthead__eyebrow">בית המדרש הווירטואלי לכתבים גנוזים</p>
+    <h1 id="home-title">אוצר הכתבים הגנוזים</h1>
+    <p class="home-masthead__subtitle">ספרים חיצוניים, חזיונות ומסורות קדומות — בלשון העברית</p>
+    <p class="home-masthead__lead">
+      ספרים, חזיונות, מעשים ומסורות הקשורים למקרא, שנשתמרו בעברית ובעדים בלשונות אחרות, מובאים כאן לקריאה ולעיון.
+    </p>
+    <nav class="home-masthead__actions" aria-label="כניסה לאוצר">
+      <a href="{{ '/texts/' | url }}" class="btn btn--primary">כניסה לספרייה</a>
+      <a href="{{ '/search/' | url }}" class="btn btn--ghost">חיפוש בכתבים</a>
+    </nav>
+    <ul class="home-masthead__facts" aria-label="נתוני הספרייה">
+      <li><strong>{{ libraryStats.published }}</strong><span>חיבורים לקריאה</span></li>
+      <li><strong>{{ libraryStats.publishedLanguages }}</strong><span>לשונות מקור</span></li>
+      <li><strong>{{ libraryStats.publishedFigures }}</strong><span>דמויות וייחוסים</span></li>
+    </ul>
+  </section>
+
   <main class="home-content">
     <section class="home-entry-quote" aria-label="חזון עזרא י״ד">
       <div class="opening-quote">
