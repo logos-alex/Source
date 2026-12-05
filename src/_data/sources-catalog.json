@@ -740,5 +740,109 @@
     "figure": "moshe",
     "comingSoon": false,
     "manuscript": "Paris, BnF, MS grec 1611, ff. 31v–33v"
+  },
+  {
+    "id": "megillat-antiochus",
+    "title": "מגילת אנטיוכוס",
+    "lang": "aramaic",
+    "description": "המגילה הארמית על גזרות אנטיוכוס ומעשי החשמונאים. הרשומה מעמידה את העד הארמי שבכתב־יד British Library Or. 5866 לצד תיעוד התרגום העברי הקדום.",
+    "versions": {
+      "main": {
+        "title": "הנוסח הארמי והמסורת העברית",
+        "description": "תעתיק ארמי על פי Or. 5866; לצד זאת מתועדת מסורת התרגום העברי הקדום שנדפסה בידי ילינק."
+      }
+    },
+    "figure": "chachmei-yisrael",
+    "comingSoon": false
+  },
+  {
+    "id": "megillat-yehudit",
+    "title": "מגילת יהודית",
+    "lang": "hebrew",
+    "description": "מעשה יהודית עברי מימי הביניים, שכותרת העד מייעדת אותו לקריאה בחנוכה. זהו עיבוד יהודי נפרד מספר יהודית היווני.",
+    "versions": {
+      "main": {
+        "title": "הנוסח העברי",
+        "description": "תעתיק כתב־היד Bodleian Heb. e.10, ff. 66v–72v, עם תרגום אנגלי באתר Open Siddur."
+      }
+    },
+    "figure": "judith",
+    "relatedFigures": [
+      "chachmei-yisrael"
+    ],
+    "comingSoon": false
+  },
+  {
+    "id": "maase-yehudit",
+    "title": "מעשה יהודית — ספר חמדת ימים",
+    "lang": "hebrew",
+    "description": "נוסח יהודי של מעשה יהודית שנשתמר בספר חמדת ימים, חלק ב׳. עיבוד מאוחר ונבדל ממגילת יהודית העברית ומספר יהודית היווני.",
+    "versions": {
+      "main": {
+        "title": "הנוסח שבספר חמדת ימים",
+        "description": "על פי דפוס איזמיר 1731, חלק ב׳, עמ׳ 63א–65א; ונציה 1763, עמ׳ 56א–58א."
+      }
+    },
+    "figure": "judith",
+    "relatedFigures": [
+      "chachmei-yisrael"
+    ],
+    "comingSoon": false
+  },
+  {
+    "id": "maase-hanukkah-a",
+    "title": "מעשה חנוכה א׳",
+    "lang": "hebrew",
+    "description": "סיפור מדרשי על ימי הגזרות ועל התנגדות בני ישראל לשלטון הסלווקי, ובמרכזו גם מעשה בת מתתיהו.",
+    "versions": {
+      "main": {
+        "title": "נוסח אוצר המדרשים",
+        "description": "נוסח עברי על פי אוצר המדרשים, מהדורת יהודה דוד אייזנשטיין, ניו־יורק 1915, עמ׳ 189–190."
+      }
+    },
+    "figure": "chachmei-yisrael",
+    "comingSoon": false
+  },
+  {
+    "id": "maase-hanukkah-b",
+    "title": "מעשה חנוכה ב׳ — מדרש אגדה",
+    "lang": "hebrew",
+    "description": "עיבוד מדרשי של מגילת אנטיוכוס, המספר מחדש את המאורעות בלשון אגדה ובהרחבות משלו. אין זה נוסח נוסף של המגילה הארמית.",
+    "versions": {
+      "main": {
+        "title": "נוסח אוצר המדרשים",
+        "description": "נוסח עברי על פי אוצר המדרשים, מהדורת יהודה דוד אייזנשטיין, ניו־יורק 1915, עמ׳ 190–192."
+      }
+    },
+    "figure": "chachmei-yisrael",
+    "comingSoon": false
+  },
+  {
+    "id": "midrash-hanukkah",
+    "title": "מדרש לחנוכה",
+    "lang": "hebrew",
+    "description": "ליקוט חנוכי מורכב המשלב חומרים וסיכומים ממסורות שונות על החג, ולצדם הרחבות נוספות.",
+    "versions": {
+      "main": {
+        "title": "נוסח מדרשי משולב",
+        "description": "על פי אוצר המדרשים, ניו־יורק 1915, עמ׳ 192–194; הערת המקור מפנה לכתב־יד Leipzig, Raths-Bibliothek, cod. 12."
+      }
+    },
+    "figure": "chachmei-yisrael",
+    "comingSoon": false
+  },
+  {
+    "id": "maase-maryam-isa",
+    "title": "מעשה מרים ועיסא",
+    "lang": "arabic",
+    "description": "סיפור ערבי־אסלאמי על מרים ועיסא, ובו מסורות על חיי מרים, לידת עיסא, אותותיו ומעשיו, לצד פסוקים וציטוטים מן הקוראן.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי בשלושה חלקים",
+        "description": "תרגום עברי על פי Paris, BnF Arabe 1945, fols. 29v–67r (canvases f0032–f0069)."
+      }
+    },
+    "figure": "talmidei-yeshua",
+    "comingSoon": false
   }
 ]

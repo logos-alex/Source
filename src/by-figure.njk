@@ -26,7 +26,7 @@ eleventyComputed:
     {% set comingItems = [] %}
     {% for bookId in shelf.items %}
       {% for item in collections.texts %}
-        {% if item.data.book == bookId and item.data.figure == figureKey and item.data.book and not item.data.draft and (item.data.pageNumber == 0 or not item.data.pageNumber) and not (item.data.tags | hasTag("sub-intro")) %}
+        {% if item.data.book == bookId and (item.data.figure == figureKey or (item.data.relatedFigures and figureKey in item.data.relatedFigures)) and item.data.book and not item.data.draft and (item.data.pageNumber == 0 or not item.data.pageNumber) and not (item.data.tags | hasTag("sub-intro")) %}
           {% set _ = allFigureItems.push(item) %}
           {% if item.data.comingSoon %}
             {% set _ = comingItems.push(item) %}

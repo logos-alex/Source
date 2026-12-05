@@ -45,7 +45,9 @@
       "maase-yona",
       "maase-shlomo-binyan-hamikdash",
       "dibre-hayamim-moshe",
-      "maasei-timotheos"
+      "maasei-timotheos",
+      "megillat-yehudit",
+      "maase-yehudit"
     ]
   },
   {
@@ -62,7 +64,10 @@
       "petirat-moshe-parma",
       "petirat-moshe-paris",
       "clementine-homilies",
-      "clementine-homilies-greek"
+      "clementine-homilies-greek",
+      "maase-hanukkah-a",
+      "maase-hanukkah-b",
+      "midrash-hanukkah"
     ]
   },
   {
@@ -114,7 +119,11 @@
       "petirat-aharon-parma",
       "petirat-moshe-parma",
       "petirat-moshe-paris",
-      "dibre-hayamim-moshe"
+      "dibre-hayamim-moshe",
+      "maase-yehudit",
+      "maase-hanukkah-a",
+      "maase-hanukkah-b",
+      "midrash-hanukkah"
     ]
   },
   {
@@ -133,9 +142,24 @@
     "id": "islamic-tradition",
     "group": "מסורות",
     "title": "מסורת אסלאמית",
-    "description": "הנוסח הערבי־אסלאמי של שיחת משה, על פי כתב־היד BnF Arabe 1945.",
+    "description": "סיפורים וחיבורים ערביים־אסלאמיים המשמרים מסורות על דמויות מקראיות ועל ישוע ומרים.",
     "items": [
-      "sichat-moshe-arabic"
+      "sichat-moshe-arabic",
+      "maase-maryam-isa"
+    ]
+  },
+  {
+    "id": "hanukkah-readings",
+    "group": "מועדים ומסורות",
+    "title": "מקורות חנוכה",
+    "description": "מקורות היסטוריים, מגילות, מעשים ומדרשים שנקשרו בזיכרון חג החנוכה.",
+    "items": [
+      "megillat-antiochus",
+      "megillat-yehudit",
+      "maase-yehudit",
+      "maase-hanukkah-a",
+      "maase-hanukkah-b",
+      "midrash-hanukkah"
     ]
   }
 ]
