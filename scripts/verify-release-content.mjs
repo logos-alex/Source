@@ -358,7 +358,7 @@ try {
     "arabic/maase-yitzchak",
     "hebrew/midrash-yona-parma",
     "arabic/maase-yona",
-    "arabic/sichat-moshe",
+    "arabic/sichat-moshe-arabic",
     "aramaic/sichat-moshe",
     "greek/apokalypsis-esdras",
     "slavic/apocalypse-abraham/d",
