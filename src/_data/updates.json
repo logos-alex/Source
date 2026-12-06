@@ -1,7 +1,7 @@
 {
   "release": {
     "series": "updates-v9",
-    "id": "2026-12-05-judith-cheese-tradition",
+    "id": "maccabean-traditions-outside-israel-2026-12-06",
     "minimumCardCount": 5
   },
   "upcoming": {
@@ -67,6 +67,34 @@
     ]
   },
   "items": [
+    {
+      "id": "maccabean-traditions-outside-israel-2026-12-06",
+      "title": "📚 מסורות המכבים מחוץ לגבולות ישראל — מאמר המשך חדש",
+      "summary": "נוסף מאמר המשך למאמר ספרות חנוכה: מקבים ג׳–ח׳, מסורת מקבים ד׳ ו״יוסיפון״ הסורי, הכרוניקה הערבית, דרשות ופיוטים סוריים, ושלושת ספרי מקביאן האתיופיים. המאמר עוקב אחר מסורות המכבים שנשתמרו ביוונית, בסורית, בערבית ובגעז ומעמיד אותן לצד הזיכרון היהודי של החג.",
+      "dateLabel": "6 בדצמבר 2026",
+      "pubDateRFC822": "Sun, 06 Dec 2026 03:50:00 GMT",
+      "category": "פרסום מאמר עיון",
+      "flags": [
+        "article",
+        "hanukkah",
+        "maccabees",
+        "syriac",
+        "arabic",
+        "ethiopic"
+      ],
+      "links": [
+        {
+          "id": "maccabean-traditions-article",
+          "href": "/articles/maccabean-traditions-outside-israel/",
+          "label": "לקריאת המאמר"
+        },
+        {
+          "id": "hanukkah-sources-article",
+          "href": "/articles/hanukkah-sources/",
+          "label": "המאמר המשלים — ספרות חנוכה"
+        }
+      ]
+    },
     {
       "id": "between-genizah-preservation-2026-12-06",
       "title": "📖 בין גניזה לשימור — המאמר העברי הוטמע באתר",
