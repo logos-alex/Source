@@ -32,6 +32,11 @@
         {% endif %}
       {% endif %}
 
+    {% elif section == 'articles' and urlParts[2] and urlParts[2] != '' %}
+      {# Article path: /articles/[article-slug]/ #}
+      <li><a href="{{ '/articles/' | url }}">מאמרים</a></li>
+      <li class="breadcrumb-current">{{ title }}</li>
+
     {% elif section == 'by-figure' %}
       {# By-figure path: /by-figure/[figure]/ #}
       <li><a href="{{ '/by-figure/' | url }}">לפי ייחוס</a></li>
