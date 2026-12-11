@@ -11,4 +11,8 @@
       {{ content | safe }}
     </div>
   </article>
+
+  {% if bodyClass == "article-page" %}
+    {% include "disqus.njk" %}
+  {% endif %}
 {% endblock %}
