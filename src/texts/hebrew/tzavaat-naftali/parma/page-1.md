@@ -7,8 +7,8 @@ source: hebrew
 figure: yaakov
 pageNumber: 1
 version: parma
-draft: true
-comingSoon: true
+draft: false
+comingSoon: false
 tags:
   - hebrew
   - yaakov
