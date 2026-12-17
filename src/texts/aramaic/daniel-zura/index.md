@@ -61,5 +61,6 @@ description: "חזון סורי המיוחס לדניאל, המכונה דניא
 - Sebastian P. Brock, “‘The Young Daniel’: A Little Known Syriac Apocalyptic Text. Introduction and Translation,” בתוך: *Revealed Wisdom: Studies in Apocalyptic in Honour of Michael A. Knibb*, Leiden: Brill, 2014, עמ׳ 267–285.
 - Sebastian P. Brock, “The Small/Young Daniel Re-Edited,” בתוך: *The Embroidered Bible: Studies in Biblical Apocrypha and Pseudepigrapha in Honour of Michael E. Stone*, Leiden: Brill, 2018, עמ׳ 250–284.
 - Sergey Minov, “Syriac,” בתוך: *A Guide to Early Jewish Texts and Traditions in Christian Transmission*, Oxford University Press, 2019, עמ׳ 95–137.
-- כתב־היד: British Library, Add. MS 18715, fols. 239v–241v. [קטלוג הספרייה הבריטית](https://www.bl.uk/manuscripts/).
-- [החזון הסורי־ארמי של דניאל — הנוסח המקביל באתר]( {{ '/texts/aramaic/apoc-daniel-syriac/' | url }} ).
+- כתב־היד: British Library, Add. MS 18715, fols. 239v–241v. [רשומת כתב־היד בקטלוג הספרייה הבריטית](https://searcharchives.bl.uk/catalog/032-002095308).
+- [חזון דניאל הסורי־ארמי — החיבור המקביל באתר]({{ '/texts/aramaic/apoc-daniel-syriac/' | url }}).
+- [חזיונות דניאל בלשונות המזרח — עיון במקבילות היהודיות והסוריות]({{ '/articles/daniel-visions-jewish-parallels/' | url }}).
