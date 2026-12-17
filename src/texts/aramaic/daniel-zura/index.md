@@ -1,7 +1,7 @@
 ---
 layout: category-page.njk
 title: "חזון דניאל הקטן"
-book: daniel-zura
+book: young-daniel-syriac
 version: main
 source: aramaic
 figure: daniel
