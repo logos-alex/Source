@@ -2,7 +2,7 @@
 layout: text-page
 title: "מדורים ז–ח — אותות הקץ ובן לוי"
 description: "אותות השמים והארץ, מלך המזרח, בן האישה משבט לוי והופעת בן האבדון."
-book: daniel-zura
+book: young-daniel-syriac
 source: aramaic
 figure: daniel
 pageNumber: 4
