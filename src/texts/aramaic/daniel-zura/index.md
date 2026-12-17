@@ -1,6 +1,6 @@
 ---
 layout: category-page.njk
-title: "חזון דניאל הקטן"
+title: "חזון דניאל הקטן (דניאל זעורא)"
 book: young-daniel-syriac
 version: main
 source: aramaic
@@ -13,7 +13,7 @@ tags:
   - aramaic
   - daniel
   - texts
-permalink: /texts/aramaic/daniel-zura/
+permalink: /texts/aramaic/young-daniel-syriac/
 description: "חזון סורי המיוחס לדניאל, המכונה דניאל זעורא — על אדוננו ועל הקץ. נשתמר בכתב־יד יחיד, ובו שמונה מדורים על דמות הגואל, אחרית הימים ואויבי הגאולה."
 ---
 
