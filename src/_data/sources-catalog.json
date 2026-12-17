@@ -846,5 +846,89 @@
     },
     "figure": "talmidei-yeshua",
     "comingSoon": false
+  },
+  {
+    "id": "maayan-hachochmah",
+    "title": "מעיין החכמה",
+    "lang": "hebrew",
+    "description": "ספר מעיין החכמה — מסורת סוד שנמסרה למשה רבינו מפי מלאכי מעלה, ובה גילויים בענייני הבריאה, האור, השמות והחכמה העליונה.",
+    "versions": {
+      "main": {
+        "title": "נוסח עיקרי",
+        "description": "נוסח החיבור העברי כפי שנדפס בבית המדרש."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": true
+  },
+  {
+    "id": "masechet-atzilut",
+    "title": "מסכת אצילות",
+    "lang": "hebrew",
+    "description": "מסכת סוד ערוכה בלשון משניות, ובה דברי אליהו הנביא על סדרי האצילות, העולמות והנהגת המרכבה העליונה.",
+    "versions": {
+      "main": {
+        "title": "נוסח עיקרי",
+        "description": "נוסח החיבור העברי כפי שנדפס בבית המדרש."
+      }
+    },
+    "figure": "eliyahu",
+    "comingSoon": true
+  },
+  {
+    "id": "tzavaat-naftali",
+    "title": "צוואת נפתלי",
+    "lang": "hebrew",
+    "description": "דברי נפתלי בן יעקב לבניו: זיכרון מעשי האבות, הנהגות השבטים, דברי מוסר וברכה, וצוואה הנמסרת לדורות בני ישראל.",
+    "versions": {
+      "main": {
+        "title": "נוסח צוואת נפתלי",
+        "description": "הנוסח העברי שבקובץ בית המדרש."
+      }
+    },
+    "figure": "yaakov",
+    "comingSoon": true
+  },
+  {
+    "id": "aggadah-bnei-yaakov",
+    "title": "אגדה בבני יעקב",
+    "lang": "hebrew",
+    "description": "מסורת אגדית על בני יעקב ועל דברי נפתלי לבניו, בנוסח שנשתמר בכתב־יד פרמה ונדפס בקובץ בתי מדרשות.",
+    "versions": {
+      "main": {
+        "title": "נוסח כתב־יד פרמה",
+        "description": "הנוסח שנדפס בשם אגדה בבני יעקב."
+      }
+    },
+    "figure": "yaakov",
+    "comingSoon": true
+  },
+  {
+    "id": "toldot-aharon-moshe",
+    "title": "תולדות אהרן ומשה",
+    "lang": "hebrew",
+    "description": "מדרש על אהרן ומשה, על אחוות האחים, מעשיהם ומעלתם, מתוך קובץ מדרשי בית המדרש.",
+    "versions": {
+      "main": {
+        "title": "נוסח עיקרי",
+        "description": "נוסח החיבור כפי שנדפס בבית המדרש."
+      }
+    },
+    "figure": "aharon",
+    "comingSoon": true
+  },
+  {
+    "id": "gedulat-moshe",
+    "title": "גדולת משה",
+    "lang": "hebrew",
+    "description": "מדרש על גדולת משה ועל מראותיו במרום, מן המסורות המספרות על עלייתו, גילויי השמים והדברים שנגלו לו.",
+    "versions": {
+      "main": {
+        "title": "נוסח משולב",
+        "description": "נוסח כתב־היד התימני כפי שנדפס בבית המדרש, בצירוף השלמות מן הדפוס הקדום."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": true
   }
 ]
