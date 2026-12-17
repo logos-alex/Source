@@ -2,7 +2,7 @@
 layout: text-page
 title: "מדורים ג–ד — ההתגלות בפרס ומלך המזרח"
 description: "דניאל בפרס ובעילם מקבל ברוח הקודש חזון על אחרית הימים; אחריו בא תיאור מלך המזרח ומלחמת המלכויות."
-book: daniel-zura
+book: young-daniel-syriac
 source: aramaic
 figure: daniel
 pageNumber: 2
