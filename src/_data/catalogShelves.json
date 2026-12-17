@@ -34,7 +34,8 @@
       "ketav-almagal",
       "ketav-almagal-nusach-b",
       "chazon-kifa-laklemis",
-      "megillat-yehudit"
+      "megillat-yehudit",
+      "tzavaat-naftali"
     ]
   },
   "traditions": {
@@ -64,7 +65,11 @@
       "maase-hanukkah-a",
       "maase-hanukkah-b",
       "midrash-hanukkah",
-      "maase-maryam-isa"
+      "maase-maryam-isa",
+      "maayan-hachochmah",
+      "masechet-atzilut",
+      "aggadah-bnei-yaakov",
+      "gedulat-moshe"
     ]
   }
 }
