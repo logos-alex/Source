@@ -8,7 +8,7 @@ figure: aharon
 pageNumber: 0
 customToc: true
 draft: false
-comingSoon: true
+comingSoon: false
 tags:
   - hebrew
   - aharon
