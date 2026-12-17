@@ -51,7 +51,7 @@ eyebrow: "מאמרים ועיונים"
 
 מקבילה עברית חשובה נשתמרה בחזון דניאל מגניזת סנקט פטרבורג. גם שם מופיע „בן בת לוי” כאחד מאויבי הגאולה, ולצדו דמותו של ארמילוס. אלו שתי דמויות נפרדות בחיבור העברי, ואין לזהות את בן בת לוי עם ארמילוס או עם בן האבדון שבחזיונות הסוריים.
 
-מחקרו של מנחם בן־ששון משנת 2026 משווה בין ארבעה חזיונות דניאל — שניים סוריים ושניים יהודיים — ובוחן את הופעת שני אויבי הגואל ואת גלגוליה של מסורת בת לוי. בן־ששון מצביע על כך שהדימוי של „בן בת לוי” חריג מאוד בספרות האפוקליפטית, ושקריאתו לצד המסורות הסוריות, היהודיות והמוסלמיות מאירה את משמעותו.
+ספרו של מנחם בן־ששון משנת 2026, *Time and Revelation in the Vision of Daniel*, מציג את חזון דניאל העברי מפטרבורג ואת מקבילותיו, ובכללן החיבור היהודי־פרסי *קִצַּת דניאל* והחזיונות הסוריים. הספר דן באויבי הגואל ובמסורת בת לוי, ומעמיד את המסורות זו לצד זו בלי לטשטש את ההבדלים בין החיבורים. נספח *קִצַּת דניאל* הוכן בידי דן שפירא.
 
 ### ההקבלה במסורת המוסלמית
 
@@ -120,4 +120,4 @@ eyebrow: "מאמרים ועיונים"
 - Sebastian P. Brock, “‘The Young Daniel’: A Little Known Syriac Apocalyptic Text. Introduction and Translation,” בתוך: *Revealed Wisdom*, Leiden: Brill, 2014, עמ׳ 267–285.
 - Sebastian P. Brock, “The Small/Young Daniel Re-Edited,” בתוך: *The Embroidered Bible*, Leiden: Brill, 2018, עמ׳ 250–284.
 - Sergey Minov, “Syriac,” בתוך: *A Guide to Early Jewish Texts and Traditions in Christian Transmission*, Oxford University Press, 2019, עמ׳ 95–137.
-- Menahem Ben-Sasson and Dan Shapira, *Time and Revelation in the Vision of Daniel: From the St. Petersburg Collection*, De Gruyter, 2026. [הספר במהדורה פתוחה](https://doi.org/10.1515/9783110790696).
+- Menahem Ben-Sasson, *Time and Revelation in the Vision of Daniel: From the St. Petersburg Collection*, De Gruyter, 2026; נספח *Qiṣṣa-ye Dāniyāl* ביהודית־פרסית הועתק, תורגם והוערך בידי Dan Shapira. [הספר במהדורה פתוחה](https://doi.org/10.1515/9783110790696).
