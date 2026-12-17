@@ -846,5 +846,19 @@
     },
     "figure": "talmidei-yeshua",
     "comingSoon": false
+  },
+  {
+    "id": "toldot-aharon-moshe",
+    "title": "תולדות אהרן ומשה",
+    "lang": "hebrew",
+    "description": "מדרש על אחוותם, מעלתם ושותפותם של אהרן ומשה.",
+    "versions": {
+      "main": {
+        "title": "נוסח בתי מדרשות, בית שלישי",
+        "description": "הנוסח שנדפס ב*בתי מדרשות*, בית שלישי, ירושלים תרנ״ה."
+      }
+    },
+    "figure": "aharon",
+    "comingSoon": false
   }
 ]
