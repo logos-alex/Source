@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "מדורים ז–ח — אותות הקץ ובן לוי"
+title: "פרק ז–ח — אותות הקץ ובן לוי"
 description: "אותות השמים והארץ, מלך המזרח, בן האישה משבט לוי והופעת בן האבדון."
 book: young-daniel-syriac
 source: aramaic
@@ -11,7 +11,7 @@ tags:
   - aramaic
   - daniel
   - texts
-permalink: /texts/aramaic/daniel-zura/page-4/
+permalink: /texts/aramaic/young-daniel-syriac/page-4/
 notes:
   - >-
     **על הכיתוב „אנטיכריסטוס” (ראש מדור ח).** הכיתוב אינו חלק מגוף החיבור: זו הערת שוליים מאוחרת בכתב־היד, שנכתבה ליד תיאור בן האישה משבט לוי. יש להציג אותה בהערה בלבד. בהמשך הסיפור נזכר אויב נוסף — בן האבדון, המכונה „חסר הלב” — ואין לזהות בין שתי הדמויות.
