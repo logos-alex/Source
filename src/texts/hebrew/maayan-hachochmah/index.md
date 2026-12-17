@@ -28,6 +28,7 @@ description: "ספר סוד המיוחס למשה רבינו, העוסק בתנ�
 <h3 id="table-of-contents">יחידות הקריאה</h3>
 
 1. [סוד התנועה, התמורות וארבעת השמות]({{ '/texts/hebrew/maayan-hachochmah/page-1/' | url }})
+2. [האויר הקדמון והשלהביות]({{ '/texts/hebrew/maayan-hachochmah/page-2/' | url }})
 
 ### מקורות
 
