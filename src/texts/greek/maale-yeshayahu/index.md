@@ -92,5 +92,5 @@ description: "מעלה ישעיהו — עיבוד יווני של מסורת מ
 - [העתקת הטקסט היווני בוויקיטקסט היווני, „Μαρτύριον Ἡσαΐου”](https://el.wikisource.org/wiki/Μαρτύριον_Ησαΐου) — כלי עזר לקריאת הנוסחים; אין זו מהדורה ביקורתית.
 - Luis Vegas Montaner, “La Leyenda griega sobre el martirio de Isaías,” *Sefarad* 52/1 (1992), עמ׳ 261–268. בפרט הדיון בתיארוך האגדה היוונית וביחסה לרצנזיות G¹ ו־G².
 - Elena Dugan, “Enochic Biography and the Manuscript History of 1 Enoch: The Codex Panopolitanus Book of the Watchers,” *Journal of Biblical Literature* 140/1 (2021), עמ׳ 113–138, בפרט הדיון בשני כתבי־היד של האגדה היוונית.
-- Emily J. Gathergood, “Ascension of Isaiah,” *NASSCAL e-Clavis: Christian Apocrypha* (2023), ערכים נפרדים ל־Greek Legend ול־Papyrus Amherst 1.
+- Emily J. Gathergood, “Ascension of Isaiah,” *NASSCAL e-Clavis: Christian Apocrypha* (2023), [הערך המקוון](https://www.nasscal.com/e-clavis-christian-apocrypha/ascension-of-isaiah/), המפריד בין Greek Legend ובין Papyrus Amherst 1.
 
