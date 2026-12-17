@@ -109,4 +109,4 @@ description: "חזון עזרא היווני — שבעה מראות שבהם ע
 - M. E. Stone, “The Apocalypse of Ezra,” בתוך: J. H. Charlesworth (ed.), *The Old Testament Pseudepigrapha*, vol. 1 (1983), עמ׳ 569–581.
 - D. Ellul-Durand, “L’apocalypse grecque d’Esdras,” *Annuaire de l’École pratique des hautes études* 86 (1977–1978), עמ׳ 475–476. [הערת המחקר](https://www.persee.fr/doc/ephe_0000-0002_1977_num_90_86_18322).
 - A. Kraft, “An Inventory of Medieval Greek Apocalyptic Sources (c. 500–1500 AD): Naming and Dating, Editions and Manuscripts,” *Millennium* 15 (2018), עמ׳ 69–143. [המאמר](https://doi.org/10.1515/mill-2018-0005).
-- J. Schröter, “Ezra and his Visions: From Jewish Apocalypse to Medieval Tour of Hell,” בתוך מחקריו על מסורות עזרא היהודיות והנוצריות.
+- J. Schröter, “Ezra and his Visions: From Jewish Apocalypse to Medieval Tour of Hell,” בתוך: J. N. Bremmer, V. Hirschberger ו־T. Nicklas (עורכים), *Figures of Ezra*, Studies on Early Christian Apocrypha 13 (Leuven: Peeters, 2018), עמ׳ 235–259.
