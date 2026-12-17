@@ -42,9 +42,9 @@
   {% endfor %}
 
   <nav class="version-tabs" role="tablist" aria-label="נוסחים">
-    {# Tab for the "main" version (book overview) #}
+    {# The unversioned introduction is the overview tab, not the Paris reading itself. #}
     {% set mainUrl = basePath %}
-    {% set isMainActive = (version == "main" or not version) %}
+    {% set isMainActive = (pageNumber == 0 and (version == "main" or not version)) %}
     <a href="{{ mainUrl | url }}"
        class="version-tabs__tab{% if isMainActive %} is-active{% endif %}"
        role="tab"
@@ -52,94 +52,85 @@
       מבוא כללי
     </a>
 
-    {# Tabs for each declared version #}
     {% for versionKey in versionKeys %}
-      {% set versionEntry = versions[versionKey] %}
-      {% set isActive = (version == versionKey) %}
+      {# On the general main introduction the overview tab already represents the main recension. #}
+      {% if versionKey != "main" or pageNumber != 0 or version != "main" %}
+        {% set versionEntry = versions[versionKey] %}
+        {% set isActive = (version == versionKey) %}
+        {% set versionSource = versionEntry.source if versionEntry.source else source %}
+        {% set versionBasePath = "/texts/" ~ versionSource ~ "/" ~ book ~ "/" %}
+        {% set targetUrl = versionBasePath %}
 
-      {# Determine the target URL for this version tab.
-         Two URL patterns are supported:
-
-         Pattern A (same-source versions, e.g. apocalypse-abraham a/b/c/d):
-           /texts/<book_source>/<book>/<version_key>/page-N/
-
-         Pattern B (cross-source versions, e.g. sichat-moshe main/arabic-islamic):
-           /texts/<version_source>/<book>/page-N/
-           (no version subdirectory; the source directory distinguishes versions)
-
-         The pattern is chosen based on whether the version entry has a `source`
-         field that differs from the book's source. #}
-      {% set versionSource = versionEntry.source if versionEntry.source else source %}
-      {% set versionBasePath = "/texts/" ~ versionSource ~ "/" ~ book ~ "/" %}
-      {% set targetUrl = versionBasePath %}
-      {% if not versionEntry.source %}
-        {# Pattern A: version has no own source → use subdirectory #}
-        {% set targetUrl = versionBasePath ~ versionKey ~ "/" %}
-      {% endif %}
-      {% if currentPageNum %}
-        {% if versionKey == version %}
-          {# The current version's own tab always links to the current page #}
-          {% if versionEntry.source %}
+        {% if versionKey == "main" %}
+          {# The main recension has no /main/ subdirectory: its reading pages live directly under /<book>/. #}
+          {% if currentPageNum %}
             {% set candidateUrl = versionBasePath ~ "page-" ~ currentPageNum ~ "/" %}
           {% else %}
-            {% set candidateUrl = versionBasePath ~ versionKey ~ "/page-" ~ currentPageNum ~ "/" %}
+            {% set candidateUrl = versionBasePath ~ "page-1/" %}
           {% endif %}
           {% if candidateUrl in allBookUrls %}
             {% set targetUrl = candidateUrl %}
           {% endif %}
         {% else %}
-        {# Soft mapping: first section whose spans include this page #}
-        {% set alignmentKey = book ~ "-alignment" %}
-        {% set alignmentData = alignmentKey | getGlobalData %}
-        {% set softTarget = 0 %}
-        {% if alignmentData and alignmentData.sections %}
-          {% set n = currentPageNum | int %}
-          {% for sKey, section in alignmentData.sections %}
-            {% if not softTarget %}
-              {% set inSpans = false %}
-              {% if section[version ~ "_spans"] %}
-                {% for sp in section[version ~ "_spans"] %}
-                  {% if sp.page == n %}{% set inSpans = true %}{% endif %}
+          {# Same-source recensions live in their own subdirectory; cross-source recensions use their own source path. #}
+          {% if not versionEntry.source %}
+            {% set targetUrl = versionBasePath ~ versionKey ~ "/" %}
+          {% endif %}
+          {% if currentPageNum %}
+            {% if versionKey == version %}
+              {% if versionEntry.source %}
+                {% set candidateUrl = versionBasePath ~ "page-" ~ currentPageNum ~ "/" %}
+              {% else %}
+                {% set candidateUrl = versionBasePath ~ versionKey ~ "/page-" ~ currentPageNum ~ "/" %}
+              {% endif %}
+            {% else %}
+              {% set softTarget = 0 %}
+              {% if alignmentData and alignmentData.sections %}
+                {% set n = currentPageNum | int %}
+                {% for sKey, section in alignmentData.sections %}
+                  {% if not softTarget %}
+                    {% set inSpans = false %}
+                    {% if section[version ~ "_spans"] %}
+                      {% for sp in section[version ~ "_spans"] %}
+                        {% if sp.page == n %}{% set inSpans = true %}{% endif %}
+                      {% endfor %}
+                    {% endif %}
+                    {% if section[version] == n or inSpans %}
+                      {% if section[versionKey] %}
+                        {% set softTarget = section[versionKey] %}
+                      {% endif %}
+                    {% endif %}
+                  {% endif %}
                 {% endfor %}
               {% endif %}
-              {% if section[version] == n or inSpans %}
-                {% if section[versionKey] %}
-                  {% set softTarget = section[versionKey] %}
+              {% if softTarget %}
+                {% if versionEntry.source %}
+                  {% set candidateUrl = versionBasePath ~ "page-" ~ softTarget ~ "/" %}
+                {% else %}
+                  {% set candidateUrl = versionBasePath ~ versionKey ~ "/page-" ~ softTarget ~ "/" %}
+                {% endif %}
+              {% else %}
+                {% if versionEntry.source %}
+                  {% set candidateUrl = versionBasePath ~ "page-" ~ currentPageNum ~ "/" %}
+                {% else %}
+                  {% set candidateUrl = versionBasePath ~ versionKey ~ "/page-" ~ currentPageNum ~ "/" %}
                 {% endif %}
               {% endif %}
             {% endif %}
-          {% endfor %}
-        {% endif %}
-        {% if softTarget %}
-          {% if versionEntry.source %}
-            {% set candidateUrl = versionBasePath ~ "page-" ~ softTarget ~ "/" %}
-          {% else %}
-            {% set candidateUrl = versionBasePath ~ versionKey ~ "/page-" ~ softTarget ~ "/" %}
-          {% endif %}
-          {% if candidateUrl in allBookUrls %}
-            {% set targetUrl = candidateUrl %}
-          {% endif %}
-        {% else %}
-          {% if versionEntry.source %}
-            {% set candidateUrl = versionBasePath ~ "page-" ~ currentPageNum ~ "/" %}
-          {% else %}
-            {% set candidateUrl = versionBasePath ~ versionKey ~ "/page-" ~ currentPageNum ~ "/" %}
-          {% endif %}
-          {% if candidateUrl in allBookUrls %}
-            {% set targetUrl = candidateUrl %}
+            {% if candidateUrl in allBookUrls %}
+              {% set targetUrl = candidateUrl %}
+            {% endif %}
           {% endif %}
         {% endif %}
-        {% endif %}
+
+        <a href="{{ targetUrl | url }}"
+           class="version-tabs__tab{% if isActive %} is-active{% endif %}"
+           role="tab"
+           {% if isActive %}aria-selected="true" aria-current="page"{% endif %}
+           title="{{ versionEntry.title }}">
+          {{ versionEntry.title if versionEntry.title else "נוסח " ~ versionKey }}
+        </a>
       {% endif %}
-
-      <a href="{{ targetUrl | url }}"
-         class="version-tabs__tab{% if isActive %} is-active{% endif %}"
-         role="tab"
-         {% if isActive %}aria-selected="true" aria-current="page"{% endif %}
-         title="{{ versionEntry.title }}">
-        {{ versionEntry.title if versionEntry.title else "נוסח " ~ versionKey }}
-      </a>
     {% endfor %}
-
-</nav>
+  </nav>
 {% endif %}
