@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "מדורים ג–ד — ההתגלות בפרס ומלך המזרח"
+title: "פרק ג–ד — ההתגלות בפרס ומלך המזרח"
 description: "דניאל בפרס ובעילם מקבל ברוח הקודש חזון על אחרית הימים; אחריו בא תיאור מלך המזרח ומלחמת המלכויות."
 book: young-daniel-syriac
 source: aramaic
@@ -11,7 +11,7 @@ tags:
   - aramaic
   - daniel
   - texts
-permalink: /texts/aramaic/daniel-zura/page-2/
+permalink: /texts/aramaic/young-daniel-syriac/page-2/
 notes:
   - >-
     **על העצמות (מדור ג).** התעתיק מציין במפורש את נח ואת אדם: מן נוח ואדם להלין דרא. אין לקרוא כאן „מנוח ועד הדורות האלה”; הכוונה לעצמות המתים הישנים, מימי נח ואדם ועד הדור הזה.
