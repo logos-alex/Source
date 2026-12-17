@@ -846,5 +846,89 @@
     },
     "figure": "talmidei-yeshua",
     "comingSoon": false
+  },
+  {
+    "id": "maayan-hachochmah",
+    "title": "מעיין החכמה",
+    "lang": "hebrew",
+    "description": "חיבור סוד המיוחס למשה רבינו, העוסק בסוד התנועה והצירוף, באותיות השם, באור ובאוויר הקדמון.",
+    "versions": {
+      "main": {
+        "title": "נוסח עיקרי",
+        "description": "הנוסח הנדפס ב*ילקוט הרועים*, ווארשה תרמ״ה."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": true
+  },
+  {
+    "id": "masechet-atzilut",
+    "title": "מסכת אצילות",
+    "lang": "hebrew",
+    "description": "ברייתא בחכמת הקבלה העוסקת בסוד עשר הספירות, שנדפסה עם פירושים וליקוטים מאת מקובלים.",
+    "versions": {
+      "main": {
+        "title": "נוסח *ילקוט הרועים*",
+        "description": "רצף החטיבה כפי שנדפס ב*ילקוט הרועים*, ווארשה תרמ״ה, ובו הברייתא והפירושים הנלווים במקומם."
+      }
+    },
+    "figure": "chachmei-yisrael",
+    "comingSoon": true
+  },
+  {
+    "id": "tzavaat-naftali",
+    "title": "צוואת נפתלי",
+    "lang": "hebrew",
+    "description": "דברי נפתלי בן יעקב לבניו, ממסורת צוואות בני יעקב ושנים־עשר השבטים.",
+    "versions": {
+      "main": {
+        "title": "נוסח צוואת נפתלי",
+        "description": "הנוסח העברי שנדפס ב*בתי מדרשות*."
+      }
+    },
+    "figure": "yaakov",
+    "comingSoon": true
+  },
+  {
+    "id": "aggadah-bnei-yaakov",
+    "title": "אגדה בבני יעקב",
+    "lang": "hebrew",
+    "description": "אגדה על נפתלי בן יעקב ועל דבריו לבניו, שנדפסה על פי כתב־יד מאוסף פרמה.",
+    "versions": {
+      "main": {
+        "title": "נוסח כתב־יד פרמה",
+        "description": "נוסח כתב־יד פרמה כפי שנדפס ב*בתי מדרשות*, חלק ב׳."
+      }
+    },
+    "figure": "yaakov",
+    "comingSoon": true
+  },
+  {
+    "id": "toldot-aharon-moshe",
+    "title": "תולדות אהרן ומשה",
+    "lang": "hebrew",
+    "description": "מדרש על אחוותם, מעלתם ושותפותם של אהרן ומשה.",
+    "versions": {
+      "main": {
+        "title": "נוסח עיקרי",
+        "description": "הנוסח שנדפס ב*בתי מדרשות*, חלק א׳."
+      }
+    },
+    "figure": "aharon",
+    "comingSoon": false
+  },
+  {
+    "id": "gedulat-moshe",
+    "title": "גדולת משה",
+    "lang": "hebrew",
+    "description": "מדרש על עליית משה למרום, מראות השמים, הגיהנם וגן עדן; סופו הושלם מדפוס קדום.",
+    "versions": {
+      "main": {
+        "title": "נוסח משולב",
+        "description": "נוסח כתב־היד התימני והשלמה מן הדפוס הקדום, כמסומן במקור."
+      }
+    },
+    "figure": "moshe",
+    "comingSoon": true
   }
 ]
