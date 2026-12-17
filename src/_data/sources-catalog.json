@@ -61,18 +61,18 @@
   },
   {
     "id": "young-daniel-syriac",
-    "title": "חזון דניאל הצעיר (סורית)",
+    "title": "חזון דניאל הקטן (דניאל זעורא)",
     "lang": "aramaic",
-    "description": "חיבור המיוחס לדניאל בצעירותו.",
+    "description": "חזון סורי קצר המיוחס לדניאל, שכותרתו „על אדוננו ועל הקץ”. נשתמר בעד יחיד בכתב־יד British Library Add. MS 18715, וסופו חסר. מובא כאן בתעתיק עיצורי באותיות עבריות לצד תרגום עברי חדש.",
     "versions": {
       "main": {
         "title": "נוסח עיקרי",
-        "description": "הגרסה העיקרית של הטקסט."
+        "description": "תעתיק עיצורי באותיות עבריות לצד תרגום עברי; על פי בלצארטי, תוך שימוש בתרגומו האיטלקי ובקרה מחקרית."
       }
     },
     "parallelLayout": true,
     "figure": "daniel",
-    "comingSoon": true,
+    "comingSoon": false,
     "sourceLang": "syc-Hebr",
     "sourceLabel": "סורית"
   },
@@ -848,6 +848,34 @@
     "comingSoon": false
   },
   {
+    "id": "toldot-aharon-moshe",
+    "title": "תולדות אהרן ומשה",
+    "lang": "hebrew",
+    "description": "מדרש על אחוותם, מעלתם ושותפותם של אהרן ומשה.",
+    "versions": {
+      "main": {
+        "title": "נוסח בתי מדרשות, בית שלישי",
+        "description": "הנוסח שנדפס ב*בתי מדרשות*, בית שלישי, ירושלים תרנ״ה."
+      }
+    },
+    "figure": "aharon",
+    "comingSoon": false
+  },
+  {
+    "id": "tzavaat-naftali",
+    "title": "צוואת נפתלי",
+    "lang": "hebrew",
+    "description": "דברי נפתלי בן יעקב לבניו, ממסורת צוואות בני יעקב ושנים־עשר השבטים.",
+    "versions": {
+      "main": {
+        "title": "נוסח פריז — ורטהיימר",
+        "description": "נוסח ורטהיימר על פי כתב־יד פריז, Ms. hébr. 75, כפי שנדפס ב*בתי מדרשות*, בית ראשון."
+      }
+    },
+    "figure": "yaakov",
+    "comingSoon": false
+  },
+  {
     "id": "maayan-hachochmah",
     "title": "מעיין החכמה",
     "lang": "hebrew",
@@ -876,20 +904,6 @@
     "comingSoon": true
   },
   {
-    "id": "tzavaat-naftali",
-    "title": "צוואת נפתלי",
-    "lang": "hebrew",
-    "description": "דברי נפתלי בן יעקב לבניו, ממסורת צוואות בני יעקב ושנים־עשר השבטים.",
-    "versions": {
-      "main": {
-        "title": "נוסח פריז — ורטהיימר",
-        "description": "נוסח ורטהיימר על פי כתב־יד פריז, Ms. hébr. 75, כפי שנדפס ב*בתי מדרשות*, בית ראשון."
-      }
-    },
-    "figure": "yaakov",
-    "comingSoon": false
-  },
-  {
     "id": "aggadah-bnei-yaakov",
     "title": "אגדה בבני יעקב",
     "lang": "hebrew",
@@ -902,20 +916,6 @@
     },
     "figure": "yaakov",
     "comingSoon": true
-  },
-  {
-    "id": "toldot-aharon-moshe",
-    "title": "תולדות אהרן ומשה",
-    "lang": "hebrew",
-    "description": "מדרש על אחוותם, מעלתם ושותפותם של אהרן ומשה.",
-    "versions": {
-      "main": {
-        "title": "נוסח עיקרי",
-        "description": "הנוסח שנדפס ב*בתי מדרשות*, חלק א׳."
-      }
-    },
-    "figure": "aharon",
-    "comingSoon": false
   },
   {
     "id": "gedulat-moshe",
