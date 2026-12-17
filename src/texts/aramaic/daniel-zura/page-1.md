@@ -2,7 +2,7 @@
 layout: text-page
 title: "מדורים א–ב — הופעת דניאל והקרבן"
 description: "פתיחת דניאל זעורא: דברי דניאל על הדמות הבאה לעולם, ונבואת הקרבן — פת לחם על כף ידו של אדם."
-book: daniel-zura
+book: young-daniel-syriac
 source: aramaic
 figure: daniel
 pageNumber: 1
