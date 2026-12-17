@@ -2,7 +2,7 @@
 layout: text-page
 title: "מדורים ה–ו — מלך המזרח ודברי דניאל"
 description: "תיאור מלך המזרח, מאבקים בין המלכויות, האותות וקטע דברי דניאל על בית האלוהים, האב והבן."
-book: daniel-zura
+book: young-daniel-syriac
 source: aramaic
 figure: daniel
 pageNumber: 3
