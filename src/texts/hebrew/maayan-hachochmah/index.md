@@ -29,6 +29,8 @@ description: "ספר סוד המיוחס למשה רבינו, העוסק בתנ�
 
 1. [סוד התנועה, התמורות וארבעת השמות]({{ '/texts/hebrew/maayan-hachochmah/page-1/' | url }})
 2. [האויר הקדמון והשלהביות]({{ '/texts/hebrew/maayan-hachochmah/page-2/' | url }})
+3. [האור והחושך הקדמונים]({{ '/texts/hebrew/maayan-hachochmah/page-3/' | url }})
+4. [עשרת האורות, ארבע האותיות והחשמ״ל]({{ '/texts/hebrew/maayan-hachochmah/page-4/' | url }})
 
 ### מקורות
 
