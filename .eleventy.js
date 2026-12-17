@@ -402,10 +402,12 @@ module.exports = function (eleventyConfig) {
             (itemVersion === currentVersion || itemVersion === "main")
           );
         }
-        // No version segment in current URL — only include items without a version segment
-        // (i.e. items directly under /<book>/, not under /<book>/<version>/).
+        // No version segment in current URL — only include items without a version segment.
+        // Exclude both versioned chapter URLs and versioned introduction URLs:
+        // /<book>/<version>/ and /<book>/<version>/page-N/ must not enter the
+        // navigation sequence of the unversioned main recension.
         return !(
-          item.url && item.url.match(new RegExp(`/${book}/[^/]+/page-`))
+          item.url && item.url.match(new RegExp(`/${book}/(?!page-)[^/]+(?:/|$)`))
         );
       };
       // When both book and currentUrl are provided, filter by BOTH book AND prefix.
