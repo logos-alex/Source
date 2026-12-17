@@ -846,22 +846,5 @@
     },
     "figure": "talmidei-yeshua",
     "comingSoon": false
-  },
-  {
-    "id": "daniel-zura",
-    "title": "חזון דניאל הקטן (דניאל זעורא)",
-    "lang": "aramaic",
-    "description": "חזון סורי קצר המיוחס לדניאל, שכותרתו „על אדוננו ועל הקץ”. נשתמר בעד יחיד בכתב־יד British Library Add. MS 18715, וסופו חסר. מובא כאן בתעתיק עיצורי באותיות עבריות לצד תרגום עברי חדש.",
-    "versions": {
-      "main": {
-        "title": "נוסח עיקרי",
-        "description": "תעתיק עיצורי באותיות עבריות לצד תרגום עברי; על פי בלצארטי, תוך שימוש בתרגומו האיטלקי ובקרה מחקרית."
-      }
-    },
-    "parallelLayout": true,
-    "figure": "daniel",
-    "comingSoon": false,
-    "sourceLang": "syc-Hebr",
-    "sourceLabel": "סורית"
   }
 ]
