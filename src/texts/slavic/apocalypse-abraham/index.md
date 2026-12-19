@@ -78,12 +78,14 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
       <p>הביאורים שבסוף הפרקים מביאים מקבילות מן המקרא, מדברי חז״ל ומן החיבורים החיצוניים, לצד חילופי נוסח והערות על הכרעות התרגום. ההשוואות נועדו להאיר את הכתוב במקום שבו יש להן בסיס ממשי; הן אינן מבקשות לכפות מקבילה על כל פרט. בכל מקום שבו עד אחד משמר קריאה ייחודית או שבו נוסח אחר מוסיף או משמיט קטע, הדבר מובא במקומו כדי לשמור על עדותם של הנוסחים.</p>
     </div>
 
-    <div class="version-grid">\n      <a href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" class="version-card">
+    <div class="version-grid">
+      <a href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" class="version-card">
         <h3 class="version-card__title">נוסח ב'</h3>
-        <p class="version-card__subtitle">הנוסח המפורש</p>
+        <p class="version-card__subtitle">הנוסח המפורש — נוסח הקריאה העיקרי</p>
         <p class="version-card__desc">הועתק ללשון עברית מלשון סלאבית. נוסח הפליאה — עד עצמאי מן המאה הט"ו — המשלים את סיומו הקטוע של החיבור: עשר המכות, שובו של אברהם ו"ואת הגוי אשר יעבדו — דן אנכי".</p>
         <p class="version-card__meta">24 פרקים</p>
-      </a>\n      <a href="{{ '/texts/slavic/apocalypse-abraham/a/' | url }}" class="version-card">
+      </a>
+      <a href="{{ '/texts/slavic/apocalypse-abraham/a/' | url }}" class="version-card">
         <h3 class="version-card__title">נוסח א'</h3>
         <p class="version-card__subtitle">נוסח היוחסין</p>
         <p class="version-card__desc">הועתק ללשון עברית מלשון סלאבית. משמר את רשימת היוחסין המלאה של אברהם ("ספר חזון אברהם בן תרח בן נחור..."), שאינה מצויה בכל עדי־הנוסח.</p>
