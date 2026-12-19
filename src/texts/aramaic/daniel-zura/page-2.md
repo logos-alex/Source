@@ -11,7 +11,8 @@ tags:
   - aramaic
   - daniel
   - texts
-permalink: /texts/aramaic/young-daniel-syriac/page-2/
+draft: true
+permalink: false
 notes:
   - >-
     **על העצמות (מדור ג).** התעתיק מציין במפורש את נח ואת אדם: מן נוח ואדם להלין דרא. אין לקרוא כאן „מנוח ועד הדורות האלה”; הכוונה לעצמות המתים הישנים, מימי נח ואדם ועד הדור הזה.
