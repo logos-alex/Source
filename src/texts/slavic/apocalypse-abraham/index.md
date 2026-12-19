@@ -86,8 +86,7 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
       <h2>נוסח הקריאה העיקרי</h2>
       <a class="primary-reading-entry" href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" aria-label="לקריאת חזון אברהם בנוסח המפורש">
   <span class="primary-reading-entry__body">
-    <span class="primary-reading-entry__label">נוסח הקריאה העיקרי</span>
-    <strong class="primary-reading-entry__title">חזון אברהם — הנוסח המפורש</strong>
+      <strong class="primary-reading-entry__title">חזון אברהם — הנוסח המפורש</strong>
     <span class="primary-reading-entry__desc">הנוסח הרציף והשלם של החיבור · 24 פרקים</span>
   </span>
   <span class="primary-reading-entry__action">לקריאת החיבור ←</span>
