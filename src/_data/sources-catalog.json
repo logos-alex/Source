@@ -267,8 +267,11 @@
         "description": "תרגום עברי רציף המשולב מן האגדה היוונית ומן החומר היווני המורחב."
       }
     },
+    "parallelLayout": true,
     "figure": "isaiah",
-    "comingSoon": false
+    "comingSoon": false,
+    "sourceLang": "el",
+    "sourceLabel": "יוונית"
   },
   {
     "id": "maasei-timotheos",
