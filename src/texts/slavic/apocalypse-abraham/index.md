@@ -19,14 +19,7 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
 
 <div class="text-main" style="max-width: var(--max-w);">
   <article>
-<a class="primary-reading-entry" href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" aria-label="לקריאת חזון אברהם בנוסח המפורש">
-  <span class="primary-reading-entry__body">
-    <span class="primary-reading-entry__label">נוסח הקריאה העיקרי</span>
-    <strong class="primary-reading-entry__title">חזון אברהם — הנוסח המפורש</strong>
-    <span class="primary-reading-entry__desc">הנוסח הרציף והשלם של החיבור · 24 פרקים</span>
-  </span>
-  <span class="primary-reading-entry__action">לקריאת החיבור ←</span>
-</a>
+
 
     <header class="text-header">
       <h1>חזון אברהם</h1>
@@ -90,6 +83,15 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
       <p><strong>כתבי־יד:</strong> קובץ סילווסטרובסקי (המאה הי״ד), שבו נשתמרה רשימת היוחסין ופתיחת החיבור · פליאה וולוקולמסק, רשימה 549 · פליאה סולובצקי 653 · כ״י בארסוב № 620 (המאה הט״ו), הוא הפליאה הטולקובאית.</p>
       <p><strong>דפוסים:</strong> נוסחים א׳ וב׳ — קובץ „מצבות הספרות הרוסית המוחרמת”, 1863 · נוסח ג׳ — קובץ האקדמיה הרוסית («СОРЯС», כרך יז, חוברת 1), 1877 · נוסח ד׳ — „Палеоросия”, 2021.</p>
       <p>הביאורים שבסוף הפרקים מביאים מקבילות מן המקרא, מדברי חז״ל ומן החיבורים החיצוניים, לצד הערות על חילופי נוסח ועל הכרעות התרגום.</p>
+      <h2>נוסח הקריאה העיקרי</h2>
+      <a class="primary-reading-entry" href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" aria-label="לקריאת חזון אברהם בנוסח המפורש">
+  <span class="primary-reading-entry__body">
+    <span class="primary-reading-entry__label">נוסח הקריאה העיקרי</span>
+    <strong class="primary-reading-entry__title">חזון אברהם — הנוסח המפורש</strong>
+    <span class="primary-reading-entry__desc">הנוסח הרציף והשלם של החיבור · 24 פרקים</span>
+  </span>
+  <span class="primary-reading-entry__action">לקריאת החיבור ←</span>
+</a>
       <h2>נוסחים נוספים</h2>
       <p>לצד נוסח הקריאה העיקרי מובאים כאן שלושה עדים נוספים, שכל אחד מהם משמר מסורת נוסח מיוחדת.</p>
     </div>
