@@ -7,13 +7,13 @@ source: aramaic
 figure: daniel
 pageNumber: 0
 customToc: true
-draft: false
+draft: true
 comingSoon: false
 tags:
   - aramaic
   - daniel
   - texts
-permalink: /texts/aramaic/young-daniel-syriac/
+permalink: false
 description: "חזון סורי המיוחס לדניאל, המכונה דניאל זעורא — על אדוננו ועל הקץ. נשתמר בכתב־יד יחיד, ובו שמונה מדורים על דמות הגואל, אחרית הימים ואויבי הגאולה."
 ---
 
