@@ -19,6 +19,15 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
 
 <div class="text-main" style="max-width: var(--max-w);">
   <article>
+<a class="primary-reading-entry" href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" aria-label="לקריאת חזון אברהם בנוסח המפורש">
+  <span class="primary-reading-entry__body">
+    <span class="primary-reading-entry__label">נוסח הקריאה העיקרי</span>
+    <strong class="primary-reading-entry__title">חזון אברהם — הנוסח המפורש</strong>
+    <span class="primary-reading-entry__desc">הנוסח הרציף והשלם של החיבור · 24 פרקים</span>
+  </span>
+  <span class="primary-reading-entry__action">לקריאת החיבור ←</span>
+</a>
+
     <header class="text-header">
       <h1>חזון אברהם</h1>
       <p class="text-meta">
@@ -28,14 +37,7 @@ description: "חיבור המיוחס לאברהם אבינו, המספר את �
       </p>
     </header>
 
-<a class="primary-reading-entry" href="{{ '/texts/slavic/apocalypse-abraham/b/' | url }}" aria-label="לקריאת חזון אברהם בנוסח המפורש">
-  <span class="primary-reading-entry__body">
-    <span class="primary-reading-entry__label">נוסח הקריאה העיקרי</span>
-    <strong class="primary-reading-entry__title">חזון אברהם — הנוסח המפורש</strong>
-    <span class="primary-reading-entry__desc">הנוסח הרציף והשלם של החיבור · 24 פרקים</span>
-  </span>
-  <span class="primary-reading-entry__action">לקריאת החיבור ←</span>
-</a>
+
 
 <div class="text-content">
       <p><strong>חזון אברהם</strong> הוא חיבור חזיוני המעמיד את אברהם אבינו בפני מסע כפול: תחילה הוא יוצא מבית תרח ומעבודת האלילים, מבקש לדעת מי הוא האל האמיתי ונענה בהתגלות; ולאחר מכן הוא עולה למרומים ורואה בתמונה רחבה את הבריאה, את תולדות האדם, את גורל זרעו ואת אחרית העמים. אין זה רק סיפור על שבירת פסילים או תיאור של מסע שמימי. החיבור קושר את ראשית אמונתו של אברהם אל שאלות היסוד של ההיסטוריה: מדוע הרע ניתן לו כוח, מדוע הצדיקים סובלים, מה מקומו של ישראל בין העמים, ומה עתיד לצמוח מתוך החורבן.</p>
