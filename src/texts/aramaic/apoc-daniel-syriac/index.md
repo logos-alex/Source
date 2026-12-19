@@ -92,7 +92,7 @@ description: "מסורת נבואית המיוחסת לדניאל, שנשתמר�
 ### מקורות
 
 - מתיאס הנצה, *The Syriac Apocalypse of Daniel: Introduction, Text, and Commentary*, Tübingen: Mohr Siebeck, 2001. מהדורת הטקסט הסורי, תרגום ופירוש על פי כתב־יד Harvard, Houghton Library, MS Syr. 42, דפים 117r–122v.
-- **Comprehensive Aramaic Lexicon (CAL)**, תת־טקסט 60406, *ApocDan — Apocalypse of Daniel*: [הטקסט הסורי בתעתיק עברי](https://cal.huc.edu/showsubtexts.php?subtext=60406&cset=H). התעתיק מבוסס על מהדורת הנצה וכולל תיקוני קריאה של צוות המאגר.
+- **Comprehensive Aramaic Lexicon (CAL)**, *ApocDan — Apocalypse of Daniel*, תת־טקסט 60406. התעתיק הדיגיטלי מבוסס על מהדורת הנצה וכולל תיקוני קריאה של צוות המאגר.
 - כתב־יד Mardin, Church of the Forty Martyrs 281 (לשעבר Deir al-Zafaran 114), דפים 201r–218v; נכתב בשנים 1474–1475 וסופו חסר. [תיאור כתב־היד ב־NASSCAL](https://www.nasscal.com/manuscripta-apocryphorum/mardin-church-of-the-forty-martyrs-281/).
 - מנחם בן־ששון, *Time and Revelation in the Vision of Daniel: From the St. Petersburg Collection*, De Gruyter, 2026. עיון השוואתי בחזון דניאל העברי מגניזת פטרבורג, בקִצַּת דניאל היהודית־פרסית ובמסורות דניאליות סוריות: [הספר בגישה פתוחה](https://doi.org/10.1515/9783110790696).
-- תוספתא סוטה י״ג, ב׳: [מסורת גניזת הארון בימי יאשיהו](https://www.sefaria.org/Tosefta_Sotah.13.2?lang=he); בבלי יומא נ״ב ע״ב: [גניזת הארון וכליו](https://www.sefaria.org/Yoma.52b?lang=he).
+- תוספתא סוטה י״ג, ב׳; בבלי יומא נ״ב ע״ב.
