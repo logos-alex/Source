@@ -54,12 +54,14 @@ description: "סיפור נבואתו של ישעיהו על מנשה, עליי�
 
 ### מקורות
 
-- כתב־יד הוותיקן, Biblioteca Apostolica Vaticana, Palatinus graecus 27, דפים 86r–89v.
+- כתב־יד הוותיקן, Biblioteca Apostolica Vaticana, Palatinus graecus 27: דפים 85r–85v, *De prophetarum vita et obitu* (רצנזיית דורותאוס); דפים 86r–89v, האגדה היוונית על ישעיהו.
 - כתב־יד פריז, Bibliothèque nationale de France, gr. 1534, דפים 245r–251r.
 - פפירוס Amherst 1, ארבעה עלים; הקטעים היווניים המקבילים לעליית ישעיהו 2:4–4:4.
 - Oscar von Gebhardt, “Die Ascensio Isaiae als Heiligenlegende. Aus Cod. Gr. 1534 der Nationalbibliothek zu Paris,” *Zeitschrift für wissenschaftliche Theologie* 21 (1878), עמ׳ 330–353.
 - A.-M. Denis (ed.), *Martyrium et Ascensio Isaiae*, בתוך: *Fragmenta pseudepigraphorum quae supersunt Graeca*, Pseudepigrapha Veteris Testamenti Graece 3 (Leiden: Brill, 1970), עמ׳ 105–114.
 - Enrico Norelli, “Leggenda Greca di Isaia: Introduzione, edizione e traduzione,” בתוך: *Ascensio Isaiae: Textus*, CCSA 7 (Turnhout: Brepols, 1995), עמ׳ 329–351.
 - Robert H. Charles, *The Ascension of Isaiah* (London: Adam and Charles Black, 1900), עמ׳ 141–148.
-- *חיי הנביאים*, ערך ישעיהו, הנוסח האנונימי; המסורת על ישעיהו ב־*De prophetarum vita et obitu*, המיוחסת לאפיפניוס; *Chronicon Paschale*, המסורת על מעיין השילוח וקבורת ישעיהו.
+- *חיי הנביאים*, ערך ישעיהו, הנוסח האנונימי; *De prophetarum vita et obitu*, הרצנזיות האפיפניות ורצנזיית דורותאוס; אוסף ההערות המיוחס להשיוכיוס ולאבות אחרים, ערך ישעיהו.
+- Theodor Schermann (ed.), *Prophetarum vitae fabulosae*, Leipzig: Teubner, 1907, עמ׳ 8–9 (הרצנזיה האפיפנית הראשונה), 41–43 (רצנזיית דורותאוס), 60–61 (הרצנזיה האפיפנית השנייה), 104–105 (אוסף ההערות).
+- *Chronicon Paschale*, המסורת על מעיין השילוח וקבורת ישעיהו.
 - בבלי יבמות מ״ט ע״ב וסנהדרין ק״ג ע״ב; איגרת אל העברים י״א, ל״ז; יוסטינוס מרטיר, *דיאלוג עם טריפון*, ק״כ, ה׳.
