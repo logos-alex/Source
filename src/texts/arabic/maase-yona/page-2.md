@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "פרשה ב — השלכת יונה לים וירידתו אל הדג"
-description: "השלכת יונה לים, ירידתו אל הדג והמשל הנוצרי שבמעשה"
+description: "נוסח עברי בלשון המדרש — פרשה ב — השלכת יונה לים וירידתו אל הדג."
 book: maase-yona
 source: arabic
 figure: yonah
