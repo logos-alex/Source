@@ -90,7 +90,7 @@ description: "מעלה ישעיהו — עיבוד יווני של מסורת מ
 
 ### מקבילה ממסורת חיי הנביאים
 
-בנפרד מחמש יחידות החיבור מובאת [המסורת היוונית על מות ישעיהו, מעיין שילוח וקבורתו מתוך *חיי הנביאים*]({{ '/texts/greek/maale-yeshayahu/page-6/' | url }}). זהו נוסח מקביל ועצמאי מן הרדקציה האנונימית, ולא תרגום של התוספת הפריזאית בת אחד־עשר הפסוקים.
+בנפרד מחמש יחידות החיבור מובאות שתי מסורות יווניות מקבילות מתוך *חיי הנביאים*: [הרדקציה האנונימית על מות ישעיהו, מעיין שילוח וקבורתו]({{ '/texts/greek/maale-yeshayahu/page-6/' | url }}), ו[הביוגרפיה של ישעיהו ברדקציית דורוטאוס]({{ '/texts/greek/maale-yeshayahu/page-7/' | url }}). אלו שתי רדקציות נפרדות, ולא תרגום של התוספת הפריזאית בת אחד־עשר הפסוקים. השנייה מובאת לפי מהדורת שרמן; כתב־היד הוותיקני Pal. gr. 27, דפים 85r–v, הוא עד נפרד של רדקציית דורוטאוס.
 
 ### מקורות ומהדורות
 
@@ -107,6 +107,7 @@ description: "מעלה ישעיהו — עיבוד יווני של מסורת מ
 - תלמוד בבלי, יבמות מ״ט ע״ב; סנהדרין ק״ג ע״ב.
 - *חיי הנביאים* (Vitae Prophetarum), חיי ישעיהו, §§1–9.
 - Theodor Schermann (ed.), *Prophetarum vitae fabulosae* (Leipzig: Teubner, 1907), עמ׳ 68–98: *De prophetarum vita et obitu*, הרדקציה האנונימית; שם, עמ׳ 41–43: הרדקציה המיוחסת לדורוטאוס.
+- *De prophetarum vita et obitu*, בתוך: *Patrologia Graeca* 43, סעיף ζ׳, „Ἡσαΐας ὁ προφήτης”: נוסח יווני מקביל, המיוחס לאפיפניוס, ובו חילופי קריאה בפרשת השילוח והקבורה.
 - Vatican, Biblioteca Apostolica Vaticana, **Pal. gr. 27**, דפים 85r–v: *De prophetarum vita et obitu* (הרדקציה של דורוטאוס); דפים 86r–89v: האגדה היוונית על ישעיהו.
 - Emily J. Gathergood, “Ascension of Isaiah,” *NASSCAL e-Clavis: Christian Apocrypha* (2023), [הערך המקוון](https://www.nasscal.com/e-clavis-christian-apocrypha/ascension-of-isaiah/), המפריד בין Greek Legend ובין Papyrus Amherst 1.
 
