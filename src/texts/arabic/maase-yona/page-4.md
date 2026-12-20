@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "פרשה ד — הכרזת יונה ותשובת נינוה"
-description: "הכרזת יונה בנינוה, תגובת המלך ותשובת אנשי העיר"
+description: "נוסח עברי בלשון המדרש — פרשה ד — הכרזת יונה ותשובת נינוה."
 book: maase-yona
 source: arabic
 figure: yonah
