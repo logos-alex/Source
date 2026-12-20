@@ -41,12 +41,11 @@ description: 'דברי החסד והציווי שמסר יעקב אבינו לב
 
 <h3 id="table-of-contents">פרקי החיבור</h3>
 
-1. [פתיחת צוואת יעקב — צו המלאך לכתוב את הצוואה]({{ '/texts/arabic/tsavaat-yaakov/page-1/' | url }})
-2. [חלק א — יעקב במצרים ודברי המלאך אליו]({{ '/texts/arabic/tsavaat-yaakov/page-2/' | url }})
-3. [חלק ב — פרידת המלאך והשבועה ליוסף]({{ '/texts/arabic/tsavaat-yaakov/page-3/' | url }})
-4. [חלק ג — ברכת אפרים ומנשה וברכת השבטים]({{ '/texts/arabic/tsavaat-yaakov/page-4/' | url }})
-5. [חלק ד — מסע הקבורה לכנען ומיתת יוסף]({{ '/texts/arabic/tsavaat-yaakov/page-5/' | url }})
-6. [סיום צוואת יעקב — דברי יעקב לבניו]({{ '/texts/arabic/tsavaat-yaakov/page-6/' | url }})
+### יחידות קריאה
+
+1. [הפתיחה ודברי המלאך]({{ '/texts/arabic/tsavaat-yaakov/page-1/' | url }})
+2. [השבועה ליוסף וברכת השבטים]({{ '/texts/arabic/tsavaat-yaakov/page-2/' | url }})
+3. [מסע הקבורה ודברי יעקב לבניו]({{ '/texts/arabic/tsavaat-yaakov/page-3/' | url }})
 
 ### מאמר משלים
 

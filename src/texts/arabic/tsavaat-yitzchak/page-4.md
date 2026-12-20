@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "חלק ג — נהר האש, הגיהנום והמפגש בשמים"
+title: "חלק ג–ד — נהר האש, הגיהנום ומות יצחק"
 book: tsavaat-yitzchak
 version: main
 source: arabic

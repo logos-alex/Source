@@ -69,8 +69,10 @@ description: "צוואת יצחק — בשורת מיכאל, דברי יצחק �
 1. [פתיחה — בשורת מיכאל]({{ '/texts/arabic/tsavaat-yitzchak/page-1/' | url }})
 2. [חלק א — דברי יצחק ליעקב והגנאלוגיה]({{ '/texts/arabic/tsavaat-yitzchak/page-2/' | url }})
 3. [חלק ב — הדרשה לכוהן ותחילת החזיון]({{ '/texts/arabic/tsavaat-yitzchak/page-3/' | url }})
-4. [חלק ג — נהר האש, הגיהנום והמפגש בשמים]({{ '/texts/arabic/tsavaat-yitzchak/page-4/' | url }})
-5. [חלק ד — מות יצחק וסיום הצוואה]({{ '/texts/arabic/tsavaat-yitzchak/page-5/' | url }})
+1. [פתיחה — בשורת מיכאל]({{ '/texts/arabic/tsavaat-yitzchak/page-1/' | url }})
+2. [חלק א — דברי יצחק ליעקב והגנאלוגיה]({{ '/texts/arabic/tsavaat-yitzchak/page-2/' | url }})
+3. [חלק ב — הדרשה לכוהן ותחילת החזיון]({{ '/texts/arabic/tsavaat-yitzchak/page-3/' | url }})
+4. [חלק ג–ד — נהר האש, המפגש בשמים ומות יצחק]({{ '/texts/arabic/tsavaat-yitzchak/page-4/' | url }})
 
 ### מאמר משלים
 

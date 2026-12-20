@@ -14,6 +14,7 @@ tags: [greek, shlomo, texts]
 permalink: /texts/greek/maase-shlomo-binyan-hamikdash/
 description: "הנער, חותם הטבעת וכינוס השדים — סיפור יווני על שלמה ובניין המקדש, מכתב־יד D ממנזר דיוניסיו בהר אתוס."
 ---
+
 **מעשה שלמה ובניין המקדש** הוא סיפור אגדי על שלמה המלך, על בניין בית ה׳ ועל כוחו של המלך להכניע את הרוחות ולרתום אותן למלאכת הבית. במרכזו עומדים חותם שנמסר לשלמה מן השמים, נער אחד ממשרתיו, כינוס השדים, ידיעתם על סדרי העולם ומפגשו של המלך עם כוחות המבקשים להביא חורבן.
 
 ### מסורת שלמה והמקבילות היהודיות
@@ -38,20 +39,20 @@ description: "הנער, חותם הטבעת וכינוס השדים — סיפו
 
 <h3 id="table-of-contents">פרקי החיבור</h3>
 
+### יחידות קריאה
+
 1. [ראשית תולדות שלמה — דוד, נתן ובת שבע]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-1/' | url }})
 2. [הנער וחותם הטבעת]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-2/' | url }})
 3. [שלמה והשדים — חקירת אורניאס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-3/' | url }})
 4. [ידיעתם המוקדמת של השדים — מריבת האב והבן]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-4/' | url }})
-5. [מלכת הדרום והסיבילה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-5/' | url }})
-6. [הרוח שבארץ ערב — מכתב מלך הערבים ואפיפס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-6/' | url }})
-7. [סמאל, שר השדים]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-7/' | url }})
-8. [גדולתו וחכמתו של שלמה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-8/' | url }})
+5. [מלכת הדרום, הסיבילה ואפיפס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-5/' | url }})
+6. [סמאל, שר השדים, וגדולתו וחכמתו של שלמה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-6/' | url }})
 
-**הערת סדר:** בסוף היחידה השביעית הובא גם הקטע VIII.4, על פי הצעת מ״ר ג׳יימס; הביאור מובא בנספח חילופי הנוסח והערות המהדיר.
+**הערת סדר:** בסוף היחידה השישית הובא גם הקטע VIII.4, על פי הצעת מ״ר ג׳יימס; הביאור מובא בנספח חילופי הנוסח והערות המהדיר.
 
 ### נספח — חילופי נוסח והערות המהדיר
 
-[חילופי נוסח והערות המהדיר]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-9/' | url }})
+[חילופי נוסח והערות המהדיר]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-7/' | url }})
 
 ### על הנוסח העברי
 

@@ -1,7 +1,7 @@
 ---
 layout: text-page
-title: "מעשה יהודית — פרק ח׳"
-description: "פרק ח׳ מתוך תשעת פרקי מעשה יהודית שבספר חמדת ימים."
+title: "מעשה יהודית — פרקים ח׳–ט׳"
+description: "השלמת בקשת יהודית, מפלת האויב וחתימת המעשה."
 book: maase-yehudit
 source: hebrew
 figure: judith
