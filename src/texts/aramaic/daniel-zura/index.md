@@ -7,13 +7,13 @@ source: aramaic
 figure: daniel
 pageNumber: 0
 customToc: true
-draft: true
+draft: false
 comingSoon: false
 tags:
   - aramaic
   - daniel
   - texts
-permalink: false
+permalink: /texts/aramaic/daniel-zura/
 description: "חזון סורי המיוחס לדניאל, המכונה דניאל זעורא — על אדוננו ועל הקץ. נשתמר בכתב־יד יחיד, ובו שמונה מדורים על דמות הגואל, אחרית הימים ואויבי הגאולה."
 ---
 
@@ -51,10 +51,10 @@ description: "חזון סורי המיוחס לדניאל, המכונה דניא
 
 <h3 id="table-of-contents">פרקי החיבור</h3>
 
-1. [מדורים א–ב — הופעת דניאל והקרבן]({{ '/texts/aramaic/young-daniel-syriac/page-1/' | url }})
-2. [מדורים ג–ד — ההתגלות בפרס ומלך המזרח]({{ '/texts/aramaic/young-daniel-syriac/page-2/' | url }})
-3. [מדורים ה–ו — מלך המזרח ודברי דניאל]({{ '/texts/aramaic/young-daniel-syriac/page-3/' | url }})
-4. [מדורים ז–ח — אותות הקץ ובן לוי]({{ '/texts/aramaic/young-daniel-syriac/page-4/' | url }})
+1. [מדורים א–ב — הופעת דניאל והקרבן]({{ '/texts/aramaic/daniel-zura/page-1/' | url }})
+2. [מדורים ג–ד — ההתגלות בפרס ומלך המזרח]({{ '/texts/aramaic/daniel-zura/page-2/' | url }})
+3. [מדורים ה–ו — מלך המזרח ודברי דניאל]({{ '/texts/aramaic/daniel-zura/page-3/' | url }})
+4. [מדורים ז–ח — אותות הקץ ובן לוי]({{ '/texts/aramaic/daniel-zura/page-4/' | url }})
 
 ### מקורות
 
