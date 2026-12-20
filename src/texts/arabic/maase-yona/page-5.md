@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "פרשה ה — נינוה וישראל, ביטול הגזרה ותלונת יונה"
-description: "נינוה וישראל, ביטול הגזרה ותלונת יונה על רחמי האל"
+description: "נוסח עברי בלשון המדרש — פרשה ה — נינוה וישראל, ביטול הגזרה ותלונת יונה."
 book: maase-yona
 source: arabic
 figure: yonah

@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "פרשה ו — הקיקיון, תוכחת האל ושיבת אנשי נינוה"
-description: "הקיקיון, תוכחת האל, ליווי יונה ושיבת אנשי נינוה"
+description: "נוסח עברי בלשון המדרש — פרשה ו — הקיקיון, תוכחת האל ושיבת אנשי נינוה."
 book: maase-yona
 source: arabic
 figure: yonah
