@@ -49,7 +49,8 @@ description: "נוסח עברי בלשון המדרש על פי הדרשות ה�
 4. [פרשה ד — המלשין לפני האל והרשאת הניסיון]({{ '/texts/greek/midrash-iyov-hanotzri/page-4/' | url }})
 5. [פרשה ה — אובדן הרכוש, הבנים ותשובת איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-5/' | url }})
 6. [פרשה ו — הניסיון השני ומחלת איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-6/' | url }})
-7. [פרשה ז — הרעים, מענה האל והשבת איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-7/' | url }})
+7. [פרשה ז — הרעים ותשובת איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-7/' | url }})
+8. [פרשה ח — מענה האל והשבת איוב]({{ '/texts/greek/midrash-iyov-hanotzri/page-8/' | url }})
 
 ### מאמרים לעיון
 
