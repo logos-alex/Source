@@ -2,7 +2,7 @@
 layout: text-page
 title: "פרק א–ב — הופעת דניאל והקרבן"
 description: "פתיחת דניאל זעורא: דברי דניאל על הדמות הבאה לעולם, ונבואת הקרבן — פת לחם על כף ידו של אדם."
-book: young-daniel-syriac
+book: daniel-zura
 source: aramaic
 figure: daniel
 pageNumber: 1
@@ -11,8 +11,8 @@ tags:
   - aramaic
   - daniel
   - texts
-draft: true
-permalink: false
+draft: false
+permalink: /texts/aramaic/daniel-zura/page-1/
 notes:
   - >-
     **על הכותרת.** בכותרת כתב־היד נאמר: „תוב דדניאיל זעורא על מרן ועל חרתא” — „שוב, דניאל הקטן, על אדוננו ועל הקץ”. בשוליים נוספו המילים „יב שנין” — „שתים עשרה שנים”.
