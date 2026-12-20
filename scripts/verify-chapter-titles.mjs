@@ -7,7 +7,6 @@ const errors = [];
 // Note: sichat-moshe uses "חטיבה"/"נספח" patterns and is excluded from strict validation.
 const booksWithHebrewChapterTitles = new Set([
   "apoc-daniel-syriac",
-  "young-daniel-syriac",
   "clementine-r1",
   "clementine-r2",
   "clementine-r3",

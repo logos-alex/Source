@@ -6,6 +6,7 @@ version: main
 source: aramaic
 figure: chachmei-yisrael
 pageNumber: 0
+customToc: true
 draft: false
 comingSoon: false
 tags:
@@ -13,7 +14,7 @@ tags:
   - hanukkah
   - texts
 permalink: /texts/aramaic/megillat-antiochus/
-description: "הסיפור הארמי על גזרות אנטיוכוס, בני מתתיהו וחנוכת המקדש; בצד העד הארמי מובא גם תרגום עברי היסטורי."
+description: "הסיפור הארמי על גזרות אנטיוכוס, בני מתתיהו וחנוכת המקדש; העד הארמי והתרגום העברי ההיסטורי מחולקים לחמש יחידות מקבילות."
 ---
 
 ## מגילת אנטיוכוס
@@ -32,6 +33,13 @@ description: "הסיפור הארמי על גזרות אנטיוכוס, בני �
 
 הצגת שני הנוסחים זה לצד זה נועדה לאפשר קריאה והשוואה, תוך שמירת ההבחנה בין עד כתב־היד, התעתיק הדיגיטלי והתרגום ההיסטורי. סימוני העד והנוסח אינם טענה שכל חילופי הקריאה הוכרעו.
 
+<h3 id="table-of-contents">יחידות קריאה</h3>
+
+1. [פתיחת המגילה וגזרות המלך — פסוקים א׳–י״ח]({{ '/texts/aramaic/megillat-antiochus/page-1/' | url }})
+2. [יוחנן בן מתתיהו וניקנור — פסוקים י״ט–כ״ח]({{ '/texts/aramaic/megillat-antiochus/page-2/' | url }})
+3. [גזרת בגראס והעמידה בשבת — פסוקים כ״ט–מ׳]({{ '/texts/aramaic/megillat-antiochus/page-3/' | url }})
+4. [מלחמת בני מתתיהו — פסוקים מ״א–ס׳]({{ '/texts/aramaic/megillat-antiochus/page-4/' | url }})
+5. [טיהור המקדש ונס פך השמן — פסוקים ס״א–ס״ו]({{ '/texts/aramaic/megillat-antiochus/page-5/' | url }})
 ### מקורות
 
 - כתב־היד: British Library, Or. 5866, ff. 105v–110r.

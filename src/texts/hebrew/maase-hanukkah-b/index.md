@@ -33,10 +33,8 @@ description: "עיבוד מדרשי עברי של מסורת אנטיוכוס: �
 
 <h3 id="table-of-contents">יחידות הקריאה</h3>
 
-1. [יחידה א׳ — אנטיוכוס, גזרותיו ומסע ניקנור]({{ '/texts/hebrew/maase-hanukkah-b/page-1/' | url }})
-2. [יחידה ב׳ — בת מתתיהו ותחבולת יוחנן]({{ '/texts/hebrew/maase-hanukkah-b/page-2/' | url }})
-3. [יחידה ג׳ — הגזרות, המרטירים ומלחמת החשמונאים]({{ '/texts/hebrew/maase-hanukkah-b/page-3/' | url }})
-4. [יחידה ד׳ — טיהור המקדש ונס פך השמן]({{ '/texts/hebrew/maase-hanukkah-b/page-4/' | url }})
+1. [יחידה א׳ — אנטיוכוס, ניקנור ובת מתתיהו]({{ '/texts/hebrew/maase-hanukkah-b/page-1/' | url }})
+2. [יחידה ב׳ — הגזרות, המלחמה ונס פך השמן]({{ '/texts/hebrew/maase-hanukkah-b/page-2/' | url }})
 
 ### מקורות
 

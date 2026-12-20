@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-2/"
+---
 ## חלק ב — הלשנת רחמה וחקירת יוסף
 
 ### הלשנת רחמה וחקירת יוסף

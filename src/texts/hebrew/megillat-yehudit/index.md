@@ -30,17 +30,13 @@ description: "מעשה עברי מימי הביניים על יהודית ויש
 
 <h3 id="table-of-contents">פרקי המגילה</h3>
 
-1. [פרק א׳]({{ '/texts/hebrew/megillat-yehudit/page-1/' | url }})
-2. [פרק ב׳]({{ '/texts/hebrew/megillat-yehudit/page-2/' | url }})
-3. [פרק ג׳]({{ '/texts/hebrew/megillat-yehudit/page-3/' | url }})
-4. [פרק ד׳]({{ '/texts/hebrew/megillat-yehudit/page-4/' | url }})
-5. [פרק ה׳]({{ '/texts/hebrew/megillat-yehudit/page-5/' | url }})
-6. [פרק ו׳]({{ '/texts/hebrew/megillat-yehudit/page-6/' | url }})
-7. [פרק ז׳]({{ '/texts/hebrew/megillat-yehudit/page-7/' | url }})
-8. [פרק ח׳]({{ '/texts/hebrew/megillat-yehudit/page-8/' | url }})
-9. [פרק ט׳]({{ '/texts/hebrew/megillat-yehudit/page-9/' | url }})
-10. [פרק י׳]({{ '/texts/hebrew/megillat-yehudit/page-10/' | url }})
-11. [פרק יא׳]({{ '/texts/hebrew/megillat-yehudit/page-11/' | url }})
+### יחידות קריאה
+
+1. [פרקים א׳–ב׳ — פתיחה ומצוקת ירושלים]({{ '/texts/hebrew/megillat-yehudit/page-1/' | url }})
+2. [פרקים ג׳–ד׳ — גזרות המצור וצרות העיר]({{ '/texts/hebrew/megillat-yehudit/page-2/' | url }})
+3. [פרקים ה׳–ו׳ — תשובת ישראל ומוצא הישועה]({{ '/texts/hebrew/megillat-yehudit/page-3/' | url }})
+4. [פרקים ז׳–ח׳ — מצור אליפורני ויציאת יהודית]({{ '/texts/hebrew/megillat-yehudit/page-4/' | url }})
+5. [פרקים ט׳–י״א — מפלת אליפורני וישועת ירושלים]({{ '/texts/hebrew/megillat-yehudit/page-5/' | url }})
 
 ### מקורות
 

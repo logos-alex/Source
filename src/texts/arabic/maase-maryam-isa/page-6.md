@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-6/"
+---
 ## חלק ו — שליחותו של ישוע במזרח
 
 ### השליחות לעיר ג'אבלקא שבמזרח

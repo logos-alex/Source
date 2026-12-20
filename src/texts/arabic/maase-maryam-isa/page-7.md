@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-7/"
+---
 ## חלק ז — הפרישה להר ומות מרים
 
 ### הפרישה להר ומות מרים

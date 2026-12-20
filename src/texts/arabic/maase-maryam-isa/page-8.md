@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-8/"
+---
 ## חלק ח — ההר המדבר והחסיד העיוור
 
 ### ההר המדבר
