@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "פרשה ג — תפילת יונה בבטן הדג ונבואות המשיח"
-description: "תפילת יונה בבטן הדג והקריאה המשיחית במעשהו"
+description: "נוסח עברי בלשון המדרש — פרשה ג — תפילת יונה בבטן הדג ונבואות המשיח."
 book: maase-yona
 source: arabic
 figure: yonah
