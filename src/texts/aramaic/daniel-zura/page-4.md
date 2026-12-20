@@ -2,7 +2,7 @@
 layout: text-page
 title: "פרק ז–ח — אותות הקץ ובן לוי"
 description: "אותות השמים והארץ, מלך המזרח, בן האישה משבט לוי והופעת בן האבדון."
-book: young-daniel-syriac
+book: daniel-zura
 source: aramaic
 figure: daniel
 pageNumber: 4
@@ -11,8 +11,8 @@ tags:
   - aramaic
   - daniel
   - texts
-draft: true
-permalink: false
+draft: false
+permalink: /texts/aramaic/daniel-zura/page-4/
 notes:
   - >-
     **על שחזור VII:58.** כתב־היד משמר את הפסוק באופן מקוטע. השחזור המוצע בידי ברוק מובא בנפרד לאחר גוף התעתיק, ואינו מוצג כקריאה של כתב־היד.
