@@ -2,7 +2,7 @@
 layout: text-page
 title: "פרק ג–ד — ההתגלות בפרס ומלך המזרח"
 description: "דניאל בפרס ובעילם מקבל ברוח הקודש חזון על אחרית הימים; אחריו בא תיאור מלך המזרח ומלחמת המלכויות."
-book: young-daniel-syriac
+book: daniel-zura
 source: aramaic
 figure: daniel
 pageNumber: 2
@@ -11,8 +11,8 @@ tags:
   - aramaic
   - daniel
   - texts
-draft: true
-permalink: false
+draft: false
+permalink: /texts/aramaic/daniel-zura/page-2/
 notes:
   - >-
     **על סימני המהדורה.** בסוגריים מרובעים מובאים חסרים ושחזורים; בסוגריים משולשים השלמות עריכתיות של ברוק שאינן בכתב־היד. הקו האנכי מציין מעבר דף או עמודה.
