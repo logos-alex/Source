@@ -907,5 +907,22 @@
     },
     "figure": "moshe",
     "comingSoon": true
+  },
+  {
+    "id": "daniel-zura",
+    "title": "דניאל הקטן (דניאל זעורא)",
+    "lang": "aramaic",
+    "description": "חיבור חזיוני סורי קצר המיוחס לדניאל, על אדוננו ועל האחרית: שמונה פרקים על חיי האלוהים, הקרבן, מלחמות העמים, אותות הקץ ובן האישה משבט לוי.",
+    "versions": {
+      "main": {
+        "title": "המקור הסורי ותרגומו",
+        "description": "התעתיק הסורי באותיות עבריות לצד תרגום עברי, על פי מהדורת ברוק 2018."
+      }
+    },
+    "parallelLayout": true,
+    "figure": "daniel",
+    "comingSoon": false,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "סורית־ארמית (תעתיק עברי)"
   }
 ]
