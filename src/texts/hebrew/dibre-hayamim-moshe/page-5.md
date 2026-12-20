@@ -14,6 +14,8 @@ tags:
   - moshe
   - texts
 permalink: "/texts/hebrew/dibre-hayamim-moshe/page-5/"
+notes:
+  - "**כדרך בני הנץ:** כך נכתב בעד. הביטוי חריג, ואין להמירו בתיאור משוער של אופן מעוף העופות."
 ---
 
 **[עמ׳ 110]**
