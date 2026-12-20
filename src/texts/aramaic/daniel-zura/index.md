@@ -43,6 +43,7 @@ description: "חיבור חזיוני סורי קצר המיוחס לדניאל,
 6. [פרק ו — דברי דניאל על האב והבן]({{ '/texts/aramaic/daniel-zura/page-6/' | url }})
 7. [פרק ז — אותות אחרית הימים]({{ '/texts/aramaic/daniel-zura/page-7/' | url }})
 8. [פרק ח — בן האישה משבט לוי ובן האבדון]({{ '/texts/aramaic/daniel-zura/page-8/' | url }})
+
 ### מקורות
 
 - Sebastian P. Brock, “The Small/Young Daniel Re-Edited,” בתוך: *The Embroidered Bible: Studies in Biblical Apocrypha and Pseudepigrapha in Honour of Michael E. Stone*, Leiden: Brill, 2018, עמ׳ 250–284; הטקסט הסורי בעמ׳ 258–280 והשחזור ל־VII:58 בעמ׳ 282–283.
