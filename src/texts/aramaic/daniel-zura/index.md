@@ -31,15 +31,18 @@ description: "חיבור חזיוני סורי קצר המיוחס לדניאל,
 
 בפרק ח יש להבחין בין שתי דמויות: תחילה נולד בן לאישה משבט לוי, ועל גופו סימני כלי מלחמה; אחריו מופיעים „חסר הלב” ובן האבדון, האומר „אני המשיח”. הכיתוב „אנטיכריסטוס” שבשוליים הוא תוספת מאוחרת ואינו חלק מגוף החיבור.
 
-התרגום העברי מובא לצד התעתיק, בחלוקה לארבע יחידות קריאה, שני פרקים בכל יחידה.
+התרגום העברי מובא לצד התעתיק. כל אחד משמונת פרקי החיבור מוצג ביחידת קריאה נפרדת, בהתאם לחלוקת המקור.
 
 <h3 id="table-of-contents">פרקי החיבור</h3>
 
-1. [פרקים א–ב — הופעת דניאל והקרבן]({{ '/texts/aramaic/daniel-zura/page-1/' | url }})
-2. [פרקים ג–ד — החזון בפרס ומלך המזרח]({{ '/texts/aramaic/daniel-zura/page-2/' | url }})
-3. [פרקים ה–ו — המלך הבא ודברי דניאל]({{ '/texts/aramaic/daniel-zura/page-3/' | url }})
-4. [פרקים ז–ח — אותות הקץ ובן לוי]({{ '/texts/aramaic/daniel-zura/page-4/' | url }})
-
+1. [פרק א — הופעת דניאל וחזון האחרית]({{ '/texts/aramaic/daniel-zura/page-1/' | url }})
+2. [פרק ב — הקרבן המוקרב לאדון]({{ '/texts/aramaic/daniel-zura/page-2/' | url }})
+3. [פרק ג — החזון בפרס ובעילם]({{ '/texts/aramaic/daniel-zura/page-3/' | url }})
+4. [פרק ד — מלך המזרח ומלחמות העמים]({{ '/texts/aramaic/daniel-zura/page-4/' | url }})
+5. [פרק ה — המלכים והמלחמות]({{ '/texts/aramaic/daniel-zura/page-5/' | url }})
+6. [פרק ו — דברי דניאל על האב והבן]({{ '/texts/aramaic/daniel-zura/page-6/' | url }})
+7. [פרק ז — אותות אחרית הימים]({{ '/texts/aramaic/daniel-zura/page-7/' | url }})
+8. [פרק ח — בן האישה משבט לוי ובן האבדון]({{ '/texts/aramaic/daniel-zura/page-8/' | url }})
 ### מקורות
 
 - Sebastian P. Brock, “The Small/Young Daniel Re-Edited,” בתוך: *The Embroidered Bible: Studies in Biblical Apocrypha and Pseudepigrapha in Honour of Michael E. Stone*, Leiden: Brill, 2018, עמ׳ 250–284; הטקסט הסורי בעמ׳ 258–280 והשחזור ל־VII:58 בעמ׳ 282–283.
