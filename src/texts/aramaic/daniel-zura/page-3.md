@@ -2,7 +2,7 @@
 layout: text-page
 title: "פרק ה–ו — מלך המזרח ודברי דניאל"
 description: "תיאור מלך המזרח, מאבקים בין המלכויות, האותות וקטע דברי דניאל על בית האלוהים, האב והבן."
-book: young-daniel-syriac
+book: daniel-zura
 source: aramaic
 figure: daniel
 pageNumber: 3
@@ -11,8 +11,8 @@ tags:
   - aramaic
   - daniel
   - texts
-draft: true
-permalink: false
+draft: false
+permalink: /texts/aramaic/daniel-zura/page-3/
 notes:
   - >-
     **על חילופי הקריאה בפרק ה.** בפסוק 1 כתב־היד גורס „ועדמא”, וברוק מציע לקרוא „מדמא”. בפסוקים 12–14 הועתק קטע בשוליים הימניים ביד הראשונה; סימון זה נשמר בתעתיק.
