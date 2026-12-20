@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-5/"
+---
 ## חלק ה — נס הצבעי היהודי
 
 ### נס הצבעי היהודי

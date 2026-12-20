@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-10/"
+---
 ## חלק י — שיחת ישוע עם השטן, ציפור החרס והשולחן מן השמים
 
 ### שיחת ישוע עם השטן על הקנאה ושלוש המידות הרעות

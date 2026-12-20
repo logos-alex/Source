@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-9/"
+---
 ## חלק ט — הזקנה ובנה שהוקם לתחייה פעמיים
 
 ### האי הגדול, הזקנה ובנה שהוקם לתחייה פעמיים

@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-4/"
+---
 ## חלק ד — ישוע בבית הספר ופירוש האותיות
 
 ### ישוע בבית הספר ופירוש האותיות

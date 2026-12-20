@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-3/"
+---
 ## חלק ג — הלידה תחת הדקל והדיבור בעריסה
 
 ### הלידה תחת הדקל והדיבור בעריסה

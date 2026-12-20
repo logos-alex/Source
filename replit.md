@@ -44,7 +44,6 @@ src/
 │   ├── slavic/apocalypse-abraham/      # parent index + a/ (21 pages) + b/ (25 pages)
 │   ├── aramaic/
 │   │   ├── apoc-daniel-syriac/         # 32 pages (parallel Syriac+Hebrew)
-│   │   ├── young-daniel-syriac/        # 7 pages (parallel)
 │   │   ├── clementine-r1/              # 61 pages (parallel)
 │   │   ├── clementine-r2/              # 76 pages (parallel)
 │   │   ├── clementine-r3/              # 55 pages (parallel)

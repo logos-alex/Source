@@ -15,6 +15,7 @@ tags:
   - islamic-tradition
   - texts
 permalink: "/texts/arabic/maase-maryam-isa/page-1/"
+---
 ## חלק א — מרים במקדש, פרנסתה והעיבור
 
 ### פתיחה: מרים בבית המקדש וגורל הקולמוסים
