@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "פרשה א — בריחת יונה ומסע האנייה"
-description: "שליחותו של יונה, בריחתו אל הים, הסערה, המלחים והגורל"
+description: "נוסח עברי בלשון המדרש — פרשה א — בריחת יונה ומסע האנייה."
 book: maase-yona
 source: arabic
 figure: yonah
