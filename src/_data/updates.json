@@ -109,8 +109,8 @@
       "links": [
         {
           "id": "repagination-sichat-moshe",
-          "href": "/texts/arabic/sichat-moshe/",
-          "label": "שיחת משה"
+          "href": "/texts/aramaic/sichat-moshe/",
+          "label": "שיחת משה (תשעיתא דמושא גביא בנביותא)"
         },
         {
           "id": "repagination-tsavaat-naftali",
@@ -1192,22 +1192,12 @@
       {
         "id": "spotlight-daniel-zura",
         "href": "/texts/aramaic/daniel-zura/",
-        "label": "דניאל הקטן — מבוא ופרקי החיבור"
-      },
-      {
-        "id": "spotlight-daniel-zura-read",
-        "href": "/texts/aramaic/daniel-zura/page-1/",
-        "label": "דניאל הקטן — קריאה במקור ובתרגום"
+        "label": "דניאל הקטן (דניאל זעורא)"
       },
       {
         "id": "spotlight-apoc-daniel-syriac",
         "href": "/texts/aramaic/apoc-daniel-syriac/",
-        "label": "חזון דניאל הסורי־ארמי — מבוא"
-      },
-      {
-        "id": "spotlight-apoc-daniel-syriac-read",
-        "href": "/texts/aramaic/apoc-daniel-syriac/page-1/",
-        "label": "חזון דניאל הסורי־ארמי — קריאה"
+        "label": "חזון דניאל הסורי־ארמי"
       }
     ],
     "updatesLink": {
