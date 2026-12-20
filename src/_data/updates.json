@@ -1,12 +1,12 @@
 {
   "release": {
-    "series": "updates-v10",
-    "id": "apocalypse-daniel-syriac-rebuilt-2026-12-17",
+    "series": "updates-v11",
+    "id": "daniel-zura-rebuilt-2026-12-20",
     "minimumCardCount": 5
   },
   "upcoming": {
     "title": "בקרוב במאגר",
-    "intro": "החיבורים הבאים מצויים בשלבי הכנה שונים: מקצתם תועדו או הועתקו, ובאחרים נותרו השוואת עדים, בירור נוסחים ותרגום. חטיבת חנוכה הבסיסית וחיבור מעשה מרים וישוע כבר קיבל רשומה בספרייה; כאן נותרו ענפים נוספים שטרם שולבו.",
+    "intro": "החיבורים שלהלן מצויים בשלבי הכנה שונים. מקצתם כבר תועדו או הועתקו; באחרים נותרו השוואת עדים, בירור נוסחים ותרגום. כל אלה טרם הועמדו לקריאה באוצר.",
     "groups": [
       {
         "source": "ענפים נוספים למסורת חנוכה — בהכנה",
@@ -66,6 +66,160 @@
     ]
   },
   "items": [
+    {
+      "id": "daniel-zura-rebuilt-2026-12-20",
+      "title": "דניאל הקטן (דניאל זעורא) — נוסח סורי מחודש",
+      "summary": "הועלה מחדש „דניאל הקטן” (דניאל זעורא) בנוסח שנקבע על פי מהדורת סבסטיאן ברוק משנת 2018. התעתיק הסורי מובא באותיות עבריות לצד תרגום עברי, והחיבור מחולק לארבע יחידות קריאה. העד: British Library, Add. MS 18715, דפים 239v–241v.",
+      "dateLabel": "20 בדצמבר 2026",
+      "pubDateRFC822": "Sun, 20 Dec 2026 19:58:00 GMT",
+      "category": "חיבור — נוסח סורי מחודש",
+      "flags": [
+        "content",
+        "syriac",
+        "daniel",
+        "new-text",
+        "source-update"
+      ],
+      "links": [
+        {
+          "id": "daniel-zura-intro",
+          "href": "/texts/aramaic/daniel-zura/",
+          "label": "למבוא ולפרקי החיבור"
+        },
+        {
+          "id": "daniel-zura-reading",
+          "href": "/texts/aramaic/daniel-zura/page-1/",
+          "label": "לקריאה במקור ובתרגום"
+        }
+      ]
+    },
+    {
+      "id": "published-texts-repagination-2026-12-20",
+      "title": "עימוד מחדש ותיקונים בחיבורים נוספים",
+      "summary": "נבדקו ונערכו מחדש העימוד והמעבר בין עמודי הקריאה בכמה חיבורים. בין השאר עודכנו שיחת משה, צוואת יעקב, צוואת יצחק, מגילת אנטיוכוס, מעשה שלמה ובניין המקדש, דברי הימים של משה וצוואת נפתלי; תוקנו תוכני עניינים, מספורי יחידות וקישורי מעבר, והוסרו עמודים עודפים.",
+      "dateLabel": "20 בדצמבר 2026",
+      "pubDateRFC822": "Sun, 20 Dec 2026 18:57:00 GMT",
+      "category": "תיקון עימוד וניווט",
+      "flags": [
+        "site-update",
+        "pagination",
+        "reading-structure",
+        "text-update"
+      ],
+      "links": [
+        {
+          "id": "repagination-sichat-moshe",
+          "href": "/texts/arabic/sichat-moshe/",
+          "label": "שיחת משה"
+        },
+        {
+          "id": "repagination-tsavaat-naftali",
+          "href": "/texts/hebrew/tzavaat-naftali/",
+          "label": "צוואת נפתלי"
+        },
+        {
+          "id": "repagination-megillat-antiochus",
+          "href": "/texts/aramaic/megillat-antiochus/",
+          "label": "מגילת אנטיוכוס"
+        }
+      ]
+    },
+    {
+      "id": "maale-yeshayahu-proofread-2026-12-20",
+      "title": "מעלה ישעיהו — הגהה לנוסח המשולב",
+      "summary": "נוסח „מעלה ישעיהו” עבר הגהה מחודשת בששת קובצי החיבור. נשמרה שיטת הנוסח המשולב, והוכנסו תיקונים במבוא וביחידות הקריאה.",
+      "dateLabel": "20 בדצמבר 2026",
+      "pubDateRFC822": "Sun, 20 Dec 2026 18:09:00 GMT",
+      "category": "הגהת נוסח",
+      "flags": [
+        "content",
+        "greek",
+        "isaiah",
+        "proofreading",
+        "text-update"
+      ],
+      "links": [
+        {
+          "id": "maale-yeshayahu-proofread",
+          "href": "/texts/greek/maale-yeshayahu/",
+          "label": "למבוא ולחיבור"
+        }
+      ]
+    },
+    {
+      "id": "long-text-reading-units-2026-12-20",
+      "title": "חלוקה מחודשת ליחידות קריאה בחיבורים ארוכים",
+      "summary": "חלוקת יחידות הקריאה ב„מעשה מרים וישוע”, „מעשה יונה” ו„מדרש איוב ע״פ חכמי הנוצרים” הותאמה למעברי הסיפור: עשר יחידות למעשה מרים וישוע, שתים־עשרה למעשה יונה ושמונה למדרש איוב. החלוקה עריכתית ונועדה לשמור על רצף החיבורים בלי להכביד בעמודים ארוכים.",
+      "dateLabel": "20 בדצמבר 2026",
+      "pubDateRFC822": "Sun, 20 Dec 2026 17:36:00 GMT",
+      "category": "חלוקת יחידות קריאה",
+      "flags": [
+        "site-update",
+        "reading-units",
+        "arabic",
+        "greek",
+        "navigation"
+      ],
+      "links": [
+        {
+          "id": "reading-units-maryam-isa",
+          "href": "/texts/arabic/maase-maryam-isa/",
+          "label": "מעשה מרים וישוע"
+        },
+        {
+          "id": "reading-units-yona",
+          "href": "/texts/arabic/maase-yona/",
+          "label": "מעשה יונה"
+        },
+        {
+          "id": "reading-units-iyov",
+          "href": "/texts/greek/midrash-iyov-hanotzri/",
+          "label": "מדרש איוב ע״פ חכמי הנוצרים"
+        }
+      ]
+    },
+    {
+      "id": "five-texts-revised-2026-12-20",
+      "title": "חמישה חיבורים הועמדו בנוסחים המעודכנים",
+      "summary": "נוסחיהם של חמישה חיבורים הוחלפו בנוסחים המעודכנים: „מעשה מרים וישוע”, „מעשה אברהם ושרה”, „מעשה יונה”, „שבחי איוב” ו„מדרש איוב ע״פ חכמי הנוצרים”. נתיבי העמודים והקישורים נשמרו, וההחלפה נעשתה בלי לשנות את כתובות הקריאה הקיימות.",
+      "dateLabel": "20 בדצמבר 2026",
+      "pubDateRFC822": "Sun, 20 Dec 2026 16:27:00 GMT",
+      "category": "עדכון נוסח",
+      "flags": [
+        "content",
+        "text-update",
+        "arabic",
+        "greek",
+        "revised-edition"
+      ],
+      "links": [
+        {
+          "id": "revised-maaryam-isa",
+          "href": "/texts/arabic/maase-maryam-isa/",
+          "label": "מעשה מרים וישוע"
+        },
+        {
+          "id": "revised-avraham-sara",
+          "href": "/texts/arabic/maase-avraham-sara/",
+          "label": "מעשה אברהם ושרה"
+        },
+        {
+          "id": "revised-maase-yona",
+          "href": "/texts/arabic/maase-yona/",
+          "label": "מעשה יונה"
+        },
+        {
+          "id": "revised-shivhei-iyov",
+          "href": "/texts/arabic/shivhei-iyov/",
+          "label": "שבחי איוב"
+        },
+        {
+          "id": "revised-midrash-iyov",
+          "href": "/texts/greek/midrash-iyov-hanotzri/",
+          "label": "מדרש איוב ע״פ חכמי הנוצרים"
+        }
+      ]
+    },
     {
       "id": "apocalypse-daniel-syriac-rebuilt-2026-12-17",
       "title": "📜 חזון דניאל הסורי־ארמי — מקור ותרגום חדשים ומבוא מורחב",
@@ -1023,47 +1177,37 @@
     }
   ],
   "spotlight": {
-    "id": "hanukkah-focus-2026-12-05",
-    "eyebrow": "במוקד עכשיו · חטיבה חדשה באוצר",
-    "title": "ספרות חנוכה — שישה חיבורים לקריאה",
-    "summary": "נוספו לספרייה שישה חיבורים מלאים: מגילת אנטיוכוס, שני מעשי חנוכה, מדרש לחנוכה ושתי מסורות יהודית. כל אחד מהם מוצג כחיבור נפרד, עם דף מבוא וקישור לקריאת הנוסח עצמו.",
-    "note": "העיון בחטיבה נמשך כעת גם אל פיוט אנטיוכוס הארמי מן הגניזה ואל מסורות המרטירים המקבים, לצד המקבילות בספרות ישראל.",
-    "dateLabel": "דצמבר 2026",
+    "id": "aramaic-daniel-pair-2026-12-20",
+    "eyebrow": "במוקד עכשיו · שני חיבורים מן המסורת הסורית",
+    "title": "דניאל הקטן וחזון דניאל הסורי־ארמי",
+    "summary": "באוצר מובאים כעת זה לצד זה שני חיבורים שונים המיוחסים לדניאל. האחד הוא „דניאל הקטן” (דניאל זעורא), חיבור סורי קצר שנשתמר בכתב־יד British Library, Add. MS 18715; האחר הוא „חזון דניאל הסורי־ארמי”, שהועמד מחדש על פי התעתיק הסורי שבמאגר CAL.",
+    "note": "אין אלה שני נוסחים של חיבור אחד: לכל אחד מסורת מסירה וגוף נפרד. דניאל הקטן מובא בתעתיק באותיות עבריות לצד תרגום עברי, על פי מהדורת סבסטיאן ברוק.",
+    "dateLabel": "20 בדצמבר 2026",
     "primaryLink": {
-      "id": "hanukkah-focus-article",
-      "href": "/articles/hanukkah-sources/",
-      "label": "לעיון במאמר המלווה"
+      "id": "aramaic-shelf",
+      "href": "/texts/aramaic/",
+      "label": "למדף הארמי־סורי"
     },
     "links": [
       {
-        "id": "focus-megillat-antiochus",
-        "href": "/texts/aramaic/megillat-antiochus/",
-        "label": "מגילת אנטיוכוס"
+        "id": "spotlight-daniel-zura",
+        "href": "/texts/aramaic/daniel-zura/",
+        "label": "דניאל הקטן — מבוא ופרקי החיבור"
       },
       {
-        "id": "focus-maase-hanukkah-a",
-        "href": "/texts/hebrew/maase-hanukkah-a/",
-        "label": "מעשה חנוכה א׳"
+        "id": "spotlight-daniel-zura-read",
+        "href": "/texts/aramaic/daniel-zura/page-1/",
+        "label": "דניאל הקטן — קריאה במקור ובתרגום"
       },
       {
-        "id": "focus-maase-hanukkah-b",
-        "href": "/texts/hebrew/maase-hanukkah-b/",
-        "label": "מעשה חנוכה ב׳ — מדרש אגדה"
+        "id": "spotlight-apoc-daniel-syriac",
+        "href": "/texts/aramaic/apoc-daniel-syriac/",
+        "label": "חזון דניאל הסורי־ארמי — מבוא"
       },
       {
-        "id": "focus-midrash-hanukkah",
-        "href": "/texts/hebrew/midrash-hanukkah/",
-        "label": "מדרש לחנוכה"
-      },
-      {
-        "id": "focus-megillat-yehudit",
-        "href": "/texts/hebrew/megillat-yehudit/",
-        "label": "מגילת יהודית"
-      },
-      {
-        "id": "focus-maase-yehudit",
-        "href": "/texts/hebrew/maase-yehudit/",
-        "label": "מעשה יהודית — ספר חמדת ימים"
+        "id": "spotlight-apoc-daniel-syriac-read",
+        "href": "/texts/aramaic/apoc-daniel-syriac/page-1/",
+        "label": "חזון דניאל הסורי־ארמי — קריאה"
       }
     ],
     "updatesLink": {

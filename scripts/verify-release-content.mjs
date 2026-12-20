@@ -108,6 +108,13 @@ try {
       updatesFile,
       failures,
     );
+    expectIncludes(
+      updatesHtml,
+      `id="${item.id}"`,
+      `update anchor '${item.id}'`,
+      updatesFile,
+      failures,
+    );
 
     const joinedFlags = (item.flags || []).join(" ");
     if (joinedFlags) {
@@ -230,6 +237,14 @@ try {
   ];
   for (const marker of markers) {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
+  }
+
+  const descriptionIndex = home.indexOf('class="home-description"');
+  const quotationIndex = home.indexOf('class="home-entry-quote"');
+  const focusIndex = home.indexOf('class="home-current-focus"');
+  if (!(descriptionIndex >= 0 && descriptionIndex < quotationIndex && quotationIndex < focusIndex)) {
+    console.error("❌ Homepage opening order must be description, quotation, then current focus");
+    failures.count += 1;
   }
 
   // המוקד הנוכחי בדף הבית חייב למשוך את נתוניו מעדכון פעיל ולחשוף את כל קישורי החיבורים.
