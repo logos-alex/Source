@@ -61,7 +61,8 @@ description: "סיפור נבואתו של ישעיהו על מנשה, עליי�
 - A.-M. Denis (ed.), *Martyrium et Ascensio Isaiae*, בתוך: *Fragmenta pseudepigraphorum quae supersunt Graeca*, Pseudepigrapha Veteris Testamenti Graece 3 (Leiden: Brill, 1970), עמ׳ 105–114.
 - Enrico Norelli, “Leggenda Greca di Isaia: Introduzione, edizione e traduzione,” בתוך: *Ascensio Isaiae: Textus*, CCSA 7 (Turnhout: Brepols, 1995), עמ׳ 329–351.
 - Robert H. Charles, *The Ascension of Isaiah* (London: Adam and Charles Black, 1900), עמ׳ 141–148.
-- *חיי הנביאים*, ערך ישעיהו, הנוסח האנונימי; *De prophetarum vita et obitu*, הרצנזיות האפיפניות ורצנזיית דורותאוס; אוסף ההערות המיוחס להשיוכיוס ולאבות אחרים, ערך ישעיהו.
+- *חיי הנביאים*, ערך ישעיהו, הנוסח האנונימי.
+- Pseudo-Epiphanius, *De prophetarum vita et obitu*, PG 43, § ζ΄, עמ׳ 8.
 - Theodor Schermann (ed.), *Prophetarum vitae fabulosae*, Leipzig: Teubner, 1907, עמ׳ 8–9 (הרצנזיה האפיפנית הראשונה), 41–43 (רצנזיית דורותאוס), 60–61 (הרצנזיה האפיפנית השנייה), 104–105 (אוסף ההערות).
-- *Chronicon Paschale*, המסורת על מעיין השילוח וקבורת ישעיהו.
+- *Chronicon Paschale*, PG 92, cols. 291–292.
 - בבלי יבמות מ״ט ע״ב וסנהדרין ק״ג ע״ב; איגרת אל העברים י״א, ל״ז; יוסטינוס מרטיר, *דיאלוג עם טריפון*, ק״כ, ה׳.
