@@ -37,13 +37,6 @@ description: "נוסח יהודי מאוחר של מעשה יהודית מתוך
 5. [פרק ה׳]({{ '/texts/hebrew/maase-yehudit/page-5/' | url }})
 6. [פרק ו׳]({{ '/texts/hebrew/maase-yehudit/page-6/' | url }})
 7. [פרק ז׳]({{ '/texts/hebrew/maase-yehudit/page-7/' | url }})
-1. [פרק א׳]({{ '/texts/hebrew/maase-yehudit/page-1/' | url }})
-2. [פרק ב׳]({{ '/texts/hebrew/maase-yehudit/page-2/' | url }})
-3. [פרק ג׳]({{ '/texts/hebrew/maase-yehudit/page-3/' | url }})
-4. [פרק ד׳]({{ '/texts/hebrew/maase-yehudit/page-4/' | url }})
-5. [פרק ה׳]({{ '/texts/hebrew/maase-yehudit/page-5/' | url }})
-6. [פרק ו׳]({{ '/texts/hebrew/maase-yehudit/page-6/' | url }})
-7. [פרק ז׳]({{ '/texts/hebrew/maase-yehudit/page-7/' | url }})
 8. [פרקים ח׳–ט׳]({{ '/texts/hebrew/maase-yehudit/page-8/' | url }})
 
 ### מקורות
