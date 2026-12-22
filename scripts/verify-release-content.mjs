@@ -239,11 +239,11 @@ try {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
   }
 
-  const descriptionIndex = home.indexOf('class="home-description"');
   const quotationIndex = home.indexOf('class="home-entry-quote"');
+  const descriptionIndex = home.indexOf('class="home-description"');
   const focusIndex = home.indexOf('class="home-current-focus"');
-  if (!(descriptionIndex >= 0 && descriptionIndex < quotationIndex && quotationIndex < focusIndex)) {
-    console.error("❌ Homepage opening order must be description, quotation, then current focus");
+  if (!(quotationIndex >= 0 && quotationIndex < descriptionIndex && descriptionIndex < focusIndex)) {
+    console.error("❌ Homepage opening order must be quotation, description, then current focus");
     failures.count += 1;
   }
 
