@@ -10,6 +10,9 @@ version: main
 draft: false
 comingSoon: false
 permalink: /texts/aramaic/apoc-daniel-syriac/page-24/
+notes:
+  - >-
+    שמות הצמחים והעצים שבסוף הפרק מובאים בתעתיק הקרוב למקור; זיהויים של „שרונא”, „שרוינא” ו„עופיא” אינם ודאיים.
 tags:
   - texts
   - aramaic
