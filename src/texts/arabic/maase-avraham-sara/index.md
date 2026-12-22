@@ -52,7 +52,7 @@ description: "נוסח עברי בלשון המדרש על פי הדרשה הע�
 
 הקודקס הועתק בידי סופר אלמוני והושלם ביום השביעי לחודש ברמודה בשנת 1345 למניין החללים (1629 לספירה), לפי הקולופון בדף 171v. סימן בעלות של דמיאן בן יוחנן, משנת 1050 להג׳רה (1640 לספירה), מופיע בדף 175v.
 
-למהדורה מקבילה של המימר הסורי והתרגום הערבי המוקדם ראו: S. P. Brock and S. Hopkins, “A Verse Homily on Abraham and Sarah in Egypt: Syriac Original with Early Arabic Translation,” *Le Muséon* 105 (1992), pp. 87–146.
+לעיון בנוסח הסורי המקביל ובתרגום הערבי המוקדם שנשתמר בעד אחר, Sinai Ar. NF Paper 19, ראו: S. P. Brock and S. Hopkins, “A Verse Homily on Abraham and Sarah in Egypt: Syriac Original with Early Arabic Translation,” *Le Muséon* 105 (1992), pp. 87–146. זהו עד מקביל למסורת, ולא כתב־היד Arabe 132 שעליו מבוסס הנוסח העברי כאן.
 
 - [סריקת כתב־היד ב־Gallica](https://gallica.bnf.fr/ark:/12148/btv1b11004632p).
 - [תיאור הקודקס ב־Biblissima](https://iiif.biblissima.fr/collections/manifest/2b5c7cff621ccff22b18a4428b02d3c740b6dc47).
