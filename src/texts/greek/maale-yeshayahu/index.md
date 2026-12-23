@@ -66,5 +66,5 @@ description: "סיפור נבואתו של ישעיהו על מנשה, עליי�
 - Theodor Schermann (ed.), *Prophetarum vitae fabulosae*, Leipzig: Teubner, 1907, עמ׳ 8–9 (הרצנזיה האפיפנית הראשונה), 41–43 (רצנזיית דורותאוס), 60–61 (הרצנזיה האפיפנית השנייה), 68–98 (הרצנזיה האנונימית), 104–105 (הקטע המיוחס להשיוכיוס ולאבות אחרים), ועמ׳ 184–194 (הנוסחים הסינקסריוניים); במבואו (עמ׳ IX–X) מבחין שֶרמן בשש משפחות של רצנזיות, ובהן גם הנוסחים הסינקסריוניים.
 - *Chronicon Paschale*, PG 92, cols. 291–292.
 - סינקסריון ליום ט׳ במאי, מתוך מנולוגיון שנאסף בפקודת הקיסר בזיליוס ונשתמר בכתב־יד במנזר הבזיליאני בגרוטאפרטה; נדפס ב־*Acta Sanctorum*, *Appendix Mai I*, ערך IX, „Esaias Propheta”, [הטקסט היווני המקוון](https://www.heiligenlexikon.de/ActaSanctorum/Anhang_Mai_I.html).
-- *Synaxarium Ecclesiae Constantinopolitanae*, מהדורת H. Delehaye (Brussels, 1902), עמ׳ 665–667; *Menologium Imperiale*, PG 117, col. 444. על מסורת הקרבה המשפחתית השגויה ראו גם [הערך „ישעיהו” באנציקלופדיה האורתודוקסית](https://www.pravenc.ru/text/674804.html).
+- *Synaxarium Ecclesiae Constantinopolitanae*, מהדורת H. Delehaye (Brussels, 1902), cols. 665–667; *Menologium Imperiale*, PG 117, col. 444. על מסורת הקרבה המשפחתית השגויה ראו גם [הערך „ישעיהו” באנציקלופדיה האורתודוקסית](https://www.pravenc.ru/text/674804.html).
 - בבלי יבמות מ״ט ע״ב וסנהדרין ק״ג ע״ב; איגרת אל העברים י״א, ל״ז; יוסטינוס מרטיר, *דיאלוג עם טריפון*, ק״כ, ה׳.
