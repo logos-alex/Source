@@ -69,3 +69,6 @@ description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פ
 ### השוואה לנוסחים אחרים
 
 - [מבוא כללי לחזון אברהם]({{ '/texts/slavic/apocalypse-abraham/' | url }})
+- [נוסח ב׳]({{ '/texts/slavic/apocalypse-abraham/b/' | url }})
+- [נוסח ג׳ — הנוסח המובחר]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
+- [נוסח ד׳]({{ '/texts/slavic/apocalypse-abraham/d/' | url }})
