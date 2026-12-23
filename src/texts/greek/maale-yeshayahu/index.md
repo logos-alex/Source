@@ -61,8 +61,9 @@ description: "סיפור נבואתו של ישעיהו על מנשה, עליי�
 - A.-M. Denis (ed.), *Martyrium et Ascensio Isaiae*, בתוך: *Fragmenta pseudepigraphorum quae supersunt Graeca*, Pseudepigrapha Veteris Testamenti Graece 3 (Leiden: Brill, 1970), עמ׳ 105–114.
 - Enrico Norelli, “Leggenda Greca di Isaia: Introduzione, edizione e traduzione,” בתוך: *Ascensio Isaiae: Textus*, CCSA 7 (Turnhout: Brepols, 1995), עמ׳ 329–351.
 - Robert H. Charles, *The Ascension of Isaiah* (London: Adam and Charles Black, 1900), עמ׳ 141–148.
-- *חיי הנביאים*, ערך ישעיהו, הרצנזיה האנונימית (BHG 1588–1589), מהדורת תאודור שֶרמן, 1907, ערך αʹ; [המהדורה הדיגיטלית ב־Perseus / First1KGreek](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1750.tlg002.1st1K-grc1:1/).
+- *חיי הנביאים*, ערך ישעיהו, הרצנזיה האנונימית (BHG 1588–1589), מהדורת תאודור שֶרמן, *Prophetarum vitae fabulosae* (Leipzig, 1907), עמ׳ 68–98, ערך αʹ; [המהדורה הדיגיטלית ב־Perseus / First1KGreek](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg1750.tlg002.1st1K-grc1:1/).
 - Pseudo-Epiphanius, *De prophetarum vita et obitu*, PG 43, cols. 393–414, § ζ΄.
-- Theodor Schermann (ed.), *Prophetarum vitae fabulosae*, Leipzig: Teubner, 1907, עמ׳ 8–9 (הרצנזיה האפיפנית הראשונה), 41–43 (רצנזיית דורותאוס), 60–61 (הרצנזיה האפיפנית השנייה), 104–105 (אוסף ההערות).
+- Theodor Schermann (ed.), *Prophetarum vitae fabulosae*, Leipzig: Teubner, 1907, עמ׳ 8–9 (הרצנזיה האפיפנית הראשונה), 41–43 (רצנזיית דורותאוס), 60–61 (הרצנזיה האפיפנית השנייה), 68–98 (הרצנזיה האנונימית), 98 ואילך (ההערות המיוחסות להשיוכיוס ולאבות אחרים), ועמ׳ 184–194 (הנוסחים הסינקסריוניים).
 - *Chronicon Paschale*, PG 92, cols. 291–292.
+- סינקסריון ליום ט׳ במאי, מתוך מנולוגיון שנאסף בפקודת הקיסר בזיליוס ונשתמר בכתב־יד במנזר הבזיליאני בגרוטאפרטה; נדפס ב־*Acta Sanctorum*, *Appendix Mai I*, ערך IX, „Esaias Propheta”, [הטקסט היווני המקוון](https://www.heiligenlexikon.de/ActaSanctorum/Anhang_Mai_I.html).
 - בבלי יבמות מ״ט ע״ב וסנהדרין ק״ג ע״ב; איגרת אל העברים י״א, ל״ז; יוסטינוס מרטיר, *דיאלוג עם טריפון*, ק״כ, ה׳.
