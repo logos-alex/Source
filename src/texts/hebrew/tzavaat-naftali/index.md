@@ -70,11 +70,9 @@ description: "שלוש מסירות עבריות של צוואת נפתלי בן
 ## מקורות ומהדורות
 
 * אברהם כהנא (עורך), **הספרים החיצוניים**, כרך א׳ (תל־אביב, תרצ״ז) — צוואת נפתלי היוונית בתרגום מנחם שטיין.
-
 * Michael E. Stone, “215. 4QTestament of Naphtali,” in: *Qumran Cave 4.XVII: Parabiblical Texts, Part 3* (DJD XXII, Oxford: Clarendon Press, 1996), pp. 73–82.
 
 * T. Korteweg, “The Meaning of Naphtali’s Visions,” in: M. de Jonge (ed.), *Studies on the Testaments of the Twelve Patriarchs* (1975), pp. 261–290.
-
 * M. Gaster, “The Hebrew Text of One of the Testaments of the Twelve Patriarchs,” *Proceedings of the Society of Biblical Archaeology* 16 (1893–1894), pp. 33–49, 109–117.
 
 - שלמה אהרן ורטהיימר, *פרקי היכלות רבתי* עם נספח „צוואת נפתלי בן יעקב לבניו”, ירושלים תרמ״ט, עמ׳ יב–יד.
