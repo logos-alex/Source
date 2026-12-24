@@ -35,7 +35,11 @@
       "ketav-almagal-nusach-b",
       "chazon-kifa-laklemis",
       "megillat-yehudit",
-      "tzavaat-naftali"
+      "tzavaat-naftali",
+      "apocalypse-daniel-greek",
+      "last-vision-daniel",
+      "vision-daniel-slavic",
+      "daniel-revelation-tolstoy"
     ]
   },
   "traditions": {
@@ -68,7 +72,8 @@
       "maase-maryam-isa",
       "maayan-hachochmah",
       "masechet-atzilut",
-      "gedulat-moshe"
+      "gedulat-moshe",
+      "maase-daniel"
     ]
   }
 }
