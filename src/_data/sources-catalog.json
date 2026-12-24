@@ -351,29 +351,29 @@
     "id": "chazon-daniel-aravi",
     "title": "חזון דניאל הערבי",
     "lang": "arabic",
-    "description": "חיבור המיוחס לדניאל הנביא, שנשתמר בכתב־יד ערבי יחיד. הועתק ללשון עברי מלשון ערבית.",
+    "description": "חזון דניאל אשר סיפר לעזרא תלמידו, על פי כתב־יד Paris, BnF Arabe 150, דפים 14–20, ומהדורת F. Macler משנת 1904. הועתק ללשון עברי מלשון ערבית.",
     "versions": {
       "main": {
         "title": "נוסח עברי",
-        "description": "הועתק ללשון עברי מלשון ערבית."
+        "description": "נוסח עברי מתוקן עם הערות נוסח והשוואה למהדורת מקלר."
       }
     },
     "figure": "daniel",
-    "comingSoon": true
+    "comingSoon": false
   },
   {
     "id": "chazon-daniel-kopti",
-    "title": "חזון דניאל הארבעה-עשר (ספר דניאל הקופטי)",
+    "title": "חזון דניאל הארבעה־עשר (ספר דניאל הקופטי)",
     "lang": "arabic",
-    "description": "חיבור המתאר את מלכות הישמעאלים ואת תשעה־עשר מלכיה. נשתמר בכתב־יד מן המאה ה־14. הועתק ללשון עברי מלשון ערבית.",
+    "description": "חיבור אפוקליפטי בערבית המתאר את מלכות בני ישמעאל ואת תשעה־עשר מלכיהם. נשתמר בכתב־יד British Library Or. 1314 ובהשלמות מעדי נוסח קופטיים.",
     "versions": {
       "main": {
         "title": "נוסח עברי",
-        "description": "הועתק ללשון עברי מלשון ערבית."
+        "description": "נוסח עברי על פי BL Or. 1314 ובהשלמות מוצהרות מעדי הנוסח הקופטיים."
       }
     },
     "figure": "daniel",
-    "comingSoon": true
+    "comingSoon": false
   },
   {
     "id": "chazon-ezra-suri",
@@ -924,5 +924,79 @@
     "comingSoon": false,
     "sourceLang": "syc-Hebr",
     "sourceLabel": "סורית־ארמית (תעתיק עברי)"
+  },
+  {
+    "id": "apocalypse-daniel-greek",
+    "title": "אפוקליפסת דניאל היוונית",
+    "lang": "greek",
+    "description": "אפוקליפסת דניאל (Diegesis Danielis), חיבור יווני רחב המיוחס לדניאל הנביא ומתאר את בני הגר, תולדות ביזנטיון, הקיסר העתיד לבוא, צורר המשיח ומשפט אחרית הימים.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי על פי Montpellier 405",
+        "description": "כתב־יד M משמש בסיס; החסרים בו הושלמו בסוגריים מרובעים לפי Oxford Bodleian Canonicianus gr. 19."
+      }
+    },
+    "figure": "daniel",
+    "comingSoon": false
+  },
+  {
+    "id": "last-vision-daniel",
+    "title": "חזון אחרית הימים של דניאל (יוונית)",
+    "lang": "greek",
+    "description": "חזון אחרית ימים יווני שנמסר בשני נוסחים: כתב־יד קוטלומוסיו 217 וכתב־יד ברוקליאנוס 145.",
+    "versions": {
+      "koutloumousiou-217": {
+        "title": "נוסח קוטלומוסיו 217",
+        "description": "הר אתוס; איסטרין 1897, עמ׳ 135–139."
+      },
+      "baroccianus-145": {
+        "title": "נוסח ברוקליאנוס 145",
+        "description": "כתב־יד Baroccianus 145, דפים 31–32; איסטרין 1897, עמ׳ 140–142."
+      }
+    },
+    "figure": "daniel",
+    "comingSoon": false
+  },
+  {
+    "id": "vision-daniel-slavic",
+    "title": "חזון דניאל הסלאבי",
+    "lang": "slavic",
+    "description": "חזון אפוקליפטי סלאבי המיוחס לדניאל הנביא. הנוסח העברי נערך על פי שני העדים — חילנדר 24 ודראגול — תוך שמירת חילופי הנוסח המהותיים.",
+    "versions": {
+      "main": {
+        "title": "נוסח משולב על פי חילנדר 24 ודראגול",
+        "description": "חילנדר 24 הוא בסיס הרצף; דראגול משמש להשלמת הפתיחה ולהצגת קריאות וחילופים."
+      }
+    },
+    "figure": "daniel",
+    "comingSoon": false
+  },
+  {
+    "id": "daniel-revelation-tolstoy",
+    "title": "חזון והתגלות דניאל הנביא (סלאבית)",
+    "lang": "slavic",
+    "description": "נוסח סלאבי של אפוקליפסת דניאל היוונית, שנשתמר בכתב־יד ספריית טולסטוי I.56 בתוך כריסמולוגיון איסטרין.",
+    "versions": {
+      "main": {
+        "title": "כתב־יד טולסטוי I.56",
+        "description": "איסטרין 1897, עמ׳ 159–162."
+      }
+    },
+    "figure": "daniel",
+    "comingSoon": false
+  },
+  {
+    "id": "maase-daniel",
+    "title": "מעשה דניאל",
+    "lang": "hebrew",
+    "description": "מעשה עברי על דניאל בן יכניה בימי צדקיהו, חורבן ירושלים ונבוזראדן, ובהמשכו חזיונות על גלות ישראל, גאולתו ויום הדין. הנוסח נקבע על פי התמלול הקריא של הדפוס, עמ׳ 178–191.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי",
+        "description": "תמלול נקי של מעשה דניאל ע״ה; קובצי ה־OCR משמשים לביקורת בלבד."
+      }
+    },
+    "figure": "daniel",
+    "comingSoon": false
   }
 ]
