@@ -23,3 +23,7 @@ tags:
 העד היווני שבכתב־יד קוטלומוסיו 217, הר אתוס; איסטרין 1897, עמ׳ 135–139.
 
 [לקריאת הנוסח]({{ '/texts/greek/last-vision-daniel/koutloumousiou-217/page-1/' | url }})
+
+<h3 id="table-of-contents">תוכן הנוסח</h3>
+
+1. [נוסח קוטלומוסיו 217]({{ '/texts/greek/last-vision-daniel/koutloumousiou-217/page-1/' | url }})
