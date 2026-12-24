@@ -18,7 +18,7 @@ tags:
   - sub-intro
 ---
 
-## נוסח ברוקליאנוס 145
+<h3 id="table-of-contents">נוסח ברוקליאנוס 145</h3>
 
 חזון אחרית הימים של דניאל בנוסח כתב־יד **Oxford, Bodleian Library, Baroccianus 145** (דפים 31–32) הוא עריכה יוונית־ביזנטית קצרה וממוקדת של המסורת המשותפת עם [נוסח קוטלומוסיו 217](/Source/texts/greek/last-vision-daniel/koutloumousiou-217/), אך שומרת על מהלך וסמלים עצמאיים (לרקע הכללי ולמקבילות המסורת ראו את [המבוא הכללי](/Source/texts/greek/last-vision-daniel/)).
 
