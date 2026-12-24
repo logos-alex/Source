@@ -8,12 +8,13 @@ figure: isaiah
 pageNumber: 0
 customToc: true
 draft: false
-comingSoon: false
+comingSoon: true
 tags:
   - geez
   - isaiah
   - texts
 permalink: /texts/geez/aliyat-yeshayahu/
+searchAliases: ["עליית ישעיה","Ascension of Isaiah","Ascensio Isaiae","Ethiopic Ascension of Isaiah"]
 description: "חיבור המיוחס לישעיהו הנביא: מות הנביא בימי מנשה וחזיון עלייתו דרך שבעת השמים. נוסח עברי על פי מסורת געז, בהשוואה לעדים אתיופיים נוספים ולשרידים הלטיניים."
 ---
 
@@ -71,19 +72,9 @@ description: "חיבור המיוחס לישעיהו הנביא: מות הנבי
 * תוספות פרשניות או גלוסות חשודות בגוף הגעז הובאו במלואן וסומנו בסוגריים עגולים ( ).
 * מקומות שבהם ניכרים חסרים או שיבושים קדומים (כגון בפרקים ב׳, ד׳ וי״א) סומנו במפורש ופורטו בהערות הנוסח הצמודות לפרקים.
 
-## פרקי החיבור
+## נוסח החיבור
 
-1. [פרק א׳ — חזקיהו, מנשה ונבואת ישעיהו על מותו](/Source/texts/geez/aliyat-yeshayahu/page-1/)
-2. [פרק ב׳ — מנשה, עבודת השטן ופרישת הנביאים](/Source/texts/geez/aliyat-yeshayahu/page-2/)
-3. [פרק ג׳ — בלכירה והלשנתו על ישעיהו](/Source/texts/geez/aliyat-yeshayahu/page-3/)
-4. [פרק ד׳ — מלכות בליעל וחזון אחרית הימים](/Source/texts/geez/aliyat-yeshayahu/page-4/)
-5. [פרק ה׳ — ניסור ישעיהו ומותו](/Source/texts/geez/aliyat-yeshayahu/page-5/)
-6. [פרק ו׳ — חזון העלייה וראשית המראה](/Source/texts/geez/aliyat-yeshayahu/page-6/)
-7. [פרק ז׳ — עליית ישעיהו בשמים](/Source/texts/geez/aliyat-yeshayahu/page-7/)
-8. [פרק ח׳ — השמים והכבוד העליון](/Source/texts/geez/aliyat-yeshayahu/page-8/)
-9. [פרק ט׳ — הצדיקים וספרי המעשים בשמים השביעיים](/Source/texts/geez/aliyat-yeshayahu/page-9/)
-10. [פרק י׳ — ירידת האהוב דרך השמים](/Source/texts/geez/aliyat-yeshayahu/page-10/)
-11. [פרק י״א — המסורת על לידת האהוב וחתימת החזון](/Source/texts/geez/aliyat-yeshayahu/page-11/)
+הנוסח המלא כולל אחד־עשר פרקים. דפי הקריאה ייפתחו לאחר השלמת הטמעת גוף הטקסט מן העדים הגעזיים והשרידים הלטיניים.
 
 ## מקורות ומהדורות
 
