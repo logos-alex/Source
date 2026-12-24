@@ -26,3 +26,7 @@ tags:
 ### גוף החיבור
 
 [לקריאת אפוקליפסת דניאל והערות הנוסח]({{ '/texts/greek/apocalypse-daniel-greek/page-1/' | url }})
+
+<h3 id="table-of-contents">תוכן החיבור</h3>
+
+1. [אפוקליפסת דניאל — פרקים א׳–י״ד והערות הנוסח]({{ '/texts/greek/apocalypse-daniel-greek/page-1/' | url }})
