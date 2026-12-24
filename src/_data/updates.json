@@ -1364,18 +1364,18 @@
     "primaryLink": {
       "id": "geez-isaiah-primary",
       "href": "/texts/geez/aliyat-yeshayahu/",
-      "label": "לעליית ישעיהו"
+      "label": "עליית ישעיהו"
     },
     "links": [
       {
         "id": "spotlight-isaiah-geez",
         "href": "/texts/geez/aliyat-yeshayahu/",
-        "label": "עליית ישעיהו — נוסח געז"
+        "label": "עליית ישעיהו"
       },
       {
         "id": "spotlight-isaiah-greek",
         "href": "/texts/greek/maale-yeshayahu/",
-        "label": "אגדת ישעיה — החיבור היווני"
+        "label": "אגדת ישעיה"
       },
       {
         "id": "spotlight-isaiah-vitae-appendix",
