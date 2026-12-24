@@ -281,11 +281,11 @@
     "versions": {
       "main": {
         "title": "נוסח געז",
-        "description": "נוסח עברי מלא על פי העד האוקספורדי, בהשוואה לעדי געז B ו־C ולשרידים הלטיניים."
+        "description": "נוסח עברי מלא בן אחד־עשר פרקים, על פי מהדורת דילמן והעדים המשלימים."
       }
     },
     "figure": "isaiah",
-    "comingSoon": true,
+    "comingSoon": false,
     "sourceLang": "gez",
     "sourceLabel": "געז"
   },
