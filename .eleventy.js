@@ -155,6 +155,19 @@ module.exports = function (eleventyConfig) {
     return { body, toc };
   });
 
+  // In the published Aramaic Daniel and Moses texts, present the source heading
+  // under the language name used by the site; the Syriac dialect is explained
+  // in the language introduction, not treated as a separate language.
+  eleventyConfig.addFilter("normalizeAramaicSourceHeading", (html, book) => {
+    if (!["apoc-daniel-syriac", "daniel-zura", "sichat-moshe"].includes(book)) {
+      return html || "";
+    }
+    return String(html || "").replace(
+      /(<h[2-4]\\b[^>]*>)מקור סורי/g,
+      "$1מקור ארמי",
+    );
+  });
+
   eleventyConfig.addFilter("stripSourceHeadings", (text) => {
     if (!text) return "";
     return String(text).replace(
