@@ -44,15 +44,15 @@ description: "שיחת משה בארמית — תשעיתא דמושא גביא 
 
 ## פרקי החיבור
 
-1. [פרק א׳ — דברי פתיחה ושיחה על גמילות חסד](/Source/texts/aramaic/sichat-moshe/page-1/)
-2. [פרק ב׳ — תפילות השעות ומעשי הצדקה](/Source/texts/aramaic/sichat-moshe/page-2/)
-3. [פרק ג׳ — מעשים טובים, מנהגים ושכרם](/Source/texts/aramaic/sichat-moshe/page-3/)
-4. [פרק ד׳ — מידה כנגד מידה וענייני מוסר](/Source/texts/aramaic/sichat-moshe/page-4/)
-5. [פרק ה׳ — מידות ודינים שבין אדם לחברו](/Source/texts/aramaic/sichat-moshe/page-5/)
-6. [פרק ו׳ — שכר המצוות ותשובות האל](/Source/texts/aramaic/sichat-moshe/page-6/)
-7. [פרק ז׳ — העלייה למרום וחזון המרכבה](/Source/texts/aramaic/sichat-moshe/page-7/)
-8. [פרק ח׳ — מראה הכבוד ומחנות המלאכים](/Source/texts/aramaic/sichat-moshe/page-8/)
-9. [פרק ט׳ — הפדיון והחתימה](/Source/texts/aramaic/sichat-moshe/page-9/)
+1. [פרק א — פתיחה, צום משה ושאלות על גמילות חסדים]({{ '/texts/aramaic/sichat-moshe/page-1/' | url }})
+2. [פרק ב — חסד עם המתים, תפילת הלילה ותפילת השחר]({{ '/texts/aramaic/sichat-moshe/page-2/' | url }})
+3. [פרק ג — שעות התפילה, הלוואה לחבר ויחסי אנוש]({{ '/texts/aramaic/sichat-moshe/page-3/' | url }})
+4. [פרק ד — זנות, אבלות פסולה, גזל והשגת גבול]({{ '/texts/aramaic/sichat-moshe/page-4/' | url }})
+5. [פרק ה — כיבוד הורים, איסור ריבית, רדיפת שלום והתרוממות סיני]({{ '/texts/aramaic/sichat-moshe/page-5/' | url }})
+6. [פרק ו — מהות האל, כס הכבוד, חיות המרכבה ומחנות המלאכים]({{ '/texts/aramaic/sichat-moshe/page-6/' | url }})
+7. [פרק ז — משל האש, משל כוס המים והתרדמה, ומראה כבוד ה׳]({{ '/texts/aramaic/sichat-moshe/page-7/' | url }})
+8. [פרק ח — נבואת אחרית הימים, ההתגלות לאדם הראשון והצליבה]({{ '/texts/aramaic/sichat-moshe/page-8/' | url }})
+9. [פרק ט — 5,500 שנה, התחייה, הירידה מסיני וקולופון המעתיק]({{ '/texts/aramaic/sichat-moshe/page-9/' | url }})
 
 ## מקורות
 
