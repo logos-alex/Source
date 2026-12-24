@@ -1,6 +1,6 @@
 ---
 layout: text-page
-title: "נוסח ברוקליאנוס 145"
+title: "נוסח ברוקיאנוס 145"
 description: "העד היווני שבכתב־יד Baroccianus 145, דפים 31–32; איסטרין 1897, עמ׳ 140–142."
 book: last-vision-daniel
 source: greek

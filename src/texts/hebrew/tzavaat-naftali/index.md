@@ -68,19 +68,14 @@ description: "שלוש מסירות עבריות של צוואת נפתלי בן
 3. [נוסח פרמה — „אגדה בבני יעקב”]({{ '/texts/hebrew/tzavaat-naftali/parma/' | url }})
 
 ## מקורות ומהדורות
-
 * אברהם כהנא (עורך), **הספרים החיצוניים**, כרך א׳ (תל־אביב, תרצ״ז) — צוואת נפתלי היוונית בתרגום מנחם שטיין.
-
 * Michael E. Stone, “215. 4QTestament of Naphtali,” in: *Qumran Cave 4.XVII: Parabiblical Texts, Part 3* (DJD XXII, Oxford: Clarendon Press, 1996), pp. 73–82.
-
 * T. Korteweg, “The Meaning of Naphtali’s Visions,” in: M. de Jonge (ed.), *Studies on the Testaments of the Twelve Patriarchs* (1975), pp. 261–290.
-
 * M. Gaster, “The Hebrew Text of One of the Testaments of the Twelve Patriarchs,” *Proceedings of the Society of Biblical Archaeology* 16 (1893–1894), pp. 33–49, 109–117.
-
-- שלמה אהרן ורטהיימר, *פרקי היכלות רבתי* עם נספח „צוואת נפתלי בן יעקב לבניו”, ירושלים תרמ״ט, עמ׳ יב–יד.
-- שלמה אהרן ורטהיימר, *בתי מדרשות*, בית ראשון, ירושלים תרנ״ג, „צוואת נפתלי”; בית שני, „אגדה בבני יעקב”.
-- כתב־יד פריז, הספרייה הלאומית של צרפת, Ms. hébr. 75.
-- כתב־יד אוקספורד, Bodleian Library, Ms. heb. d.11 (Neubauer 2797).
-- כתב־יד פרמה, Biblioteca Palatina 2295.
-- R. H. Charles, *The Greek Versions of the Testaments of the Twelve Patriarchs*, Oxford 1908, §20 במבוא, עמ׳ li; נספח II, „Late Hebrew Testament of Naphtali”, עמ׳ 239–244.
-- מפעל המילון ההיסטורי, מאגרי האקדמיה ללשון העברית, רשומות 430000 ו־645000. השכבות שבמאגר מובאות להשוואה, ולא כתעתיקים דיפלומטיים של כתבי־היד.
+* שלמה אהרן ורטהיימר, *פרקי היכלות רבתי* עם נספח „צוואת נפתלי בן יעקב לבניו”, ירושלים תרמ״ט, עמ׳ יב–יד.
+* שלמה אהרן ורטהיימר, *בתי מדרשות*, בית ראשון, ירושלים תרנ״ג, „צוואת נפתלי”; בית שני, „אגדה בבני יעקב”.
+* כתב־יד פריז, הספרייה הלאומית של צרפת, Ms. hébr. 75.
+* כתב־יד אוקספורד, Bodleian Library, Ms. heb. d.11 (Neubauer 2797).
+* כתב־יד פרמה, Biblioteca Palatina 2295.
+* R. H. Charles, *The Greek Versions of the Testaments of the Twelve Patriarchs*, Oxford 1908, §20 במבוא, עמ׳ li; נספח II, „Late Hebrew Testament of Naphtali”, עמ׳ 239–244.
+* מפעל המילון ההיסטורי, מאגרי האקדמיה ללשון העברית, רשומות 430000 ו־645000. השכבות שבמאגר מובאות להשוואה, ולא כתעתיקים דיפלומטיים של כתבי־היד.
