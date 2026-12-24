@@ -14,6 +14,7 @@ tags:
   - hanukkah
   - texts
 permalink: /texts/aramaic/megillat-antiochus/
+searchAliases: ["Megillat Antiochus","Megillat Antiochos","Megillat Benei Hashmonai","Megillat Beit Hashmonai","Scroll of Antiochus"]
 description: "הסיפור הארמי על גזרות אנטיוכוס, בני מתתיהו וחנוכת המקדש; העד הארמי והתרגום העברי ההיסטורי מחולקים לחמש יחידות מקבילות."
 ---
 
