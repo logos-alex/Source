@@ -1,0 +1,29 @@
+---
+layout: base.njk
+title: "כתבים בלשון הקופטית"
+description: "חיבורים ומסורות חוץ־מקראיים שנשתמרו בלשון הקופטית, בניבים כגון סהידית ובוהיירית."
+permalink: /texts/coptic/
+---
+<div class="text-main library-page">
+  <header class="text-header">
+    <p class="text-header__eyebrow">לפי לשון הכתבים</p>
+    <h1>כתבים בלשון הקופטית</h1>
+    <p>המדור הקופטי מרכז חיבורים ומסורות חוץ־מקראיים שנשתמרו בלשון הקופטית, בניבים ובהם סהידית ובוהיירית. בכתבי־היד הקופטיים נשתמרו צוואות אבות, חזיונות, סיפורים ומסורות נוספות, ולעיתים הם משמרים ענפי נוסח שאינם זהים לעדים המקבילים בלשונות אחרות.</p>
+    <p>הנוסחים העבריים שיובאו כאן יעמדו בראש ובראשונה על העד הקופטי. עדים ערביים וגעזיים ישמשו להשוואה, להשלמה ולתיקון במקום הצורך; חילופים והשלמות יובחנו, ולא ימוזגו בשתיקה אל תוך נוסח היסוד.</p>
+    <p>המדור נפתח לקראת פרסום החיבורים החדשים. הראשון שבהם יהיה <strong>צוואת אברהם</strong>; אחריו יוכלו להצטרף חיבורים ומסורות קופטיים נוספים.</p>
+  </header>
+
+  {% set langSlug = "coptic" %}
+  {% include "language-books.njk" %}
+
+  <nav class="bible-sections-nav" aria-label="ניווט בין לשונות הכתבים">
+    <a href="{{ '/texts/' | url }}" class="bible-sections-nav__back">← אל הספרייה</a>
+    <div class="bible-sections-nav__sections">
+      {% for otherSlug, otherLang in languages %}
+      {% if otherSlug != langSlug %}
+      <a href="{{ ('/texts/' + otherSlug + '/') | url }}" class="bible-sections-nav__link">{{ otherLang.label }}</a>
+      {% endif %}
+      {% endfor %}
+    </div>
+  </nav>
+</div>
