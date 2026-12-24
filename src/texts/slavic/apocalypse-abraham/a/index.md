@@ -72,3 +72,10 @@ description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פ
 - [נוסח ב׳]({{ '/texts/slavic/apocalypse-abraham/b/' | url }})
 - [נוסח ג׳ — הנוסח המובחר]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
 - [נוסח ד׳]({{ '/texts/slavic/apocalypse-abraham/d/' | url }})
+
+
+## מקורות
+
+* כתב־יד סילווסטרובסקי (המאה הי״ד), שבו נשתמרה רשימת היוחסין ופתיחת החיבור.
+* נ׳ טיכונרבוב, *Памятники отреченной русской литературы* (1863), נוסח א׳.
+* G. H. Box & J. I. Landsman, *The Apocalypse of Abraham* (London: SPCK, 1918).

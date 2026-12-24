@@ -31,9 +31,10 @@
         </p>
       {% endif %}
 
-      {% if chapterPages.length > 0 %}
+      {% set quickStartUrl = chapterPages[0].url if chapterPages.length > 0 else tocActionHref %}
+      {% if quickStartUrl %}
         <nav class="text-header__actions" aria-label="קריאה בחיבור">
-          <a href="{{ chapterPages[0].url | url }}" class="btn btn--primary">התחל קריאה ←</a>
+          <a href="{{ quickStartUrl | url }}" class="btn btn--primary">התחל קריאה ←</a>
           <a href="#table-of-contents" class="text-header__toc-link">תוכן העניינים</a>
         </nav>
       {% endif %}
