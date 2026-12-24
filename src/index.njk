@@ -81,6 +81,29 @@ bodyClass: home-page
         </section>
         {% endif %}
 
+    {% if updates.spotlightSecondary %}
+        <section class="home-current-focus" aria-labelledby="home-current-focus-secondary-title" data-home-current-focus-secondary="{{ updates.spotlightSecondary.id }}">
+          <div class="home-current-focus__intro">
+            <p class="home-current-focus__eyebrow">{{ updates.spotlightSecondary.eyebrow }}</p>
+            <h2 id="home-current-focus-secondary-title">{{ updates.spotlightSecondary.title }}</h2>
+            <p class="home-current-focus__summary">{{ updates.spotlightSecondary.summary }}</p>
+            <p class="home-current-focus__note">{{ updates.spotlightSecondary.note }}</p>
+            <div class="home-current-focus__actions">
+              <a class="home-current-focus__primary" href="{{ updates.spotlightSecondary.primaryLink.href | url }}" data-home-spotlight-secondary-primary="{{ updates.spotlightSecondary.primaryLink.id }}">{{ updates.spotlightSecondary.primaryLink.label }}</a>
+              <a class="home-current-focus__all-updates" href="{{ updates.spotlightSecondary.updatesLink.href | url }}">{{ updates.spotlightSecondary.updatesLink.label }} ←</a>
+            </div>
+          </div>
+          <div class="home-current-focus__works">
+            <h3>מסורות ישעיהו</h3>
+            <ul>
+              {% for link in updates.spotlightSecondary.links %}
+              <li><a href="{{ link.href | url }}" data-home-spotlight-secondary-link="{{ link.id }}">{{ link.label }}</a></li>
+              {% endfor %}
+            </ul>
+          </div>
+        </section>
+        {% endif %}
+
     <p class="home-collection-stats" aria-label="היקף הקטלוג">
       <strong>{{ libraryStats.total }} חיבורים בקטלוג</strong>
       <span>{{ libraryStats.inPrep }} בהכנה</span>
