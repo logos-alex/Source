@@ -1,21 +1,26 @@
 ---
 layout: category-page.njk
-title: "חזון דניאל הארבעה-עשר (ספר דניאל הקופטי)"
+title: "חזון דניאל הארבעה־עשר (ספר דניאל הקופטי)"
 book: chazon-daniel-kopti
 version: main
 source: arabic
 figure: daniel
 pageNumber: 0
 draft: false
-comingSoon: true
+comingSoon: false
+customToc: true
+permalink: /texts/arabic/chazon-daniel-kopti/
+description: "החזון הארבעה־עשר לדניאל, על פי כתב־יד British Library Or. 1314 ובהשלמות מוצהרות מעדי הנוסח הקופטיים."
 tags:
   - arabic
   - daniel
   - texts
-permalink: /texts/arabic/chazon-daniel-kopti/
-description: "חיבור המתאר את מלכות הישמעאלים ואת תשעה־עשר מלכיה. נשתמר בכתב־יד מן המאה ה־14. הועתק ללשון עברית מלשון ערבית."
 ---
 
-## חזון דניאל הארבעה-עשר (ספר דניאל הקופטי)
+## חזון דניאל הארבעה־עשר
 
-החיבור בהכנה. הטקסט יתווסף בהמשך.
+חיבור אפוקליפטי בערבית המיוחס לדניאל, המתאר את מלכות בני ישמעאל ואת תשעה־עשר מלכיהם, עד למפלת סארבידוס, הופעת גוג ומגוג וצורר המשיח. החיבור מכונה גם „ספר דניאל הקופטי” בשל זיקתו למסורת הקופטית.
+
+הנוסח העברי מבוסס על כתב־יד British Library Or. 1314; מקומות חסרים הושלמו לפי עדי הנוסח הקופטיים, וההשלמות והחילופים מסומנים בהערות.
+
+[לקריאת החזון והערות הנוסח]({{ '/texts/arabic/chazon-daniel-kopti/page-1/' | url }})
