@@ -55,9 +55,42 @@ description: "מסורת נבואית המיוחסת לדניאל, שנשתמר�
 
 הנוסח העברי שלפניכם הועמד ישירות מן הטקסט הסורי של כתב־היד, כפי שהונגש במאגר **CAL** (תת־טקסט 60406, על פי מהדורת מתיאס הנצה). התרגום שואף לשמר את קצב הפסוקים של המקור הסורי־ארמי, במידה שאפשר לעמוד עליהם, בעברית ספרותית־מסורתית ההולכת בדרכי לשון הפיוט, הנבואה והמדרש. חילוק היחידות לשלושים ושנים פרקים נקבע לנוחיות הקריאה והעיון, ובמקומות שבהם הלשון הסורית סתומה או מקוטעת פורשו הדברים בהערות.
 
-## פרקי החיבור
+<h3 id="table-of-contents">פרקי החיבור</h3>
 
-*(רשימת 32 הפרקים הקיימת באתר נשמרת כאן כמות שהיא)*
+1. [פרק א — פתיחת החזון וגלות ירושלים]({{ '/texts/aramaic/apoc-daniel-syriac/page-1/' | url }})
+2. [פרק ב — דניאל בגלות בבל וחכמתו]({{ '/texts/aramaic/apoc-daniel-syriac/page-2/' | url }})
+3. [פרק ג — סנחריב, דניאל וכורש וכיבוש בבל]({{ '/texts/aramaic/apoc-daniel-syriac/page-3/' | url }})
+4. [פרק ד — כלי המקדש וגניזתם בהר עילם]({{ '/texts/aramaic/apoc-daniel-syriac/page-4/' | url }})
+5. [פרק ה — מות כורש ועליית דריוש]({{ '/texts/aramaic/apoc-daniel-syriac/page-5/' | url }})
+6. [פרק ו — דריוש בירושלים וראשית החזיונות]({{ '/texts/aramaic/apoc-daniel-syriac/page-6/' | url }})
+7. [פרק ז — זמני הקץ ואותות השמים]({{ '/texts/aramaic/apoc-daniel-syriac/page-7/' | url }})
+8. [פרק ח — תהפוכות הארץ והים]({{ '/texts/aramaic/apoc-daniel-syriac/page-8/' | url }})
+9. [פרק ט — המלחמות והשלום העתיד לבוא]({{ '/texts/aramaic/apoc-daniel-syriac/page-9/' | url }})
+10. [פרק י — חשכת המאורות ואסונות הארץ]({{ '/texts/aramaic/apoc-daniel-syriac/page-10/' | url }})
+11. [פרק יא — מורי שקר וקריסת החברה]({{ '/texts/aramaic/apoc-daniel-syriac/page-11/' | url }})
+12. [פרק יב — חילופי העתים והפיכת המידות]({{ '/texts/aramaic/apoc-daniel-syriac/page-12/' | url }})
+13. [פרק יג — אותות הימים האחרונים]({{ '/texts/aramaic/apoc-daniel-syriac/page-13/' | url }})
+14. [פרק יד — בן בת לוי וסימניו]({{ '/texts/aramaic/apoc-daniel-syriac/page-14/' | url }})
+15. [פרק טו — תוארו של בן בת לוי ומחנה גוג ומגוג]({{ '/texts/aramaic/apoc-daniel-syriac/page-15/' | url }})
+16. [פרק טז — מעשי משיח השקר ומלכותו]({{ '/texts/aramaic/apoc-daniel-syriac/page-16/' | url }})
+17. [פרק יז — אותותיו ומופתיו של משיח השקר]({{ '/texts/aramaic/apoc-daniel-syriac/page-17/' | url }})
+18. [פרק יח — מפלת משיח השקר ופורענות הארץ]({{ '/texts/aramaic/apoc-daniel-syriac/page-18/' | url }})
+19. [פרק יט — רעידת הארץ ויום הדין]({{ '/texts/aramaic/apoc-daniel-syriac/page-19/' | url }})
+20. [פרק כ — הופעת האדון ורעד העולם]({{ '/texts/aramaic/apoc-daniel-syriac/page-20/' | url }})
+21. [פרק כא — בקיעת השמים והתגלות האדון]({{ '/texts/aramaic/apoc-daniel-syriac/page-21/' | url }})
+22. [פרק כב — ביאת מלך המשיח על ציון]({{ '/texts/aramaic/apoc-daniel-syriac/page-22/' | url }})
+23. [פרק כג — שערי הברזל וגילוי הישועה]({{ '/texts/aramaic/apoc-daniel-syriac/page-23/' | url }})
+24. [פרק כד — שלום העולם ורננת הבריאה]({{ '/texts/aramaic/apoc-daniel-syriac/page-24/' | url }})
+25. [פרק כה — ירושלים החדשה ותפארתה]({{ '/texts/aramaic/apoc-daniel-syriac/page-25/' | url }})
+26. [פרק כו — הקרן הראשונה ופתיחת הנסתרות]({{ '/texts/aramaic/apoc-daniel-syriac/page-26/' | url }})
+27. [פרק כז — הקרן השנייה וקיבוץ העצמות]({{ '/texts/aramaic/apoc-daniel-syriac/page-27/' | url }})
+28. [פרק כח — הקרן השלישית ותחיית המתים]({{ '/texts/aramaic/apoc-daniel-syriac/page-28/' | url }})
+29. [פרק כט — קיבוץ הגלויות ודרך הים]({{ '/texts/aramaic/apoc-daniel-syriac/page-29/' | url }})
+30. [פרק ל — העמים לפני המשיח וכיסא הצדק]({{ '/texts/aramaic/apoc-daniel-syriac/page-30/' | url }})
+31. [פרק לא — הכניסה בשערי האש]({{ '/texts/aramaic/apoc-daniel-syriac/page-31/' | url }})
+32. [פרק לב — החתימה וקיבוץ ישראל]({{ '/texts/aramaic/apoc-daniel-syriac/page-32/' | url }})
+
+
 
 ## מקורות
 
