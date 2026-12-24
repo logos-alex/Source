@@ -274,6 +274,22 @@
     "sourceLabel": "יוונית"
   },
   {
+    "id": "aliyat-yeshayahu",
+    "title": "עליית ישעיהו",
+    "lang": "geez",
+    "description": "חיבור המיוחס לישעיהו הנביא: מות הנביא בימי מנשה וחזיון עלייתו דרך שבעת השמים. הנוסח העברי מובא על פי מסורת געז, בהשוואה לעדים אתיופיים נוספים ולשרידים לטיניים.",
+    "versions": {
+      "main": {
+        "title": "נוסח געז",
+        "description": "נוסח עברי מלא על פי העד האוקספורדי, בהשוואה לעדי געז B ו־C ולשרידים הלטיניים."
+      }
+    },
+    "figure": "isaiah",
+    "comingSoon": false,
+    "sourceLang": "gez",
+    "sourceLabel": "געז"
+  },
+  {
     "id": "maasei-timotheos",
     "title": "מעשי טימותיוס הקדוש",
     "lang": "latin",
