@@ -1,10 +1,47 @@
 {
   "release": {
-    "series": "updates-v13",
-    "id": "homepage-focus-and-news-curation-2026-12-24",
+    "series": "updates-v14",
+    "id": "coptic-testaments-publication-2026-12-25",
     "minimumCardCount": 8
   },
   "items": [
+    {
+      "id": "three-fathers-coptic-editions-2026-12-25",
+      "title": "צוואות שלושת האבות — שלוש מהדורות חדשות",
+      "summary": "פורסמו לקריאה שלוש יחידות ממסורת צוואות האבות: צוואת אברהם על פי העד הבוהיירי והערבי, צוואת יצחק על פי העד הסהידי ובהשוואה לשלושה עדים נוספים, וצוואת יעקב על פי העד הבוהיירי ובהשוואה לעדים הערבי והגעזי. הפתיחה המשותפת המיוחסת לאתנסיוס מובאת בנפרד; חילופי העדים והשלמות מתועדים במבואות ובהערות.",
+      "dateLabel": "25 בדצמבר 2026",
+      "pubDateRFC822": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "category": "חטיבת חיבורים חדשה",
+      "flags": [
+        "content",
+        "coptic",
+        "testaments",
+        "new-text",
+        "multilingual-witnesses"
+      ],
+      "links": [
+        {
+          "id": "testament-abraham-coptic",
+          "href": "/texts/coptic/tsavaat-avraham/",
+          "label": "צוואת אברהם"
+        },
+        {
+          "id": "testament-isaac-coptic",
+          "href": "/texts/coptic/tsavaat-yitzchak/",
+          "label": "צוואת יצחק"
+        },
+        {
+          "id": "testament-jacob-coptic",
+          "href": "/texts/coptic/tsavaat-yaakov/",
+          "label": "צוואת יעקב"
+        },
+        {
+          "id": "athanius-prologue",
+          "href": "/texts/coptic/athanasius-prologue/",
+          "label": "פתיחת אתנסיוס"
+        }
+      ]
+    },
     {
       "id": "aliyat-yeshayahu-geez-2026-12-24",
       "title": "עליית ישעיהו — חיבור שלם ממסורת געז",
