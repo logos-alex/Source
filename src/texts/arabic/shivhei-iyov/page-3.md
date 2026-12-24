@@ -9,6 +9,9 @@ pageNumber: 3
 draft: false
 comingSoon: false
 permalink: /texts/arabic/shivhei-iyov/page-3/
+notes:
+  - >-
+    **„קשה לך לבעוט בדרבנות”** — רמז לדברי ישוע אל שאול בדרך לדמשק: „קשה לך לבעוט בדרבנות” (מעשי השליחים כ״ו,יד).
 tags:
   - texts
   - arabic

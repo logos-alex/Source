@@ -1,8 +1,8 @@
-# אפוקריפה — בית המדרש הווירטואלי לכתבים גנוזים
+# אפוקריפה — בית המדרש לספרים חיצוניים
 
 ## 📖 Project Overview
 
-ספרייה עברית של ספרים חיצוניים, חזיונות ומסורות קדומות שנשתמרו בלשונות שונות ובכתבי־יד. האתר מציג תרגומים, נוסחים, מבואות וביאורים מתוך העדים והמהדורות ששרדו.
+ספרייה עברית של ספרים חיצוניים, חזיונות ומסורות חוץ־תנ״כיות שנשתמרו בלשונות שונות ובכתבי־יד. האתר מציג תרגומים, נוסחים, מבואות וביאורים מתוך העדים והמהדורות ששרדו.
 
 שני צירי המיון העיקריים: לפי ייחוס ולפי שפה. כל דף מיון מפריד בין שתי החטיבות הספרותיות: ספרים חיצוניים; אפוקריפים קטנים, מדרשים ומסורות יהודיות ונוצריות.
 
@@ -44,7 +44,6 @@ src/
 │   ├── slavic/apocalypse-abraham/      # parent index + a/ (21 pages) + b/ (25 pages)
 │   ├── aramaic/
 │   │   ├── apoc-daniel-syriac/         # 32 pages (parallel Syriac+Hebrew)
-│   │   ├── young-daniel-syriac/        # 7 pages (parallel)
 │   │   ├── clementine-r1/              # 61 pages (parallel)
 │   │   ├── clementine-r2/              # 76 pages (parallel)
 │   │   ├── clementine-r3/              # 55 pages (parallel)
@@ -130,8 +129,7 @@ src/
 - **Total HTML pages built:** 720
 - **Sitemap URLs:** 717
 - **Pagefind indexed pages:** 661 (49,215 words)
-- **Books with chapters:** 25 (across 8 source languages)
-- **Books in index-only/coming-soon:** 1 (tsavaat-yeshua)
+- **Catalog records:** 55 (32 published, 23 in preparation; README snapshot of December 5, 2026)
 - **Source languages:** Hebrew, Slavic, Aramaic, Arabic, Greek, Armenian, Geez, Latin
 - **Attribution categories:** 7 (Abraham, Daniel, Enoch, Ezra, Isaiah, Zerubbabel, Talmidei Yeshua)
 - **CI verification scripts:** 16 (all pass)
@@ -207,5 +205,5 @@ Output dir: `_site/`
 
 ---
 
-**Last Updated:** December 1, 2026
-**Status:** ✅ All 16 CI checks pass · 717 URLs in sitemap · WCAG AA compliant
+**Last Updated:** December 5, 2026
+**Status:** Snapshot from December 5, 2026. For current catalog counts and project status, defer to `README.md`; rerun `npm run ci:verify` before making claims about CI or the generated sitemap.

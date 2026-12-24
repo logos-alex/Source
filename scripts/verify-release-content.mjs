@@ -108,6 +108,13 @@ try {
       updatesFile,
       failures,
     );
+    expectIncludes(
+      updatesHtml,
+      `id="${item.id}"`,
+      `update anchor '${item.id}'`,
+      updatesFile,
+      failures,
+    );
 
     const joinedFlags = (item.flags || []).join(" ");
     if (joinedFlags) {
@@ -222,7 +229,7 @@ try {
     'class="home-language-index"',
     "לפי שפה",
     "עברית",
-    "ארמית וסורית",
+    "ארמית",
     "מן האוסף",
     "אפוקריפים קטנים:",
     'class="home-closing-epigraph"',
@@ -230,6 +237,14 @@ try {
   ];
   for (const marker of markers) {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
+  }
+
+  const quotationIndex = home.indexOf('class="home-entry-quote"');
+  const descriptionIndex = home.indexOf('class="home-description"');
+  const focusIndex = home.indexOf('class="home-current-focus"');
+  if (!(quotationIndex >= 0 && quotationIndex < descriptionIndex && descriptionIndex < focusIndex)) {
+    console.error("❌ Homepage opening order must be quotation, description, then current focus");
+    failures.count += 1;
   }
 
   // המוקד הנוכחי בדף הבית חייב למשוך את נתוניו מעדכון פעיל ולחשוף את כל קישורי החיבורים.
@@ -606,20 +621,16 @@ try {
 }
 
 
- // מעשה יונה: הנוסח החדש מחולק לשש פרשות; אין להשאיר פרקים מן הנוסח הקודם.
+ // מעשה יונה: הנוסח הנוכחי מחולק לשתים־עשרה פרשות קריאה.
  try {
    const yonaIndexFile = "_site/texts/arabic/maase-yona/index.html";
    const yonaIndex = readBuiltFile(yonaIndexFile);
-   for (let i = 1; i <= 6; i++) {
+   for (let i = 1; i <= 12; i++) {
      expectIncludes(yonaIndex, `href="${withSitePrefix(`/texts/arabic/maase-yona/page-${i}/`)}"`, `Maase Yona section ${i} in table of contents`, yonaIndexFile, failures);
      const chapterFile = `_site/texts/arabic/maase-yona/page-${i}/index.html`;
-     if (!readBuiltFile(chapterFile)) { console.error(`❌ Missing new Maase Yona section: ${chapterFile}`); failures.count += 1; }
+     if (!readBuiltFile(chapterFile)) { console.error(`❌ Missing Maase Yona reading section: ${chapterFile}`); failures.count += 1; }
    }
-   for (let i = 7; i <= 12; i++) {
-     const obsoleteFile = `_site/texts/arabic/maase-yona/page-${i}/index.html`;
-     if (fs.existsSync(obsoleteFile)) { console.error(`❌ Obsolete Maase Yona page from previous version still exists: ${obsoleteFile}`); failures.count += 1; }
-   }
- } catch (error) { console.error(`❌ Maase Yona replacement verification: ${error.message}`); failures.count += 1; }
+ } catch (error) { console.error(`❌ Maase Yona verification: ${error.message}`); failures.count += 1; }
 
 if (failures.count > 0) {
   console.error(

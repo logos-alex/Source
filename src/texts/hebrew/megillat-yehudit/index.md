@@ -26,21 +26,17 @@ description: "מעשה עברי מימי הביניים על יהודית ויש
 
 הנוסח המובא כאן נשען על התעתיק הדיגיטלי שהכינו Aharon N. Varady ו־Isaac Gantwerk Mayer, הכולל ניקוד וטעמים; התרגום האנגלי הנלווה באותה מהדורה הוא מאת Susan Weingarten. לא ערכתי כאן תעתיק דיפלומטי חדש מול צילום כתב־היד. סימוני הניקוד והטעמים נשמרים כפי שנמסרו בתעתיק שעליו מבוססת הקריאה.
 
-הנוסח מסומן באחד־עשר פרקים. באתר הופרד כל פרק לעמוד קריאה משלו, תוך שמירת סדר הפרקים ורצף הטקסט. החלוקה לעמודים אינה משנה את נוסח החיבור ואינה מוסיפה לו פרקים.
+הנוסח מסומן באחד־עשר פרקים. באתר קובצו הפרקים בחמש יחידות קריאה רצופות: א׳–ב׳, ג׳–ד׳, ה׳–ו׳, ז׳–ח׳ וט׳–י״א. הקיבוץ נועד לשמור על רצף הקריאה; הוא אינו משנה את גבולות הפרקים או את סדרם.
 
 <h3 id="table-of-contents">פרקי המגילה</h3>
 
-1. [פרק א׳]({{ '/texts/hebrew/megillat-yehudit/page-1/' | url }})
-2. [פרק ב׳]({{ '/texts/hebrew/megillat-yehudit/page-2/' | url }})
-3. [פרק ג׳]({{ '/texts/hebrew/megillat-yehudit/page-3/' | url }})
-4. [פרק ד׳]({{ '/texts/hebrew/megillat-yehudit/page-4/' | url }})
-5. [פרק ה׳]({{ '/texts/hebrew/megillat-yehudit/page-5/' | url }})
-6. [פרק ו׳]({{ '/texts/hebrew/megillat-yehudit/page-6/' | url }})
-7. [פרק ז׳]({{ '/texts/hebrew/megillat-yehudit/page-7/' | url }})
-8. [פרק ח׳]({{ '/texts/hebrew/megillat-yehudit/page-8/' | url }})
-9. [פרק ט׳]({{ '/texts/hebrew/megillat-yehudit/page-9/' | url }})
-10. [פרק י׳]({{ '/texts/hebrew/megillat-yehudit/page-10/' | url }})
-11. [פרק יא׳]({{ '/texts/hebrew/megillat-yehudit/page-11/' | url }})
+### יחידות קריאה
+
+1. [פרקים א׳–ב׳ — פתיחה ומצוקת ירושלים]({{ '/texts/hebrew/megillat-yehudit/page-1/' | url }})
+2. [פרקים ג׳–ד׳ — גזרות המצור וצרות העיר]({{ '/texts/hebrew/megillat-yehudit/page-2/' | url }})
+3. [פרקים ה׳–ו׳ — תשובת ישראל ומוצא הישועה]({{ '/texts/hebrew/megillat-yehudit/page-3/' | url }})
+4. [פרקים ז׳–ח׳ — מצור אליפורני ויציאת יהודית]({{ '/texts/hebrew/megillat-yehudit/page-4/' | url }})
+5. [פרקים ט׳–י״א — מפלת אליפורני וישועת ירושלים]({{ '/texts/hebrew/megillat-yehudit/page-5/' | url }})
 
 ### מקורות
 

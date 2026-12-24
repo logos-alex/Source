@@ -6,6 +6,7 @@ book: maale-yeshayahu
 source: greek
 figure: isaiah
 pageNumber: 6
+appendix: true
 version: main
 draft: false
 comingSoon: false
