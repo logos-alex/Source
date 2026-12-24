@@ -101,3 +101,9 @@ description: "חזון אברהם, נוסח ב'. הועתק ללשון עברי�
 - [נוסח א׳]({{ '/texts/slavic/apocalypse-abraham/a/' | url }})
 - [נוסח ג׳ — הנוסח המובחר]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
 - [נוסח ד׳]({{ '/texts/slavic/apocalypse-abraham/d/' | url }})
+
+
+## מקורות
+
+* כתב־היד: פליאה וולוקולמסק, רשימה 549.
+* נ׳ טיכונרבוב, *Памятники отреченной русской литературы*, 1863.
