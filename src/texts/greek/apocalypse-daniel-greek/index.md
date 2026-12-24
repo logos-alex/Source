@@ -1,6 +1,6 @@
 ---
 layout: category-page.njk
-title: "אפוקליפסת דניאל (יוונית)"
+title: "אפוקליפסת דניאל היוונית"
 book: apocalypse-daniel-greek
 version: main
 source: greek
