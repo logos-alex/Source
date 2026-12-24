@@ -6,6 +6,7 @@ version: main
 source: greek
 figure: daniel
 pageNumber: 0
+tocActionHref: "/texts/greek/last-vision-daniel/koutloumousiou-217/"
 draft: false
 comingSoon: false
 customToc: true
