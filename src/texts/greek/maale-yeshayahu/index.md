@@ -58,6 +58,7 @@ description: "סיפור נבואתו של ישעיהו על מנשה, עליי�
 2. [פרק ב — המסע אל שבעת השמים וחזון העלייה](/Source/texts/greek/maale-yeshayahu/page-2/)
 3. [פרק ג — דברי התוכחה, מות חזקיהו ובריחת הנביא](/Source/texts/greek/maale-yeshayahu/page-3/)
 4. [פרק ד — הרדיפה, העינויים, נס השילוח ומות ישעיהו](/Source/texts/greek/maale-yeshayahu/page-4/)
+5. [נספח — מסורות יווניות על מות ישעיהו, קבורתו ומעיין השילוח (*חיי הנביאים*)](/Source/texts/greek/maale-yeshayahu/page-6/)
 
 ## מקורות
 
