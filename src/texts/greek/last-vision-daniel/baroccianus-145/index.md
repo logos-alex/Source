@@ -23,3 +23,7 @@ tags:
 העד היווני שבכתב־יד Baroccianus 145, דפים 31–32; איסטרין 1897, עמ׳ 140–142.
 
 [לקריאת הנוסח]({{ '/texts/greek/last-vision-daniel/baroccianus-145/page-1/' | url }})
+
+<h3 id="table-of-contents">תוכן הנוסח</h3>
+
+1. [נוסח ברוקליאנוס 145]({{ '/texts/greek/last-vision-daniel/baroccianus-145/page-1/' | url }})
