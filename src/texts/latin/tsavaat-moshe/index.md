@@ -58,8 +58,7 @@ description: "שחזור עברי של צוואת משה על פי העד הלט
 * Marek Parchem, “The Apocalyptic Character of the Testament of Moses,” *The Biblical Annals* 14/3 (2024), עמ׳ 461–480.
 * Todd R. Hanneken (ed.), *The Jubilees Palimpsest Project* — תיעוד הפלימפססט האמברוזיאני.
 
-<span id="table-of-contents"></span>
-## פרקי החיבור
+<h2 id="table-of-contents">פרקי החיבור</h2>
 
 1. [פרק א׳ — נאום משה וסקירת תולדות ישראל](/Source/texts/latin/tsavaat-moshe/page-1/)
 2. [פרק ב׳ — הכניסה לארץ וחטאי העם](/Source/texts/latin/tsavaat-moshe/page-2/)
