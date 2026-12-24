@@ -163,7 +163,23 @@ for (const check of [
   },
   {
     file: "_site/texts/coptic/index.html",
-    markers: ["כתבים בלשון הקופטית", "סהידית ובוהיירית", "העד הקופטי"],
+    markers: ["כתבים בלשון הקופטית", "סהידית ובוהיירית", "עדים קופטיים"],
+  },
+  {
+    file: "_site/texts/coptic/tsavaat-avraham/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-avraham/page-1/"', "מהדורה"],
+  },
+  {
+    file: "_site/texts/coptic/tsavaat-yitzchak/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-yitzchak/page-1/"', "סהידי"],
+  },
+  {
+    file: "_site/texts/coptic/tsavaat-yaakov/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-yaakov/page-1/"', "בוהיירי"],
+  },
+  {
+    file: "_site/texts/coptic/athanasius-prologue/index.html",
+    markers: ["פתיחת מימרת ניחום שלושת האבות", "אתנסיוס", "Vat. copt. 61"],
   },
   {
     file: "_site/texts/aramaic/apoc-daniel-syriac/index.html",
@@ -481,6 +497,7 @@ try {
     "greek/midrash-iyov-hanotzri",
     "slavic/apocalypse-abraham/c",
     "hebrew/dibre-hayamim-moshe",
+    "coptic/tsavaat-avraham",
     "armenian/vision-daniel-armenian",
     "aramaic/apoc-daniel-syriac",
     "greek/maase-shlomo-binyan-hamikdash",
