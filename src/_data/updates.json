@@ -66,81 +66,6 @@
   },
   "items": [
     {
-      "id": "maale-yeshayahu-greek-witness-notes-2026-12-24",
-      "title": "אגדת ישעיה היוונית — הבהרת חילופי העדים",
-      "summary": "הובהרו ההבדלים בין העד הפריזאי הקצר ובין הנוסח היווני המורחב ביחידות א׳ וד׳, ובנספח מסורות הקבורה הובחן במפורש בין לשון הרדקציה האנונימית ללשון רדקציית דורוטאוס. הנספח הקיים נשמר בשלמותו; לא נפתחו עמודים כפולים.",
-      "dateLabel": "24 בדצמבר 2026",
-      "pubDateRFC822": "Thu, 24 Dec 2026 00:00:00 GMT",
-      "category": "הגהת נוסח והערות",
-      "flags": [
-        "greek",
-        "isaiah",
-        "text-update",
-        "witnesses"
-      ],
-      "links": [
-        {
-          "id": "maale-yeshayahu-greek-index",
-          "href": "/texts/greek/maale-yeshayahu/",
-          "label": "לאגדת ישעיה היוונית"
-        },
-        {
-          "id": "maale-yeshayahu-appendix",
-          "href": "/texts/greek/maale-yeshayahu/page-6/",
-          "label": "לנספח קבורת ישעיהו ומעיין השילוח"
-        }
-      ]
-    },
-    {
-      "id": "armenian-daniel-revisions-2026-12-24",
-      "title": "חזון דניאל הארמני — תיקוני נוסח והבהרות",
-      "summary": "תוקנו כמה קריאות ותרגומים בחזון דניאל הארמני, הובהרו פרטים ברשימת המקומות ובפסוק ט׳, ונוספה למבוא הצעת התיארוך של לה פורטה לשנותיו האחרונות של זנון. מחלוקת המהדירים על לשון המקור נשמרה כמות שהיא.",
-      "dateLabel": "24 בדצמבר 2026",
-      "pubDateRFC822": "Thu, 24 Dec 2026 00:00:00 GMT",
-      "category": "תיקון נוסח והערות",
-      "flags": [
-        "content",
-        "armenian",
-        "daniel",
-        "text-update",
-        "apparatus"
-      ],
-      "links": [
-        {
-          "id": "armenian-daniel-revised",
-          "href": "/texts/armenian/vision-daniel-armenian/",
-          "label": "לחזון דניאל הארמני"
-        }
-      ]
-    },
-    {
-      "id": "aliyat-yeshayahu-geez-2026-12-24",
-      "title": "עליית ישעיהו — חיבור שלם ממסורת געז",
-      "summary": "הועלה נוסח עברי מלא בן אחד־עשר פרקים של *עליית ישעיהו*, על פי מסורת געז. החיבור כולל את סיפור מות ישעיהו בימי מנשה ואת חזיון עלייתו דרך שבעת השמים; הוא רשום כחיבור עצמאי ונבדל מן האגדה היוונית על הנביא.",
-      "dateLabel": "24 בדצמבר 2026",
-      "pubDateRFC822": "Thu, 24 Dec 2026 00:00:00 GMT",
-      "category": "חיבור חדש לקריאה",
-      "flags": [
-        "content",
-        "geez",
-        "isaiah",
-        "new-text",
-        "eleven-chapters"
-      ],
-      "links": [
-        {
-          "id": "aliyat-yeshayahu-intro",
-          "href": "/texts/geez/aliyat-yeshayahu/",
-          "label": "למבוא ולכל אחד־עשר הפרקים"
-        },
-        {
-          "id": "aliyat-yeshayahu-reading",
-          "href": "/texts/geez/aliyat-yeshayahu/page-1/",
-          "label": "לקריאה בפרק הראשון"
-        }
-      ]
-    },
-    {
       "id": "editorial-introductions-refresh-2026-12-24",
       "title": "מבואות, מקורות ותוכני עניינים — סבב עריכה רחב",
       "summary": "עודכנו או הוחלפו 39 עמודי מבוא, תוך שמירת נוסחי הקריאה והעדים הקיימים. הסבב הקיף בין השאר את מחזור דניאל בלשונותיו, ארבעת נוסחי חזון אברהם, מסירות צוואת נפתלי, צוואות האבות, ספר אליהו, מסורות משה ואהרן, מעשה מרים וישוע, יונה ואיוב, מגילת אנטיוכוס ומחזור חנוכה, מעשה שלמה ומעשי טימותיוס. נוספו גם מבוא מלא למדרש פטירת אהרן ותוספות למבואות של שלושה חיבורים.",
@@ -173,6 +98,81 @@
           "id": "intro-aliyat-yeshayahu",
           "href": "/texts/geez/aliyat-yeshayahu/",
           "label": "עליית ישעיהו"
+        }
+      ]
+    },
+    {
+      "id": "aliyat-yeshayahu-geez-2026-12-24",
+      "title": "עליית ישעיהו — חיבור שלם ממסורת געז",
+      "summary": "הועלה נוסח עברי מלא בן אחד־עשר פרקים של *עליית ישעיהו*, על פי מסורת געז. החיבור כולל את סיפור מות ישעיהו בימי מנשה ואת חזיון עלייתו דרך שבעת השמים; הוא רשום כחיבור עצמאי ונבדל מן האגדה היוונית על הנביא.",
+      "dateLabel": "24 בדצמבר 2026",
+      "pubDateRFC822": "Thu, 24 Dec 2026 00:00:00 GMT",
+      "category": "חיבור חדש לקריאה",
+      "flags": [
+        "content",
+        "geez",
+        "isaiah",
+        "new-text",
+        "eleven-chapters"
+      ],
+      "links": [
+        {
+          "id": "aliyat-yeshayahu-intro",
+          "href": "/texts/geez/aliyat-yeshayahu/",
+          "label": "למבוא ולכל אחד־עשר הפרקים"
+        },
+        {
+          "id": "aliyat-yeshayahu-reading",
+          "href": "/texts/geez/aliyat-yeshayahu/page-1/",
+          "label": "לקריאה בפרק הראשון"
+        }
+      ]
+    },
+    {
+      "id": "armenian-daniel-revisions-2026-12-24",
+      "title": "חזון דניאל הארמני — תיקוני נוסח והבהרות",
+      "summary": "תוקנו כמה קריאות ותרגומים בחזון דניאל הארמני, הובהרו פרטים ברשימת המקומות ובפסוק ט׳, ונוספה למבוא הצעת התיארוך של לה פורטה לשנותיו האחרונות של זנון. מחלוקת המהדירים על לשון המקור נשמרה כמות שהיא.",
+      "dateLabel": "24 בדצמבר 2026",
+      "pubDateRFC822": "Thu, 24 Dec 2026 00:00:00 GMT",
+      "category": "תיקון נוסח והערות",
+      "flags": [
+        "content",
+        "armenian",
+        "daniel",
+        "text-update",
+        "apparatus"
+      ],
+      "links": [
+        {
+          "id": "armenian-daniel-revised",
+          "href": "/texts/armenian/vision-daniel-armenian/",
+          "label": "לחזון דניאל הארמני"
+        }
+      ]
+    },
+    {
+      "id": "maale-yeshayahu-greek-witness-notes-2026-12-24",
+      "title": "אגדת ישעיה היוונית — הבהרת חילופי העדים",
+      "summary": "הובהרו ההבדלים בין העד הפריזאי הקצר ובין הנוסח היווני המורחב ביחידות א׳ וד׳, ובנספח מסורות הקבורה הובחן במפורש בין לשון הרדקציה האנונימית ללשון רדקציית דורוטאוס. הנספח הקיים נשמר בשלמותו; לא נפתחו עמודים כפולים.",
+      "dateLabel": "24 בדצמבר 2026",
+      "pubDateRFC822": "Thu, 24 Dec 2026 00:00:00 GMT",
+      "category": "הגהת נוסח והערות",
+      "flags": [
+        "greek",
+        "isaiah",
+        "text-update",
+        "witnesses"
+      ],
+      "links": [
+        {
+          "id": "maale-yeshayahu-greek-index",
+          "href": "/texts/greek/maale-yeshayahu/",
+          "label": "לאגדת ישעיה היוונית"
+        },
+        {
+          "id": "maale-yeshayahu-appendix",
+          "href": "/texts/greek/maale-yeshayahu/page-6/",
+          "label": "לנספח קבורת ישעיהו ומעיין השילוח"
         }
       ]
     },
