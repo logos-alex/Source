@@ -59,6 +59,7 @@
 
     <!-- SEO & Meta Tags -->
     <meta name="description" content="{{ pageDescription }}">
+    {% if searchAliases %}<meta data-pagefind-meta="search_aliases:{{ searchAliases | join(' ') }}">{% endif %}
     <meta name="author" content="אפוקריפה">
     <meta name="robots" content="{% if robots %}{{ robots }}{% elif comingSoon %}noindex, follow{% else %}index, follow{% endif %}">
     <link rel="canonical" href="{{ canonicalUrl }}">
