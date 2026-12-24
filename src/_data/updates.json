@@ -23,7 +23,7 @@
         {
           "id": "aliyat-yeshayahu-intro",
           "href": "/texts/geez/aliyat-yeshayahu/",
-          "label": "למבוא ולכל אחד־עשר הפרקים"
+          "label": "עליית ישעיהו"
         },
         {
           "id": "aliyat-yeshayahu-reading",
@@ -418,18 +418,13 @@
     "primaryLink": {
       "id": "geez-isaiah-primary",
       "href": "/texts/geez/aliyat-yeshayahu/",
-      "label": "לקריאת עליית ישעיהו"
+      "label": "עליית ישעיהו"
     },
     "links": [
       {
-        "id": "spotlight-isaiah-geez",
-        "href": "/texts/geez/aliyat-yeshayahu/",
-        "label": "למבוא ולכל אחד־עשר הפרקים"
-      },
-      {
         "id": "spotlight-isaiah-greek",
         "href": "/texts/greek/maale-yeshayahu/",
-        "label": "אגדת ישעיה — המסורת היוונית"
+        "label": "אגדת ישעיה"
       }
     ],
     "updatesLink": {
