@@ -11,7 +11,7 @@ draft: false
 comingSoon: false
 customToc: true
 permalink: /texts/greek/last-vision-daniel/
-description: "שתי עריכות יווניות קרובות אך נבדלות של חזון אחרית הימים המיוחס לדניאל, שנשתמרו בכתבי־היד קוטלומוסיו 217 וברוקליאנוס 145."
+description: "שתי עריכות יווניות קרובות אך נבדלות של חזון אחרית הימים המיוחס לדניאל, שנשתמרו בכתבי־היד קוטלומוסיו 217 וברוקיאנוס 145."
 tags:
   - greek
   - daniel
