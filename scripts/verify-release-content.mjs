@@ -158,6 +158,14 @@ for (const check of [
     ],
   },
   {
+    file: "_site/by-language/index.html",
+    markers: [`href="${withSitePrefix("/texts/coptic/")}"`],
+  },
+  {
+    file: "_site/texts/coptic/index.html",
+    markers: ["כתבים בלשון הקופטית", "סהידית ובוהיירית", "העד הקופטי"],
+  },
+  {
     file: "_site/texts/aramaic/apoc-daniel-syriac/index.html",
     markers: ['id="comments-section"', 'id="disqus_thread"'],
   },
@@ -213,6 +221,9 @@ try {
   const catalogCount = JSON.parse(
     fs.readFileSync("src/_data/sources-catalog.json", "utf8"),
   ).length;
+  const languageCount = Object.keys(
+    JSON.parse(fs.readFileSync("src/_data/languages.json", "utf8")),
+  ).length;
   const markers = [
     'id="home-title"',
     'class="home-entry-quote"',
@@ -223,7 +234,7 @@ try {
     'class="home-collection-stats"',
     `${catalogCount} חיבורים`,
     "<span>ייחוסים</span>",
-    "8 לשונות מקור",
+    `${languageCount} לשונות מקור`,
     'class="home-figure-index"',
     "לפי ייחוס",
     'class="home-language-index"',
@@ -475,7 +486,17 @@ try {
     "greek/maase-shlomo-binyan-hamikdash",
   ];
 
+  const comingSoonIds = new Set(
+    JSON.parse(fs.readFileSync("src/_data/sources-catalog.json", "utf8"))
+      .filter((entry) => entry.comingSoon)
+      .map((entry) => entry.id),
+  );
+
   for (const bookPath of customTocPages) {
+    // A withdrawn work intentionally has no contents list while it is marked as in preparation.
+    const bookId = bookPath.split("/").at(-1);
+    if (comingSoonIds.has(bookId)) continue;
+
     const file = `_site/texts/${bookPath}/index.html`;
     const html = readBuiltFile(file);
     if (!html) {
