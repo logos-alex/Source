@@ -59,6 +59,7 @@
 
     <!-- SEO & Meta Tags -->
     <meta name="description" content="{{ pageDescription }}">
+    {% if searchAliases %}<meta data-pagefind-meta="search_aliases:{{ searchAliases | join(' ') }}">{% endif %}
     <meta name="author" content="אפוקריפה">
     <meta name="robots" content="{% if robots %}{{ robots }}{% elif comingSoon %}noindex, follow{% else %}index, follow{% endif %}">
     <link rel="canonical" href="{{ canonicalUrl }}">
@@ -116,7 +117,8 @@
       "@context": "https://schema.org",
       "@type": "{{ jsonLdType }}",
       "name": "{% if bookTitle %}{{ bookTitle }} — {% endif %}{{ title }}",
-      "headline": {{ title | jsonify | safe }},
+      {% if searchAliases %}"alternateName": {{ searchAliases | jsonify | safe }},
+      {% endif %}      "headline": {{ title | jsonify | safe }},
       "description": {{ pageDescription | jsonify | safe }},
       "url": "{{ canonicalUrl }}",
       "inLanguage": "he",

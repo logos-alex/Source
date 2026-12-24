@@ -103,7 +103,7 @@ for (const [bookUrl, entries] of displayedTitlesByBookUrl.entries()) {
 
 // שם החיבור בכרטיס הרשימה חייב להיות גם שם עמודו שלו — תקן הבית §1 („אותו שם בדיוק בכל מקום”).
 // ההשוואה שלעיל משווה בין דפי רשימה בלבד, ולכן לא ראתה עקיפת כותרת ב-display-book-title
-// („חזון דניאל ארמי־סורי” בכרטיסים, מול „חזון דניאל הסורי־ארמי” בעמוד עצמו).
+// („חזון דניאל הארמי” בכרטיסים, מול „חזון דניאל הארמי” בעמוד עצמו).
 let comparedPages = 0;
 for (const [bookUrl, entries] of displayedTitlesByBookUrl) {
   const file = join(SITE_ROOT, bookUrl, "index.html");
