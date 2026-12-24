@@ -229,7 +229,7 @@ try {
     'class="home-language-index"',
     "לפי שפה",
     "עברית",
-    "ארמית וסורית",
+    "ארמית",
     "מן האוסף",
     "אפוקריפים קטנים:",
     'class="home-closing-epigraph"',
