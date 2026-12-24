@@ -24,3 +24,7 @@ tags:
 הנוסח העברי מבוסס על כתב־יד British Library Or. 1314; מקומות חסרים הושלמו לפי עדי הנוסח הקופטיים, וההשלמות והחילופים מסומנים בהערות.
 
 [לקריאת החזון והערות הנוסח]({{ '/texts/arabic/chazon-daniel-kopti/page-1/' | url }})
+
+<h3 id="table-of-contents">תוכן החזון</h3>
+
+1. [החזון והערות הנוסח]({{ '/texts/arabic/chazon-daniel-kopti/page-1/' | url }})
