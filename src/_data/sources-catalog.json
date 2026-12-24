@@ -524,38 +524,77 @@
     ]
   },
   {
-    "id": "tsavaat-yitzchak",
-    "title": "צוואת יצחק",
-    "lang": "arabic",
-    "description": "חיבור המיוחס ליצחק אבינו. הנוסח העברי הקודם הוסר לקראת הכנת נוסח מעודכן.",
+    "id": "tsavaat-avraham",
+    "title": "צוואת אברהם",
+    "lang": "coptic",
+    "sourceLabel": "קופטית — בוהיירית",
+    "description": "נוסח עברי על פי העד הבוהיירי השלם, בהשוואה לעד הערבי השלם ובעזרת העד הגעזי בחלקו האחרון.",
     "versions": {
       "main": {
-        "title": "נוסח עיקרי",
-        "description": "הנוסח הקודם הוסר; נוסח עברי מעודכן יובא בהמשך."
+        "title": "הנוסח הקופטי־ערבי",
+        "description": "נוסח עברי ערוך בעיקרו על פי Vat. copt. 61 ו־BnF Arabe 132; מן החלק השלישי מצטרף BnF Éthiopien 134 כעד משלים."
+      }
+    },
+    "figure": "abraham",
+    "comingSoon": false,
+    "witnessLanguages": {
+      "arabic": "עד ערבי שלם ששימש בהשוואה ובהשלמה לצד העד הבוהיירי.",
+      "geez": "עד משלים מן השליש האחרון של החיבור; ראשית כתב־היד קטועה."
+    },
+    "sources": [
+      "העד הבוהיירי — Vatican, Vat. copt. 61, ff. 144r–158v",
+      "העד הערבי — Paris, BnF Arabe 132, ff. 3v–11r",
+      "העד הגעזי — Paris, BnF Éthiopien 134, ff. 1r–5r (קטוע בראשו)"
+    ]
+  },
+  {
+    "id": "tsavaat-yitzchak",
+    "title": "צוואת יצחק",
+    "lang": "coptic",
+    "description": "נוסח עברי על פי העד הסהידי, בהשוואה לעדים הבוהיירי, הערבי והגעזי.",
+    "versions": {
+      "main": {
+        "title": "הנוסח הקופטי — ארבעה עדים",
+        "description": "הנוסח העברי נשען בעיקרו על Morgan M 577 (סהידי), בהצלבה עם Vat. copt. 61, BnF Arabe 132 ו־BnF Éthiopien 134."
       }
     },
     "figure": "yitzchak",
-    "comingSoon": true,
+    "comingSoon": false,
     "sources": [
-      "הנוסח הערבי — כתב-יד פאריס BnF Arabe 132 (מימרת ניחום שלושת האבות)"
-    ]
+      "העד הסהידי — Pierpont Morgan Library, M 577, ff. 12v–25v",
+      "העד הבוהיירי — Vatican, Vat. copt. 61, ff. 159r–172v",
+      "העד הערבי — Paris, BnF Arabe 132, ff. 11r–18v",
+      "העד הגעזי — Paris, BnF Éthiopien 134, ff. 5v–17v"
+    ],
+    "sourceLabel": "קופטית — סהידית (עד בסיס)",
+    "witnessLanguages": {
+      "arabic": "עד מקביל שלם ששימש להצלבה ולבירור קריאות.",
+      "geez": "עד מקביל שלם ששימש להצלבה ולבירור קריאות."
+    }
   },
   {
     "id": "tsavaat-yaakov",
     "title": "צוואת יעקב",
-    "lang": "arabic",
-    "description": "חיבור המיוחס ליעקב אבינו. הנוסח העברי הקודם הוסר לקראת הכנת נוסח מעודכן.",
+    "lang": "coptic",
+    "description": "נוסח עברי על פי העד הבוהיירי, בהשוואה לעדים הערבי והגעזי; קטעים שנשתמרו רק בבוהיירית נשמרו בגוף הנוסח.",
     "versions": {
       "main": {
-        "title": "נוסח עיקרי",
-        "description": "הנוסח הקודם הוסר; נוסח עברי מעודכן יובא בהמשך."
+        "title": "הנוסח הקופטי־ערבי־געזי",
+        "description": "הנוסח העברי נשען בעיקרו על Vat. copt. 61, בהצלבה עם BnF Arabe 132 ו־BnF Éthiopien 134."
       }
     },
     "figure": "yaakov",
-    "comingSoon": true,
+    "comingSoon": false,
     "sources": [
-      "ההומיליה על מיתת אברהם, יצחק ויעקב (ערבית)"
-    ]
+      "העד הבוהיירי — Vatican, Vat. copt. 61, ff. 173r–184v",
+      "העד הערבי — Paris, BnF Arabe 132, ff. 19r–24r",
+      "העד הגעזי — Paris, BnF Éthiopien 134, ff. 18r–27r"
+    ],
+    "sourceLabel": "קופטית — בוהיירית (עד בסיס)",
+    "witnessLanguages": {
+      "arabic": "עד מקביל שנבדק לצד העד הבוהיירי.",
+      "geez": "עד מקביל שנבדק לצד העד הבוהיירי."
+    }
   },
   {
     "id": "sefer-eliyahu",
