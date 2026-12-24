@@ -1,14 +1,14 @@
 ---
 layout: base.njk
 title: מה חדש
-description: "מה חדש באוצר אפוקריפה — חיבורים, נוסחים, תיקוני נוסח וחלוקות קריאה."
+description: "חיבורים חדשים, נוסחים מעודכנים ומאמרי עיון באוצר אפוקריפה."
 bodyClass: updates-page
 ---
 <div class="text-main updates-main">
   <header class="text-header">
     <p class="text-header__eyebrow">עדכונים</p>
     <h1>מה חדש באוצר</h1>
-    <p>כאן נרשמים חיבורים שנוספו לאוצר, נוסחים שהועמדו מחדש, חלוקות קריאה, הגהות ותיקונים — לפי סדר הזמן.</p>
+    <p>כאן מתפרסמים חיבורים חדשים שהועמדו לקריאה, מהדורות ונוסחים מעודכנים, ומאמרי עיון חדשים או מורחבים.</p>
   </header>
 
   <h2 class="updates-main__section-title">עדכונים אחרונים</h2>
@@ -38,25 +38,5 @@ bodyClass: updates-page
     {% endfor %}
   </div>
 
-  {% if updates.upcoming %}
-  <section class="upcoming-section" aria-labelledby="upcoming-heading">
-    <header class="upcoming-header">
-      <h2 id="upcoming-heading">{{ updates.upcoming.title }}</h2>
-      <p>{{ updates.upcoming.intro }}</p>
-    </header>
-    <div class="upcoming-groups">
-      {% for group in updates.upcoming.groups %}
-      <div class="upcoming-group">
-        <h3 class="upcoming-group__title">{{ group.source }}</h3>
-        <ul class="upcoming-group__list">
-          {% for text in group.texts %}
-          <li>{{ text }}</li>
-          {% endfor %}
-        </ul>
-      </div>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
 </div>
 
