@@ -24,3 +24,7 @@ tags:
 הנוסח העברי נערך על פי כתב־יד Paris, BnF Arabe 150, דפים 14–20, תוך השוואה למהדורת F. Macler משנת 1904. הערות הנוסח המצורפות מציינות תיקונים לקריאותיו של מקלר ומחלוקות בין העדים הערביים.
 
 [לקריאת החזון והערות הנוסח]({{ '/texts/arabic/chazon-daniel-aravi/page-1/' | url }})
+
+<h3 id="table-of-contents">תוכן החזון</h3>
+
+1. [החזון והערות הנוסח]({{ '/texts/arabic/chazon-daniel-aravi/page-1/' | url }})
