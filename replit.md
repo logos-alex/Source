@@ -176,17 +176,16 @@ Output dir: `_site/`
 
 ## 📝 Content Guidelines
 
-- All UI/navigation in Hebrew (RTL layout)
-- Traditional literary Hebrew and a beit-midrash voice; precise source descriptions and explanatory notes. Avoid PR and corporate boilerplate.
-- Editorial sacred-modern aesthetic (ivory/bronze/terracotta)
-- **CRITICAL**: Never rewrite or fabricate source text
-- Parallel layout for Aramaic books: split at `<h3>תרגום עברי</h3>` or `<hr>`
-- Frontmatter required for chapter pages: `title`, `book`, `pageNumber`, `source`, `figure`, `permalink`, `tags`
-- Frontmatter required for index pages: `title`, `book`, `source`, `figure`, `permalink`
-- `tags` must include `texts` for sitemap inclusion
-- Notes in YAML `notes:` block support inline markdown (`**bold**`, `*italic*`, `---`→`<hr>`)
+**חובה לקרוא לפני כל עבודה על תוכן:** `docs/PROJECT-MANIFEST.md` ואת `docs/content-guidelines-he.md`. המסמך השני הוא המקור המחייב והמפורט לקו העריכה; אין להסתפק בתקציר זה.
 
----
+- Present the works respectfully as ancient writings and extra-biblical traditions attributed to biblical figures and preserved through different witnesses and languages. Do not adopt a skeptical framing that treats the denial of attribution as the starting point.
+- Mention clear editing, adaptation, liturgical framing, and later Christian or other additions honestly, without dismissing older traditions preserved within the work.
+- Connect texts to Scripture, Second Temple literature, Talmud, midrash, piyyut, Kabbalah, and Jewish commentary where grounded. A parallel does not by itself prove direct borrowing; distinguish shared tradition from demonstrable dependence.
+- Every introduction should explain the work's contents, its witnesses/languages/collections/editions, and its echoes in the Jewish bookshelf.
+- State the actual textual basis; mark lacunae, truncations, supplements, and significant variants. Never invent manuscript facts or transmission routes.
+- Write dignified, clear Hebrew close to the beit-midrash tradition. Remove production notes such as OCR, anonymous scans, UI instructions, and template residue from published content.
+- Prefer manuscripts, printed witnesses, text editions, and reliable translations in source lists; avoid bloated bibliographies.
+- Never rewrite or fabricate source text. Preserve source-language distinctions and record editorial changes.
 
 ## 🔍 npm Scripts
 
