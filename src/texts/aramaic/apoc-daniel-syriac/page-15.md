@@ -20,36 +20,62 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-47:01  ונאמר על נפשה דאנּא אנּ&#95;א משיחא٠ נּפק מן כרסה דחויא ומן  
-47:02  מעְיהּ דאספס٠ עמה נאתון נטורְא סגיְאא ומְלאכא רורְבא٠  
-47:03  והלין אנְין אתוְתה וחזוא דחילא דקומתה٠  
-47:04  רישה רב וסַערה זרגנ٠  
-47:05  עיְנוהי זמרְן ופַרקתה חַסינא٠  
-47:06  גבְוהי רְמינ٠ חַדיה פתא٠  
-47:07  דרְעוהי ארְיכינ٠ וצבְעתה כרְינ٠  
-47:08  תרין לה קוקרְין באדנְוהי٠  
-47:09  ובסרא לה יתירא בגוהּ דאדנה٠  
-47:10  אף בסרא חַסירא٠  
-47:11  חזוה זעיף ותמיה וחמתנ٠  
-47:12  אף תמיה חזוא דקומתה٠  
-47:13  נתחזא איך ברקא בשמיא٠  
-47:14  ואיך למפאדא בית משריתא٠  
-47:15  עמה מרְכבתא דנורא ומשרְיתא דקרבא٠  
-47:16  קלילין מן נמרא רְכשוהי٠  
-47:17  וחַציפין מן דאיְבא דרמשא שליחְוהי٠  
-47:18  וקומתה רבא ורמא٠  
-47:19  ולעל מן טורְא טיפא٠  
-47:20  ועם ענְנא בשמיא משתויא٠  
-47:21  עמה חַילא דחוְותא ומשרְיתא דהנְדויא٠  
-47:22  הּידין נתפַתחון קדמוהי תרְעא דגרביא٠  
-47:23  ונפק חַילא מבגבל &#123;&#123;מ&#125;&#125;  
-47:24  וסוגאא דבנְי אגוג ומגוג٠  
-47:25  ורורבין טּב בקומְתהונ٠  
-47:26  וחַסינין בחַילהונ٠  
-47:27  וסגיְאין במשרְיתהונ٠
+<span class="verse-num" data-source-ref="47:01">א׳</span> ונאמר על נפשה דאנּא אנּ&#95;א משיחא٠ נּפק מן כרסה דחויא ומן    
+<span class="verse-num" data-source-ref="47:02">ב׳</span> מעְיהּ דאספס٠ עמה נאתון נטורְא סגיְאא ומְלאכא רורְבא٠    
+<span class="verse-num" data-source-ref="47:03">ג׳</span> והלין אנְין אתוְתה וחזוא דחילא דקומתה٠    
+<span class="verse-num" data-source-ref="47:04">ד׳</span> רישה רב וסַערה זרגנ٠    
+<span class="verse-num" data-source-ref="47:05">ה׳</span> עיְנוהי זמרְן ופַרקתה חַסינא٠    
+<span class="verse-num" data-source-ref="47:06">ו׳</span> גבְוהי רְמינ٠ חַדיה פתא٠    
+<span class="verse-num" data-source-ref="47:07">ז׳</span> דרְעוהי ארְיכינ٠ וצבְעתה כרְינ٠    
+<span class="verse-num" data-source-ref="47:08">ח׳</span> תרין לה קוקרְין באדנְוהי٠    
+<span class="verse-num" data-source-ref="47:09">ט׳</span> ובסרא לה יתירא בגוהּ דאדנה٠    
+<span class="verse-num" data-source-ref="47:10">י׳</span> אף בסרא חַסירא٠    
+<span class="verse-num" data-source-ref="47:11">י״א</span> חזוה זעיף ותמיה וחמתנ٠    
+<span class="verse-num" data-source-ref="47:12">י״ב</span> אף תמיה חזוא דקומתה٠    
+<span class="verse-num" data-source-ref="47:13">י״ג</span> נתחזא איך ברקא בשמיא٠    
+<span class="verse-num" data-source-ref="47:14">י״ד</span> ואיך למפאדא בית משריתא٠    
+<span class="verse-num" data-source-ref="47:15">ט״ו</span> עמה מרְכבתא דנורא ומשרְיתא דקרבא٠    
+<span class="verse-num" data-source-ref="47:16">ט״ז</span> קלילין מן נמרא רְכשוהי٠    
+<span class="verse-num" data-source-ref="47:17">י״ז</span> וחַציפין מן דאיְבא דרמשא שליחְוהי٠    
+<span class="verse-num" data-source-ref="47:18">י״ח</span> וקומתה רבא ורמא٠    
+<span class="verse-num" data-source-ref="47:19">י״ט</span> ולעל מן טורְא טיפא٠    
+<span class="verse-num" data-source-ref="47:20">כ׳</span> ועם ענְנא בשמיא משתויא٠    
+<span class="verse-num" data-source-ref="47:21">כ״א</span> עמה חַילא דחוְותא ומשרְיתא דהנְדויא٠    
+<span class="verse-num" data-source-ref="47:22">כ״ב</span> הּידין נתפַתחון קדמוהי תרְעא דגרביא٠    
+<span class="verse-num" data-source-ref="47:23">כ״ג</span> ונפק חַילא מבגבל &#123;&#123;מ&#125;&#125;    
+<span class="verse-num" data-source-ref="47:24">כ״ד</span> וסוגאא דבנְי אגוג ומגוג٠    
+<span class="verse-num" data-source-ref="47:25">כ״ה</span> ורורבין טּב בקומְתהונ٠    
+<span class="verse-num" data-source-ref="47:26">כ״ו</span> וחַסינין בחַילהונ٠    
+<span class="verse-num" data-source-ref="47:27">כ״ז</span> וסגיְאין במשרְיתהונ٠  
+
+
 
 ### תרגום עברי
 
-ונאמר על עצמו: „אני הוא המשיח”. הוא יוצא מכרס הנחש וממעיו של האספס. עמו יבואו שומרים רבים ומלאך גדול. אלה הם אותותיו ומראהו המבעית של גופו: ראשו גדול ושערו פרוע; עיניו בוהקות ופרקתו חזקה; גבותיו רמות וחזהו רחב. זרועותיו ארוכות ואצבעותיו קצרות. שתי קרניים לו באוזניו, ובתוך אוזנו בשר נוסף, ואף בשר חסר לו. מראהו זועף, מופלא ומבעית; אף קומתו תימהון.
-
-הוא ייראה כברק בשמים וכלפיד במחנה. עמו מרכבות אש ומחנה מלחמה; סוסיו קלים מן הנמרים, ושליחיו עזים מזאבי הערב. קומתו גדולה ורמה, מעל פסגת ההר, והוא מתנשא עם הענן בשמים. עמו חיל רב ומחנה גדול. אז ייפתחו לפניו שערי הצפון, ויצא חיל מבבל [במקום זה יש סימן חסר בנוסח], וסוג גדול מבני גוג ומגוג; הם גדולים מאוד בקומתם, חזקים בחילם ורבים במחנותיהם.
+<span class="verse-num" data-source-ref="47:01">א׳</span> ונאמר על עצמו: „אני הוא המשיח”.  
+<span class="verse-num" data-source-ref="47:02">ב׳</span> הוא יוצא מכרס הנחש  
+<span class="verse-num" data-source-ref="47:03">ג׳</span> וממעיו של האספס. עמו יבואו  
+<span class="verse-num" data-source-ref="47:04">ד׳</span> שומרים רבים ומלאך גדול.  
+<span class="verse-num" data-source-ref="47:05">ה׳</span> אלה הם אותותיו ומראהו המבעית של גופו:  
+<span class="verse-num" data-source-ref="47:06">ו׳</span> ראשו גדול ושערו פרוע;  
+<span class="verse-num" data-source-ref="47:07">ז׳</span> עיניו בוהקות ופרקתו חזקה;  
+<span class="verse-num" data-source-ref="47:08">ח׳</span> גבותיו רמות וחזהו רחב.  
+<span class="verse-num" data-source-ref="47:09">ט׳</span> זרועותיו ארוכות ואצבעותיו קצרות.  
+<span class="verse-num" data-source-ref="47:10">י׳</span> שתי קרניים לו באוזניו,  
+<span class="verse-num" data-source-ref="47:11">י״א</span> ובתוך אוזנו בשר נוסף,  
+<span class="verse-num" data-source-ref="47:12">י״ב</span> ואף בשר חסר לו.  
+<span class="verse-num" data-source-ref="47:13">י״ג</span> מראהו זועף, מופלא ומבעית;  
+<span class="verse-num" data-source-ref="47:14">י״ד</span> אף קומתו תימהון.  
+<span class="verse-num" data-source-ref="47:15">ט״ו</span> הוא ייראה כברק בשמים  
+<span class="verse-num" data-source-ref="47:16">ט״ז</span> וכלפיד במחנה.  
+<span class="verse-num" data-source-ref="47:17">י״ז</span> עמו מרכבות אש ומחנה מלחמה;  
+<span class="verse-num" data-source-ref="47:18">י״ח</span> סוסיו קלים מן הנמרים,  
+<span class="verse-num" data-source-ref="47:19">י״ט</span> ושליחיו עזים מזאבי הערב.  
+<span class="verse-num" data-source-ref="47:20">כ׳</span> קומתו גדולה ורמה,  
+<span class="verse-num" data-source-ref="47:21">כ״א</span> מעל פסגת ההר,  
+<span class="verse-num" data-source-ref="47:22">כ״ב</span> והוא מתנשא עם הענן בשמים.  
+<span class="verse-num" data-source-ref="47:23">כ״ג</span> עמו חיל רב ומחנה גדול.  
+<span class="verse-num" data-source-ref="47:24">כ״ד</span> אז ייפתחו לפניו שערי הצפון,  
+<span class="verse-num" data-source-ref="47:25">כ״ה</span> ויצא חיל מבבל [במקום זה יש סימן חסר בנוסח],  
+<span class="verse-num" data-source-ref="47:26">כ״ו</span> וסוג גדול מבני גוג ומגוג;  
+<span class="verse-num" data-source-ref="47:27">כ״ז</span> הם גדולים מאוד בקומתם, חזקים בחילם ורבים במחנותיהם.
