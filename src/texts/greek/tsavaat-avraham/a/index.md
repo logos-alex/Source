@@ -2,6 +2,7 @@
 layout: category-page.njk
 title: "צוואת אברהם — נוסח א׳ (הארוך)"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 version: a
 source: greek
 figure: abraham
