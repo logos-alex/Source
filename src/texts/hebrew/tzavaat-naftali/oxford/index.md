@@ -40,7 +40,10 @@ description: "מסירת אוקספורד של צוואת נפתלי, Bodleian L
 
 <h3 id="table-of-contents">גוף החיבור</h3>
 
-1. [צוואת נפתלי — נוסח אוקספורד]({{ '/texts/hebrew/tzavaat-naftali/oxford/page-1/' | url }})
+1. [חלק 1 — הפתיחה וחזון הכוכבים]({{ '/texts/hebrew/tzavaat-naftali/oxford/page-1/' | url }})
+2. [חלק 2 — חזון האנייה]({{ '/texts/hebrew/tzavaat-naftali/oxford/page-2/' | url }})
+3. [חלק 3 — דור הפלגה ובחירת אברהם]({{ '/texts/hebrew/tzavaat-naftali/oxford/page-3/' | url }})
+
 
 ## על הנוסח העברי המובא כאן
 

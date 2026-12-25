@@ -43,15 +43,21 @@ description: "נוסח יהודי מאוחר של מעשה יהודית מתוך
 
 ## על הנוסח העברי המובא כאן
 
-הנוסח העברי מובא כאן כלשונו מתוך **ספר חמדת ימים** (חלק המועדים, הלכות חנוכה, על פי הדפוסים הראשונים), כשהוא מחולק לארבע יחידות קריאה ומלווה בפיסוק בהיר ובהערות המשווה את שמותיו ולשונו מול [מגילת יהודית](/Source/texts/hebrew/megillat-yehudit/) ומול מסורות הוולגטה והשבעים.
+הנוסח העברי מובא כאן כלשונו מתוך **ספר חמדת ימים** (חלק המועדים, הלכות חנוכה, על פי הדפוסים הראשונים), כשהוא מחולק לתשעה פרקים, פרק נפרד לכל דף קריאה, ומלווה בפיסוק בהיר ובהערות המשוות את שמותיו ולשונו מול [מגילת יהודית](/Source/texts/hebrew/megillat-yehudit/) ומול מסורות הוולגטה והשבעים.
 
 <span id="table-of-contents"></span>
-## יחידות החיבור
+## פרקי החיבור
 
-1. [ספר חמדת ימים — חלק א׳](/Source/texts/hebrew/maase-yehudit/page-1/)
-2. [ספר חמדת ימים — חלק ב׳](/Source/texts/hebrew/maase-yehudit/page-2/)
-3. [ספר חמדת ימים — חלק ג׳](/Source/texts/hebrew/maase-yehudit/page-3/)
-4. [ספר חמדת ימים — חלק ד׳](/Source/texts/hebrew/maase-yehudit/page-4/)
+1. [פרק א׳ — פלישת אליפורני ומצורו על ירושלים]({{ '/texts/hebrew/maase-yehudit/page-1/' | url }})
+2. [פרק ב׳ — המצור, הרעב ותפילת ישראל]({{ '/texts/hebrew/maase-yehudit/page-2/' | url }})
+3. [פרק ג׳ — יהודית האלמנה ותפילתה]({{ '/texts/hebrew/maase-yehudit/page-3/' | url }})
+4. [פרק ד׳ — תפילת יהודית וקבלת שליחותה]({{ '/texts/hebrew/maase-yehudit/page-4/' | url }})
+5. [פרק ה׳ — יציאת יהודית אל מחנה האויב]({{ '/texts/hebrew/maase-yehudit/page-5/' | url }})
+6. [פרק ו׳ — משתה אליפורני וההזמנה ליהודית]({{ '/texts/hebrew/maase-yehudit/page-6/' | url }})
+7. [פרק ז׳ — נאום יהודית ותשועת ישראל]({{ '/texts/hebrew/maase-yehudit/page-7/' | url }})
+8. [פרק ח׳ — מפלת צבא אליפורני וביזת המחנה]({{ '/texts/hebrew/maase-yehudit/page-8/' | url }})
+9. [פרק ט׳ — התגיירות המלך וישראל]({{ '/texts/hebrew/maase-yehudit/page-9/' | url }})
+
 
 ## מקורות
 

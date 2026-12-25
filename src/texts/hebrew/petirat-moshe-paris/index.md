@@ -39,9 +39,12 @@ description: "קטע סיום מנוסח נוסף של מדרש פטירת מש�
 
 הנוסח העברי מועמד על פי כתב־יד **Paris, BnF, hébr. 710** כפי שהותקן במאגר האקדמיה ללשון העברית. ראשית הקטע מובאת מתוך שבר הקודקס כצורתו, תוך סימון הגבולות והחילופים העיקריים מול [נוסח פרמה](/Source/texts/hebrew/petirat-moshe-parma/) בהערות, בלא ניסיון להדביק לתוכו פתיחה זרה מעד אחר.
 
-<h2 id="table-of-contents">פרקי החיבור</h2>
+<h2 id="table-of-contents">יחידות הקריאה</h2>
 
-1. [קטע פטירת משה מנוסח פריז 710](/Source/texts/hebrew/petirat-moshe-paris/page-1/)
+1. [קטע 1 — ברכות משה וצערו על הארץ]({{ '/texts/hebrew/petirat-moshe-paris/page-1/' | url }})
+2. [קטע 2 — מאבקו של משה במלאך המוות]({{ '/texts/hebrew/petirat-moshe-paris/page-2/' | url }})
+3. [קטע 3 — קבלת נשמת משה וקבורתו]({{ '/texts/hebrew/petirat-moshe-paris/page-3/' | url }})
+
 
 ## מקורות
 
