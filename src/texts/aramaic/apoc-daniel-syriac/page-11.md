@@ -20,40 +20,66 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-43:01  ונסגְין רְוחא ופגְעא٠  
-43:02  ונפקון למדודו בארעא ולמחבלו בגוהּ٠  
-43:03  בזבְנא הּנון חכמתא על ארעא תסגא٠  
-43:04  נבְיא דשוקרא ומְלפנא דדגלותא٠  
-43:05  ונַלפון יוְלפנא דזנְין זנְינ٠  
-43:06  ומנו דנהוא ביוְמתא הּנון מן חכיְמא ומן ספרְא  
-43:07  הּנון דלעל נדמונהּ למַלכותא הּי דשמיא٠ והדא מַלכותא לא  
-43:08  תתחזא להון אלא תתגלזי להּ מנהונ٠ וקושתא לבעְיוהי  
-43:09  נתחזא׃  
-43:10  ביוְמתא הּנון נהוא שגושיא איממא ולליא٠  
-43:11  והיכְלא רְמא נפלונ٠  
-43:12  ובנְינשא סגיְאא נאבדונ٠  
-43:13  ובניְנא רְמא נסתחפונ٠  
-43:14  וקברְא לעמורְיהון נהוונ٠  
-43:15  וקורְיא סגיְאתא בימא נשתקְלנ٠  
-43:16  ועמורְיהין בגרופיא נאזלונ٠  
-43:17  בזבְנא הּנון נהוא גלוזיא בארעא٠  
-43:18  וטלומיא סגיאא٠  
-43:19  ובנְינשא דלא דילהון נהוון חּטפין ובּיזינ٠  
-43:20  ותסגא טעיותא בגוהּ דארעא٠  
-43:21  ושרירְתא נתדְגלנ٠  
-43:22  ודְגלתא נתהיְמננ٠  
-43:23  ושררא מן ארעא נעבר٠  
-43:24  ומלכְיהּ דארעא נדגלון ודּיְניהּ נשתחלפונ٠  
-43:25  למשַ&#123;ינ&#125;&lt;ני&gt;ו דינא זַכיא בממונא דעַולא٠  
-43:26  ונתחַבץ עלמא בחַובְוהי٠  
-43:27  ונשתגשון כלהון דירְוהי וכרְכוהי٠  
-43:28  ועתא על שורְא דמגדליְהון נתחזא٠  
-43:29  ונהוון מלֶין דגלותא
+<span class="verse-num" data-source-ref="43:01">א׳</span> ונסגְין רְוחא ופגְעא٠    
+<span class="verse-num" data-source-ref="43:02">ב׳</span> ונפקון למדודו בארעא ולמחבלו בגוהּ٠    
+<span class="verse-num" data-source-ref="43:03">ג׳</span> בזבְנא הּנון חכמתא על ארעא תסגא٠    
+<span class="verse-num" data-source-ref="43:04">ד׳</span> נבְיא דשוקרא ומְלפנא דדגלותא٠    
+<span class="verse-num" data-source-ref="43:05">ה׳</span> ונַלפון יוְלפנא דזנְין זנְינ٠    
+<span class="verse-num" data-source-ref="43:06">ו׳</span> ומנו דנהוא ביוְמתא הּנון מן חכיְמא ומן ספרְא    
+<span class="verse-num" data-source-ref="43:07">ז׳</span> הּנון דלעל נדמונהּ למַלכותא הּי דשמיא٠ והדא מַלכותא לא    
+<span class="verse-num" data-source-ref="43:08">ח׳</span> תתחזא להון אלא תתגלזי להּ מנהונ٠ וקושתא לבעְיוהי    
+<span class="verse-num" data-source-ref="43:09">ט׳</span> נתחזא׃    
+<span class="verse-num" data-source-ref="43:10">י׳</span> ביוְמתא הּנון נהוא שגושיא איממא ולליא٠    
+<span class="verse-num" data-source-ref="43:11">י״א</span> והיכְלא רְמא נפלונ٠    
+<span class="verse-num" data-source-ref="43:12">י״ב</span> ובנְינשא סגיְאא נאבדונ٠    
+<span class="verse-num" data-source-ref="43:13">י״ג</span> ובניְנא רְמא נסתחפונ٠    
+<span class="verse-num" data-source-ref="43:14">י״ד</span> וקברְא לעמורְיהון נהוונ٠    
+<span class="verse-num" data-source-ref="43:15">ט״ו</span> וקורְיא סגיְאתא בימא נשתקְלנ٠    
+<span class="verse-num" data-source-ref="43:16">ט״ז</span> ועמורְיהין בגרופיא נאזלונ٠    
+<span class="verse-num" data-source-ref="43:17">י״ז</span> בזבְנא הּנון נהוא גלוזיא בארעא٠    
+<span class="verse-num" data-source-ref="43:18">י״ח</span> וטלומיא סגיאא٠    
+<span class="verse-num" data-source-ref="43:19">י״ט</span> ובנְינשא דלא דילהון נהוון חּטפין ובּיזינ٠    
+<span class="verse-num" data-source-ref="43:20">כ׳</span> ותסגא טעיותא בגוהּ דארעא٠    
+<span class="verse-num" data-source-ref="43:21">כ״א</span> ושרירְתא נתדְגלנ٠    
+<span class="verse-num" data-source-ref="43:22">כ״ב</span> ודְגלתא נתהיְמננ٠    
+<span class="verse-num" data-source-ref="43:23">כ״ג</span> ושררא מן ארעא נעבר٠    
+<span class="verse-num" data-source-ref="43:24">כ״ד</span> ומלכְיהּ דארעא נדגלון ודּיְניהּ נשתחלפונ٠    
+<span class="verse-num" data-source-ref="43:25">כ״ה</span> למשַ&#123;ינ&#125;&lt;ני&gt;ו דינא זַכיא בממונא דעַולא٠    
+<span class="verse-num" data-source-ref="43:26">כ״ו</span> ונתחַבץ עלמא בחַובְוהי٠    
+<span class="verse-num" data-source-ref="43:27">כ״ז</span> ונשתגשון כלהון דירְוהי וכרְכוהי٠    
+<span class="verse-num" data-source-ref="43:28">כ״ח</span> ועתא על שורְא דמגדליְהון נתחזא٠    
+<span class="verse-num" data-source-ref="43:29">כ״ט</span> ונהוון מלֶין דגלותא  
+
+
 
 ### תרגום עברי
 
-יתרבו רוחות ופגעים, וייצאו לנדוד בארץ ולהשחית בקרבה. בזמן ההוא תרבה החכמה בארץ, אך נביאי שקר ומורי מרמה ילמדו תורות שונות. ומי שיהיה בימים ההם מן החכמים ומן הסופרים, אשר מחשבתם כלפי מעלה אל המלכות ההיא של השמים, לא תיראה להם מלכות זו אלא אם תתגלה להם; והאמת תיראה למבקשים אותה.
-
-בימים ההם יהיה רעש ביום ובלילה. ההיכל הרם ייפול, אנשים רבים יאבדו, בניינים רמים ייהרסו וקברים יהיו למעונות יושביהם. ערים רבות ייעקרו אל הים, ויושביהן ייסחפו בשיטפון.
-
-בזמן ההוא יהיה גזל בארץ ועושק רב. בני אדם יחטפו ויבזזו רכוש שאינו שלהם. התעות תרבה בארץ; האמת תתעוות והשקר ייחשב נאמן. הצדק יעבור מן הארץ. מלכי הארץ יטעו ודיניהם יתחלפו: הם יחליפו דין זכאי בממון עוול. העולם ייכבש בחטאיו, וכל יושבי הארץ ועריה יזדעזעו. אש תיראה על חומות מגדליהם ודברי מרמה יישמעו.
+<span class="verse-num" data-source-ref="43:01">א׳</span> יתרבו רוחות ופגעים,  
+<span class="verse-num" data-source-ref="43:02">ב׳</span> וייצאו לנדוד בארץ ולהשחית בקרבה.  
+<span class="verse-num" data-source-ref="43:03">ג׳</span> בזמן ההוא תרבה החכמה בארץ,  
+<span class="verse-num" data-source-ref="43:04">ד׳</span> אך נביאי שקר ומורי מרמה  
+<span class="verse-num" data-source-ref="43:05">ה׳</span> ילמדו תורות שונות.  
+<span class="verse-num" data-source-ref="43:06">ו׳</span> ומי שיהיה בימים ההם מן החכמים ומן הסופרים,  
+<span class="verse-num" data-source-ref="43:07">ז׳</span> אשר מחשבתם כלפי מעלה אל המלכות ההיא של השמים,  
+<span class="verse-num" data-source-ref="43:08">ח׳</span> לא תיראה להם מלכות זו אלא אם תתגלה להם;  
+<span class="verse-num" data-source-ref="43:09">ט׳</span> והאמת תיראה למבקשים אותה.  
+<span class="verse-num" data-source-ref="43:10">י׳</span> בימים ההם יהיה רעש ביום ובלילה.  
+<span class="verse-num" data-source-ref="43:11">י״א</span> ההיכל הרם ייפול,  
+<span class="verse-num" data-source-ref="43:12">י״ב</span> אנשים רבים יאבדו,  
+<span class="verse-num" data-source-ref="43:13">י״ג</span> בניינים רמים ייהרסו  
+<span class="verse-num" data-source-ref="43:14">י״ד</span> וקברים יהיו למעונות יושביהם.  
+<span class="verse-num" data-source-ref="43:15">ט״ו</span> ערים רבות ייעקרו אל הים,  
+<span class="verse-num" data-source-ref="43:16">ט״ז</span> ויושביהן ייסחפו בשיטפון.  
+<span class="verse-num" data-source-ref="43:17">י״ז</span> בזמן ההוא יהיה גזל בארץ  
+<span class="verse-num" data-source-ref="43:18">י״ח</span> ועושק רב.  
+<span class="verse-num" data-source-ref="43:19">י״ט</span> בני אדם יחטפו ויבזזו רכוש שאינו שלהם.  
+<span class="verse-num" data-source-ref="43:20">כ׳</span> התעות תרבה בארץ;  
+<span class="verse-num" data-source-ref="43:21">כ״א</span> האמת תתעוות  
+<span class="verse-num" data-source-ref="43:22">כ״ב</span> והשקר ייחשב נאמן.  
+<span class="verse-num" data-source-ref="43:23">כ״ג</span> הצדק יעבור מן הארץ.  
+<span class="verse-num" data-source-ref="43:24">כ״ד</span> מלכי הארץ יטעו ודיניהם יתחלפו:  
+<span class="verse-num" data-source-ref="43:25">כ״ה</span> הם יחליפו דין זכאי בממון עוול.  
+<span class="verse-num" data-source-ref="43:26">כ״ו</span> העולם ייכבש בחטאיו,  
+<span class="verse-num" data-source-ref="43:27">כ״ז</span> וכל יושבי הארץ ועריה יזדעזעו.  
+<span class="verse-num" data-source-ref="43:28">כ״ח</span> אש תיראה על חומות מגדליהם  
+<span class="verse-num" data-source-ref="43:29">כ״ט</span> ודברי מרמה יישמעו.

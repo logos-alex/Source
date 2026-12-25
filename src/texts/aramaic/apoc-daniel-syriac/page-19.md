@@ -20,43 +20,68 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-50:01  וסגיְאא כרְכא ומדינְתא בית מעמרא לחיות בַרא נהוְינ٠  
-50:02  ובהיְכלא דמְ&#95;לכא ובניְנא רורְבא ירורְא נקנְנ٠  
-50:03  ונְצא וצפרא נח&#95;לדון ונבזעונ٠  
-50:04  ואנְשא בצירְא ודליְלא נשתחרונ٠  
-50:05  וברְישי טורְא נהוון מדירינ٠  
-50:06  בק&#95;נטא רבא ובדחלתא סגיאתא٠  
-50:07  ונהוא שליא בארעא פלגות שבועא זעורא٠  
-50:08  ומנין שנְיא נתבַינון מנה٠  
-50:09  ושולם זבְנא ואתוְתא נתבַינון מנה בזבן דנהוא٠  
-50:10  ונקרוב ק&#95;צא לסופה דעלמא٠  
-50:11  מא דקרב זבנא דחרתא דיוְמתא٠  
-50:12  ונהוא בשולם חרתא דקצה דעלמא٠  
-50:13  ותצטרא ארעא ותתבַזעי٠  
-50:14  ונתרדון סמכְיהּ דארעא מן לתחת٠  
-50:15  וסיְמתא דנורא נתפתחונ٠  
-50:16  וטורְא ורְמתא בגוהּ נתהגמונ٠  
-50:17  ובפחְתא עמיְקא נשתדונ٠  
-50:18  ומַנו נהו&#95;א ביומא הּו٠  
-50:19  נפקוד ומַנו נשתכח בה בעדנא הּו٠  
-50:20  כד משַרא למתחזיו זקיפא רבא٠  
-50:21  ודחילא דאלה אלהְין ומרא מרְונ׃  
-50:22  ונהוא ביומא הּו  
-50:23  נפקוד מריא לארבע רְוחי שמיא ל&#95;משבו בזועא רבא٠  
-50:24  ובזועא ובמשְבא תקיְפא٠  
-50:25  הּידין נתכנְשן ענְנא תקיְפא ודחיְלתא מנכל סוְפי שמיא٠  
-50:26  ומְלאכא דשמיא ברְישיהונ٠  
-50:27  ורהטא תכיבא נּלבכון בארְבע רְוחי עלמא٠  
-50:28  ונּפקון ברְקא סגיְאא ורְעמא תקיְפא ודחיְלא٠  
-50:29  ונַדחלוניהי לעלמא כלה٠  
-50:30  אף נס&#95;תרְקן ענְנא דרקיעא
+<span class="verse-num" data-source-ref="50:01">א׳</span> וסגיְאא כרְכא ומדינְתא בית מעמרא לחיות בַרא נהוְינ٠    
+<span class="verse-num" data-source-ref="50:02">ב׳</span> ובהיְכלא דמְ&#95;לכא ובניְנא רורְבא ירורְא נקנְנ٠    
+<span class="verse-num" data-source-ref="50:03">ג׳</span> ונְצא וצפרא נח&#95;לדון ונבזעונ٠    
+<span class="verse-num" data-source-ref="50:04">ד׳</span> ואנְשא בצירְא ודליְלא נשתחרונ٠    
+<span class="verse-num" data-source-ref="50:05">ה׳</span> וברְישי טורְא נהוון מדירינ٠    
+<span class="verse-num" data-source-ref="50:06">ו׳</span> בק&#95;נטא רבא ובדחלתא סגיאתא٠    
+<span class="verse-num" data-source-ref="50:07">ז׳</span> ונהוא שליא בארעא פלגות שבועא זעורא٠    
+<span class="verse-num" data-source-ref="50:08">ח׳</span> ומנין שנְיא נתבַינון מנה٠    
+<span class="verse-num" data-source-ref="50:09">ט׳</span> ושולם זבְנא ואתוְתא נתבַינון מנה בזבן דנהוא٠    
+<span class="verse-num" data-source-ref="50:10">י׳</span> ונקרוב ק&#95;צא לסופה דעלמא٠    
+<span class="verse-num" data-source-ref="50:11">י״א</span> מא דקרב זבנא דחרתא דיוְמתא٠    
+<span class="verse-num" data-source-ref="50:12">י״ב</span> ונהוא בשולם חרתא דקצה דעלמא٠    
+<span class="verse-num" data-source-ref="50:13">י״ג</span> ותצטרא ארעא ותתבַזעי٠    
+<span class="verse-num" data-source-ref="50:14">י״ד</span> ונתרדון סמכְיהּ דארעא מן לתחת٠    
+<span class="verse-num" data-source-ref="50:15">ט״ו</span> וסיְמתא דנורא נתפתחונ٠    
+<span class="verse-num" data-source-ref="50:16">ט״ז</span> וטורְא ורְמתא בגוהּ נתהגמונ٠    
+<span class="verse-num" data-source-ref="50:17">י״ז</span> ובפחְתא עמיְקא נשתדונ٠    
+<span class="verse-num" data-source-ref="50:18">י״ח</span> ומַנו נהו&#95;א ביומא הּו٠    
+<span class="verse-num" data-source-ref="50:19">י״ט</span> נפקוד ומַנו נשתכח בה בעדנא הּו٠    
+<span class="verse-num" data-source-ref="50:20">כ׳</span> כד משַרא למתחזיו זקיפא רבא٠    
+<span class="verse-num" data-source-ref="50:21">כ״א</span> ודחילא דאלה אלהְין ומרא מרְונ׃    
+<span class="verse-num" data-source-ref="50:22">כ״ב</span> ונהוא ביומא הּו    
+<span class="verse-num" data-source-ref="50:23">כ״ג</span> נפקוד מריא לארבע רְוחי שמיא ל&#95;משבו בזועא רבא٠    
+<span class="verse-num" data-source-ref="50:24">כ״ד</span> ובזועא ובמשְבא תקיְפא٠    
+<span class="verse-num" data-source-ref="50:25">כ״ה</span> הּידין נתכנְשן ענְנא תקיְפא ודחיְלתא מנכל סוְפי שמיא٠    
+<span class="verse-num" data-source-ref="50:26">כ״ו</span> ומְלאכא דשמיא ברְישיהונ٠    
+<span class="verse-num" data-source-ref="50:27">כ״ז</span> ורהטא תכיבא נּלבכון בארְבע רְוחי עלמא٠    
+<span class="verse-num" data-source-ref="50:28">כ״ח</span> ונּפקון ברְקא סגיְאא ורְעמא תקיְפא ודחיְלא٠    
+<span class="verse-num" data-source-ref="50:29">כ״ט</span> ונַדחלוניהי לעלמא כלה٠    
+<span class="verse-num" data-source-ref="50:30">ל׳</span> אף נס&#95;תרְקן ענְנא דרקיעא  
+
+
 
 ### תרגום עברי
 
-ערים ומדינות רבות יהיו למקום משכן לחיות השדה. היכלי המלכים והבניינים הרמים ייהרסו. הנשרים והעופות יילכדו וייבקעו; העני והדל ישוחררו. בני אדם ישכנו בראשי ההרים בפחד גדול ובחרדה רבה.
-
-שלווה תהיה בארץ במשך מחצית שבוע קטן, ומניין השנים ייבחן ממנה. השלום, הזמן והאותות ייבחנו בזמן ההוא, ויתקרב הקץ לסוף העולם. כאשר יתקרב זמן האחרית, תתבקע הארץ ותיפער. יסודות הארץ יזדעזעו מלמטה, מקורות האש ייפתחו, ההרים והרמות ייבלעו בתוכה, והם יושלכו אל תהום עמוקה.
-
-מי יהיה ביום ההוא? מי יימצא בעת ההיא, כאשר תיראה זקיפה גדולה ונוראה — האל האלוהים ואדון האדונים?
-
-ביום ההוא יצווה האדון על ארבע רוחות השמים לנשוב ברעד גדול ובסערה חזקה. אז ייאספו עננים תקיפים ומפחידים מכל קצות השמים, ומלאכי השמים בראשם. מרוצה מהירה תגיע לארבע רוחות העולם, וייצאו ברקים רבים ורעמים תקיפים ומבהילים, ויפחידו את העולם כולו. אף ענני הרקיע ייקרעו.
+<span class="verse-num" data-source-ref="50:01">א׳</span> ערים ומדינות רבות יהיו למקום משכן לחיות השדה.  
+<span class="verse-num" data-source-ref="50:02">ב׳</span> היכלי המלכים והבניינים הרמים ייהרסו.  
+<span class="verse-num" data-source-ref="50:03">ג׳</span> הנשרים והעופות יילכדו וייבקעו;  
+<span class="verse-num" data-source-ref="50:04">ד׳</span> העני והדל ישוחררו.  
+<span class="verse-num" data-source-ref="50:05">ה׳</span> בני אדם ישכנו בראשי ההרים  
+<span class="verse-num" data-source-ref="50:06">ו׳</span> בפחד גדול ובחרדה רבה.  
+<span class="verse-num" data-source-ref="50:07">ז׳</span> שלווה תהיה בארץ במשך מחצית שבוע קטן,  
+<span class="verse-num" data-source-ref="50:08">ח׳</span> ומניין השנים ייבחן ממנה.  
+<span class="verse-num" data-source-ref="50:09">ט׳</span> השלום, הזמן והאותות ייבחנו בזמן ההוא,  
+<span class="verse-num" data-source-ref="50:10">י׳</span> ויתקרב הקץ לסוף העולם.  
+<span class="verse-num" data-source-ref="50:11">י״א</span> כאשר יתקרב זמן האחרית,  
+<span class="verse-num" data-source-ref="50:12">י״ב</span> תתבקע הארץ ותיפער.  
+<span class="verse-num" data-source-ref="50:13">י״ג</span> יסודות הארץ יזדעזעו מלמטה,  
+<span class="verse-num" data-source-ref="50:14">י״ד</span> מקורות האש ייפתחו,  
+<span class="verse-num" data-source-ref="50:15">ט״ו</span> ההרים והרמות ייבלעו בתוכה,  
+<span class="verse-num" data-source-ref="50:16">ט״ז</span> והם יושלכו אל תהום עמוקה.  
+<span class="verse-num" data-source-ref="50:17">י״ז</span> מי יהיה ביום ההוא?  
+<span class="verse-num" data-source-ref="50:18">י״ח</span> מי יימצא בעת ההיא,  
+<span class="verse-num" data-source-ref="50:19">י״ט</span> כאשר תיראה זקיפה גדולה ונוראה —  
+<span class="verse-num" data-source-ref="50:20">כ׳</span> האל האלוהים ואדון האדונים?  
+<span class="verse-num" data-source-ref="50:21">כ״א</span> ביום ההוא יצווה האדון  
+<span class="verse-num" data-source-ref="50:22">כ״ב</span> על ארבע רוחות השמים לנשוב ברעד גדול  
+<span class="verse-num" data-source-ref="50:23">כ״ג</span> ובסערה חזקה.  
+<span class="verse-num" data-source-ref="50:24">כ״ד</span> אז ייאספו עננים תקיפים ומפחידים מכל קצות השמים,  
+<span class="verse-num" data-source-ref="50:25">כ״ה</span> ומלאכי השמים בראשם.  
+<span class="verse-num" data-source-ref="50:26">כ״ו</span> מרוצה מהירה תגיע  
+<span class="verse-num" data-source-ref="50:27">כ״ז</span> לארבע רוחות העולם,  
+<span class="verse-num" data-source-ref="50:28">כ״ח</span> וייצאו ברקים רבים ורעמים תקיפים ומבהילים,  
+<span class="verse-num" data-source-ref="50:29">כ״ט</span> ויפחידו את העולם כולו.  
+<span class="verse-num" data-source-ref="50:30">ל׳</span> אף ענני הרקיע ייקרעו.

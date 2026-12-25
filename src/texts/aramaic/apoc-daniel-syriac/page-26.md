@@ -20,26 +20,42 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-57:17  הּידין חדותא בארעא תהוא  
-57:18  ופציחותא ברקיעא דשמיא٠  
-57:19  וקרנא קדמיתא מן רומא דשמיא תקרא٠  
-57:20  ושיפורא רבא מן &#123;מנ&#125; אורישלם נמַלל٠  
-57:21  ונשתמע קלה מן סוְפי ארעא עדמא לתהומא תחתיא٠  
-57:22  הּידין תתפתחי ארעא וחַילהּ  
-57:23  ונתחזְין שתאסְיהּ תחְתיתא٠  
-57:24  ונתפתח ימא  
-57:25  ומבוְעוהי תחְתיא נתגלונ٠  
-57:26  ונתגלון עמודְיהּ דארעא٠  
-58:01  ונתחזון סרְניהּ תחְתיא٠  
-58:02  ורקיעא דחשוכא תחתיא דעלוהי סימא ארעא٠  
-58:03  וימא ומעיְנא דנורא נתגְלינ٠  
-58:04  ואוצרְא דרוחא נתפתחונ٠  
-58:05  ומדם לא נשתבק בהּי שעתא דלא מתגלא٠  
-58:06  ונתח&#95;זא בארעא ובימא וברומא ובעומקא٠  
-58:07  ובשיול ובתהומא ובסוְפי רקיעא תחתיא׃
+<span class="verse-num" data-source-ref="57:17">א׳</span> הּידין חדותא בארעא תהוא    
+<span class="verse-num" data-source-ref="57:18">ב׳</span> ופציחותא ברקיעא דשמיא٠    
+<span class="verse-num" data-source-ref="57:19">ג׳</span> וקרנא קדמיתא מן רומא דשמיא תקרא٠    
+<span class="verse-num" data-source-ref="57:20">ד׳</span> ושיפורא רבא מן &#123;מנ&#125; אורישלם נמַלל٠    
+<span class="verse-num" data-source-ref="57:21">ה׳</span> ונשתמע קלה מן סוְפי ארעא עדמא לתהומא תחתיא٠    
+<span class="verse-num" data-source-ref="57:22">ו׳</span> הּידין תתפתחי ארעא וחַילהּ    
+<span class="verse-num" data-source-ref="57:23">ז׳</span> ונתחזְין שתאסְיהּ תחְתיתא٠    
+<span class="verse-num" data-source-ref="57:24">ח׳</span> ונתפתח ימא    
+<span class="verse-num" data-source-ref="57:25">ט׳</span> ומבוְעוהי תחְתיא נתגלונ٠    
+<span class="verse-num" data-source-ref="57:26">י׳</span> ונתגלון עמודְיהּ דארעא٠    
+<span class="verse-num" data-source-ref="58:01">י״א</span> ונתחזון סרְניהּ תחְתיא٠    
+<span class="verse-num" data-source-ref="58:02">י״ב</span> ורקיעא דחשוכא תחתיא דעלוהי סימא ארעא٠    
+<span class="verse-num" data-source-ref="58:03">י״ג</span> וימא ומעיְנא דנורא נתגְלינ٠    
+<span class="verse-num" data-source-ref="58:04">י״ד</span> ואוצרְא דרוחא נתפתחונ٠    
+<span class="verse-num" data-source-ref="58:05">ט״ו</span> ומדם לא נשתבק בהּי שעתא דלא מתגלא٠    
+<span class="verse-num" data-source-ref="58:06">ט״ז</span> ונתח&#95;זא בארעא ובימא וברומא ובעומקא٠    
+<span class="verse-num" data-source-ref="58:07">י״ז</span> ובשיול ובתהומא ובסוְפי רקיעא תחתיא׃  
+
+
 
 ### תרגום עברי
 
-אז תהיה שמחה בארץ ופתיחה ברקיע השמים. קרן ראשונה תקרא ממרום השמים, ושופר גדול מירושלים ידבר; קולו יישמע מקצות הארץ עד התהום התחתון.
-
-אז תיפתח הארץ וחילה, וייראו יסודותיה התחתונים; הים ומבועיו התחתונים ייפתחו, ועמודי הארץ יתגלו. ייראו סרניה התחתונים והרקיע התחתון של החושך אשר עליו הושמה הארץ. הים ומעיין האש יתגלו, ואוצרות הרוח ייפתחו. שום דבר לא יישאר נסתר באותה שעה: הכול ייראה בארץ, בים, ברום ובעומק, בשאול, בתהום ובקצות הרקיע התחתון.
+<span class="verse-num" data-source-ref="57:17">א׳</span> אז תהיה שמחה בארץ  
+<span class="verse-num" data-source-ref="57:18">ב׳</span> ופתיחה ברקיע השמים.  
+<span class="verse-num" data-source-ref="57:19">ג׳</span> קרן ראשונה תקרא ממרום השמים,  
+<span class="verse-num" data-source-ref="57:20">ד׳</span> ושופר גדול מירושלים ידבר;  
+<span class="verse-num" data-source-ref="57:21">ה׳</span> קולו יישמע מקצות הארץ עד התהום התחתון.  
+<span class="verse-num" data-source-ref="57:22">ו׳</span> אז תיפתח הארץ וחילה,  
+<span class="verse-num" data-source-ref="57:23">ז׳</span> וייראו יסודותיה התחתונים;  
+<span class="verse-num" data-source-ref="57:24">ח׳</span> הים ומבועיו התחתונים ייפתחו,  
+<span class="verse-num" data-source-ref="57:25">ט׳</span> ועמודי הארץ יתגלו.  
+<span class="verse-num" data-source-ref="57:26">י׳</span> ייראו סרניה התחתונים  
+<span class="verse-num" data-source-ref="58:01">י״א</span> והרקיע התחתון של החושך אשר עליו הושמה הארץ.  
+<span class="verse-num" data-source-ref="58:02">י״ב</span> הים ומעיין האש יתגלו,  
+<span class="verse-num" data-source-ref="58:03">י״ג</span> ואוצרות הרוח ייפתחו.  
+<span class="verse-num" data-source-ref="58:04">י״ד</span> שום דבר לא יישאר נסתר  
+<span class="verse-num" data-source-ref="58:05">ט״ו</span> באותה שעה:  
+<span class="verse-num" data-source-ref="58:06">ט״ז</span> הכול ייראה בארץ, בים, ברום ובעומק,  
+<span class="verse-num" data-source-ref="58:07">י״ז</span> בשאול, בתהום ובקצות הרקיע התחתון.

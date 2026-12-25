@@ -20,38 +20,62 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-59:01  ומן חשוכא ומן טורְא٠  
-59:02  ומן רְומא ומן רְמתא٠  
-59:03  ומן מבְועא٠  
-59:04  כל דמו וצורְא דהדמְא דבנְינשא  
-59:05  דעל אפְי ארעא אתחבלו נתכנשון ביומא הּו׃  
-59:06  הּידין קרנא תליתיתא מן שמיא תקרא٠  
-59:07  ושיפורא רבא מן אורישלם נמַלל٠  
-59:08  הּידין כלהון דמְכא נתתעירונ٠  
-59:09  ושכְיבי עפרא נקומונ٠  
-59:10  ועגינְי חשוכא לנוהרא נפקונ٠  
-59:11  הּידין נתפתחון שיְעא וטמרְא דבגו ארעא٠  
-59:12  ונפקון שכיבְי עפרא בחדא שעא٠  
-59:13  ונתפתחון קברְא ויגרְא בהּו יומא٠  
-59:14  ונקומון שכיבְיהון ונהלכון על אפְי ארעא٠  
-59:15  ובחד קלא נרימון אידְיהון ונשבחונ٠  
-59:16  כלהון מיְתא דח&#95;יו  
-59:17  ושכְיבא דקמו٠  
-59:18  ודמְכא דאתתעירו٠  
-59:19  ועגיְנא דאשתריו٠  
-59:20  ונשמע קלהון מן ימא וגזרְתא٠  
-59:21  ומן רְישי טורְא ורְמתא٠  
-59:22  ומן פקעְתא סגיְאתא٠  
-59:23  ומן ארְבע רְוחוהי דעלמא٠  
-59:24  ונאמרון כלהון בחד קלא٠  
-59:25  קדיש קדיש קדיש הּו מריא חַילתנא  
-59:26  דלית אכותך ולא איך עבּדְיכ٠  
-59:27  דמליא כלהּ ארעא תשבחְתכ٠
+<span class="verse-num" data-source-ref="59:01">א׳</span> ומן חשוכא ומן טורְא٠    
+<span class="verse-num" data-source-ref="59:02">ב׳</span> ומן רְומא ומן רְמתא٠    
+<span class="verse-num" data-source-ref="59:03">ג׳</span> ומן מבְועא٠    
+<span class="verse-num" data-source-ref="59:04">ד׳</span> כל דמו וצורְא דהדמְא דבנְינשא    
+<span class="verse-num" data-source-ref="59:05">ה׳</span> דעל אפְי ארעא אתחבלו נתכנשון ביומא הּו׃    
+<span class="verse-num" data-source-ref="59:06">ו׳</span> הּידין קרנא תליתיתא מן שמיא תקרא٠    
+<span class="verse-num" data-source-ref="59:07">ז׳</span> ושיפורא רבא מן אורישלם נמַלל٠    
+<span class="verse-num" data-source-ref="59:08">ח׳</span> הּידין כלהון דמְכא נתתעירונ٠    
+<span class="verse-num" data-source-ref="59:09">ט׳</span> ושכְיבי עפרא נקומונ٠    
+<span class="verse-num" data-source-ref="59:10">י׳</span> ועגינְי חשוכא לנוהרא נפקונ٠    
+<span class="verse-num" data-source-ref="59:11">י״א</span> הּידין נתפתחון שיְעא וטמרְא דבגו ארעא٠    
+<span class="verse-num" data-source-ref="59:12">י״ב</span> ונפקון שכיבְי עפרא בחדא שעא٠    
+<span class="verse-num" data-source-ref="59:13">י״ג</span> ונתפתחון קברְא ויגרְא בהּו יומא٠    
+<span class="verse-num" data-source-ref="59:14">י״ד</span> ונקומון שכיבְיהון ונהלכון על אפְי ארעא٠    
+<span class="verse-num" data-source-ref="59:15">ט״ו</span> ובחד קלא נרימון אידְיהון ונשבחונ٠    
+<span class="verse-num" data-source-ref="59:16">ט״ז</span> כלהון מיְתא דח&#95;יו    
+<span class="verse-num" data-source-ref="59:17">י״ז</span> ושכְיבא דקמו٠    
+<span class="verse-num" data-source-ref="59:18">י״ח</span> ודמְכא דאתתעירו٠    
+<span class="verse-num" data-source-ref="59:19">י״ט</span> ועגיְנא דאשתריו٠    
+<span class="verse-num" data-source-ref="59:20">כ׳</span> ונשמע קלהון מן ימא וגזרְתא٠    
+<span class="verse-num" data-source-ref="59:21">כ״א</span> ומן רְישי טורְא ורְמתא٠    
+<span class="verse-num" data-source-ref="59:22">כ״ב</span> ומן פקעְתא סגיְאתא٠    
+<span class="verse-num" data-source-ref="59:23">כ״ג</span> ומן ארְבע רְוחוהי דעלמא٠    
+<span class="verse-num" data-source-ref="59:24">כ״ד</span> ונאמרון כלהון בחד קלא٠    
+<span class="verse-num" data-source-ref="59:25">כ״ה</span> קדיש קדיש קדיש הּו מריא חַילתנא    
+<span class="verse-num" data-source-ref="59:26">כ״ו</span> דלית אכותך ולא איך עבּדְיכ٠    
+<span class="verse-num" data-source-ref="59:27">כ״ז</span> דמליא כלהּ ארעא תשבחְתכ٠  
+
+
 
 ### תרגום עברי
 
-כל גוויה וצורת עצמות האדם אשר נחבלו על פני הארץ ייאספו ביום ההוא.
-
-אז תקרא קרן שלישית מן השמים, ושופר גדול מירושלים ידבר. כל המתים יתעוררו, וישני עפר יקומו; אסירי החושך ייצאו לאור, ומחבואי הארץ ייפתחו. הקברים ייפתחו ביום ההוא, וישניהם יקומו וילכו על פני הארץ. בקול אחד יישאו ידיהם וישבחו.
-
-כל המתים שחיו, הישנים שקמו, הנמים שהתעוררו והעיוורים שנפקחו — קולם יישמע מן הים והאיים, מראשי ההרים והרמות, מן הבקעות הגדולות ומארבע רוחות העולם. כולם יאמרו בקול אחד: „קדוש, קדוש, קדוש הוא האדון צבאות; אין כמוך ואין כמעשיך; מלאה כל הארץ תהילתך”. עבדיך הגדולים ישבחוך וגבורתך מופלאה; ירוממו את שמך הגדול והנורא. אלה הם המתים שחיו, הישנים שקמו והנמים שהתעוררו.
+<span class="verse-num" data-source-ref="59:01">א׳</span> כל גוויה וצורת עצמות האדם  
+<span class="verse-num" data-source-ref="59:02">ב׳</span> אשר נחבלו על פני הארץ ייאספו ביום ההוא.  
+<span class="verse-num" data-source-ref="59:03">ג׳</span> אז תקרא קרן שלישית מן השמים,  
+<span class="verse-num" data-source-ref="59:04">ד׳</span> ושופר גדול מירושלים ידבר.  
+<span class="verse-num" data-source-ref="59:05">ה׳</span> כל המתים יתעוררו,  
+<span class="verse-num" data-source-ref="59:06">ו׳</span> וישני עפר יקומו;  
+<span class="verse-num" data-source-ref="59:07">ז׳</span> אסירי החושך ייצאו לאור,  
+<span class="verse-num" data-source-ref="59:08">ח׳</span> ומחבואי הארץ ייפתחו.  
+<span class="verse-num" data-source-ref="59:09">ט׳</span> הקברים ייפתחו ביום ההוא,  
+<span class="verse-num" data-source-ref="59:10">י׳</span> וישניהם יקומו וילכו על פני הארץ.  
+<span class="verse-num" data-source-ref="59:11">י״א</span> בקול אחד יישאו ידיהם וישבחו.  
+<span class="verse-num" data-source-ref="59:12">י״ב</span> כל המתים שחיו,  
+<span class="verse-num" data-source-ref="59:13">י״ג</span> הישנים שקמו,  
+<span class="verse-num" data-source-ref="59:14">י״ד</span> הנמים שהתעוררו  
+<span class="verse-num" data-source-ref="59:15">ט״ו</span> והעיוורים שנפקחו —  
+<span class="verse-num" data-source-ref="59:16">ט״ז</span> קולם יישמע מן הים והאיים,  
+<span class="verse-num" data-source-ref="59:17">י״ז</span> מראשי ההרים והרמות,  
+<span class="verse-num" data-source-ref="59:18">י״ח</span> מן הבקעות הגדולות  
+<span class="verse-num" data-source-ref="59:19">י״ט</span> ומארבע רוחות העולם.  
+<span class="verse-num" data-source-ref="59:20">כ׳</span> כולם יאמרו בקול אחד:  
+<span class="verse-num" data-source-ref="59:21">כ״א</span> „קדוש, קדוש, קדוש הוא האדון צבאות;  
+<span class="verse-num" data-source-ref="59:22">כ״ב</span> אין כמוך ואין כמעשיך;  
+<span class="verse-num" data-source-ref="59:23">כ״ג</span> מלאה כל הארץ תהילתך”.  
+<span class="verse-num" data-source-ref="59:24">כ״ד</span> עבדיך הגדולים ישבחוך וגבורתך מופלאה;  
+<span class="verse-num" data-source-ref="59:25">כ״ה</span> ירוממו את שמך הגדול והנורא.  
+<span class="verse-num" data-source-ref="59:26">כ״ו</span> אלה הם המתים שחיו, הישנים שקמו  
+<span class="verse-num" data-source-ref="59:27">כ״ז</span> והנמים שהתעוררו.

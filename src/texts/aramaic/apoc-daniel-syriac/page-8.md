@@ -20,39 +20,64 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-40:01  ותזוע ארעא וימא٠  
-40:02  ובנְינשא סגיְאא נפלונ٠  
-40:03  בזבְנא הּנון תהוא תוב טעיותא בגוהּ דארעא٠  
-40:04  וברא באבוהי נכ&#95;פור٠ ואחא באחוהי٠  
-40:05  אף רחמא ברחמה נדגל٠  
-40:06  ונשדיהּ אלהא לארעא٠  
-40:07  ביוְמתא הּנון נהוא כפנא רבא ומַותנא٠  
-40:08  ומרדא סגיאא٠ ושובא וירקנא٠  
-40:09  וחרבא וקַמצא וזַחלא٠  
-40:10  ונאכלון עסבהּ דארעא٠  
-40:11  ונהוא ביוְמתא הּנון חשוכא רבא ונכסא לארעא٠  
-40:12  ועמטנא לשרְבתא٠  
-40:13  ותבטני ארעא עתא٠  
-40:14  ותח&#95;בלי ותאלדי עַולא٠  
-40:15  ונתכלא טאלא מן שמיא٠  
-40:16  ומטרא מן ענְנא٠  
-40:17  ונורא מן שמיא٠  
-40:18  כְאפי ארעא תאכולי ותוקדי בכנְפיהּ דגרביא٠  
-40:19  ותהוא יּקדא יממא ולליא٠  
-40:20  ואכלא עפרא ועקרְא٠  
-40:21  וכְאפא ואיְלנא٠  
-40:22  ביוְמתא הּנון תשתגשי ארעא וימא٠  
-40:23  ונקומון עמְמא על עמְמא ומַלכותא על מַלכותא٠  
-40:24  ומדיְנתא על מדיְנתא٠  
-40:25  וחסיְנא דארעא  
-40:26  חד על חד נמרדונ٠  
-40:27  ביוְמתא הּנון נפקון מְלאכא לארְבע רְוחי שמיא٠  
-40:28  למעבדו פורענא דרוגזא מנ גוהּ דארעא٠
+<span class="verse-num" data-source-ref="40:01">א׳</span> ותזוע ארעא וימא٠    
+<span class="verse-num" data-source-ref="40:02">ב׳</span> ובנְינשא סגיְאא נפלונ٠    
+<span class="verse-num" data-source-ref="40:03">ג׳</span> בזבְנא הּנון תהוא תוב טעיותא בגוהּ דארעא٠    
+<span class="verse-num" data-source-ref="40:04">ד׳</span> וברא באבוהי נכ&#95;פור٠ ואחא באחוהי٠    
+<span class="verse-num" data-source-ref="40:05">ה׳</span> אף רחמא ברחמה נדגל٠    
+<span class="verse-num" data-source-ref="40:06">ו׳</span> ונשדיהּ אלהא לארעא٠    
+<span class="verse-num" data-source-ref="40:07">ז׳</span> ביוְמתא הּנון נהוא כפנא רבא ומַותנא٠    
+<span class="verse-num" data-source-ref="40:08">ח׳</span> ומרדא סגיאא٠ ושובא וירקנא٠    
+<span class="verse-num" data-source-ref="40:09">ט׳</span> וחרבא וקַמצא וזַחלא٠    
+<span class="verse-num" data-source-ref="40:10">י׳</span> ונאכלון עסבהּ דארעא٠    
+<span class="verse-num" data-source-ref="40:11">י״א</span> ונהוא ביוְמתא הּנון חשוכא רבא ונכסא לארעא٠    
+<span class="verse-num" data-source-ref="40:12">י״ב</span> ועמטנא לשרְבתא٠    
+<span class="verse-num" data-source-ref="40:13">י״ג</span> ותבטני ארעא עתא٠    
+<span class="verse-num" data-source-ref="40:14">י״ד</span> ותח&#95;בלי ותאלדי עַולא٠    
+<span class="verse-num" data-source-ref="40:15">ט״ו</span> ונתכלא טאלא מן שמיא٠    
+<span class="verse-num" data-source-ref="40:16">ט״ז</span> ומטרא מן ענְנא٠    
+<span class="verse-num" data-source-ref="40:17">י״ז</span> ונורא מן שמיא٠    
+<span class="verse-num" data-source-ref="40:18">י״ח</span> כְאפי ארעא תאכולי ותוקדי בכנְפיהּ דגרביא٠    
+<span class="verse-num" data-source-ref="40:19">י״ט</span> ותהוא יּקדא יממא ולליא٠    
+<span class="verse-num" data-source-ref="40:20">כ׳</span> ואכלא עפרא ועקרְא٠    
+<span class="verse-num" data-source-ref="40:21">כ״א</span> וכְאפא ואיְלנא٠    
+<span class="verse-num" data-source-ref="40:22">כ״ב</span> ביוְמתא הּנון תשתגשי ארעא וימא٠    
+<span class="verse-num" data-source-ref="40:23">כ״ג</span> ונקומון עמְמא על עמְמא ומַלכותא על מַלכותא٠    
+<span class="verse-num" data-source-ref="40:24">כ״ד</span> ומדיְנתא על מדיְנתא٠    
+<span class="verse-num" data-source-ref="40:25">כ״ה</span> וחסיְנא דארעא    
+<span class="verse-num" data-source-ref="40:26">כ״ו</span> חד על חד נמרדונ٠    
+<span class="verse-num" data-source-ref="40:27">כ״ז</span> ביוְמתא הּנון נפקון מְלאכא לארְבע רְוחי שמיא٠    
+<span class="verse-num" data-source-ref="40:28">כ״ח</span> למעבדו פורענא דרוגזא מנ גוהּ דארעא٠  
+
+
 
 ### תרגום עברי
 
-תרעד הארץ והים, ובני אדם רבים ייפלו. בזמנים ההם תהיה שוב תעות בארץ: בן יכפור באביו, אח באחיו ואף אוהב בחברו יבגוד. האלוהים ישליך את הארץ. בימים ההם יהיה רעב גדול ומוות, מרד רב, שרב וירקון, חרב, ארבה וזוחלים; ויאכלו את עשב הארץ.
-
-בימים ההם יהיה חושך גדול ויכסה את הארץ, וערפל את השבטים. הארץ תהרה עת, ותחבל ותלד עוול. הטל ייכלא מן השמים, המטר מן העננים והאש מן השמים. כאש תאכל הארץ ותבער בכנפי הצפון; תבער ביום ובלילה ותאכל עפר ושורש, אבנים ואילנות.
-
-בימים ההם תשתגע הארץ והים. עמים יקומו על עמים, ממלכה על ממלכה ומדינה על מדינה; גיבורי הארץ ימרדו איש באחיו. בימים ההם ייצאו מלאכים לארבע רוחות השמים לעשות פורענות וזעם מקרב הארץ.
+<span class="verse-num" data-source-ref="40:01">א׳</span> תרעד הארץ והים,  
+<span class="verse-num" data-source-ref="40:02">ב׳</span> ובני אדם רבים ייפלו.  
+<span class="verse-num" data-source-ref="40:03">ג׳</span> בזמנים ההם תהיה שוב תעות בארץ:  
+<span class="verse-num" data-source-ref="40:04">ד׳</span> בן יכפור באביו,  
+<span class="verse-num" data-source-ref="40:05">ה׳</span> אח באחיו  
+<span class="verse-num" data-source-ref="40:06">ו׳</span> ואף אוהב בחברו יבגוד.  
+<span class="verse-num" data-source-ref="40:07">ז׳</span> האלוהים ישליך את הארץ.  
+<span class="verse-num" data-source-ref="40:08">ח׳</span> בימים ההם יהיה רעב גדול ומוות,  
+<span class="verse-num" data-source-ref="40:09">ט׳</span> מרד רב, שרב וירקון,  
+<span class="verse-num" data-source-ref="40:10">י׳</span> חרב, ארבה וזוחלים;  
+<span class="verse-num" data-source-ref="40:11">י״א</span> ויאכלו את עשב הארץ.  
+<span class="verse-num" data-source-ref="40:12">י״ב</span> בימים ההם יהיה חושך גדול ויכסה את הארץ,  
+<span class="verse-num" data-source-ref="40:13">י״ג</span> וערפל את השבטים.  
+<span class="verse-num" data-source-ref="40:14">י״ד</span> הארץ תהרה עת,  
+<span class="verse-num" data-source-ref="40:15">ט״ו</span> ותחבל ותלד עוול.  
+<span class="verse-num" data-source-ref="40:16">ט״ז</span> הטל ייכלא מן השמים,  
+<span class="verse-num" data-source-ref="40:17">י״ז</span> המטר מן העננים  
+<span class="verse-num" data-source-ref="40:18">י״ח</span> והאש מן השמים.  
+<span class="verse-num" data-source-ref="40:19">י״ט</span> כאש תאכל הארץ ותבער בכנפי הצפון;  
+<span class="verse-num" data-source-ref="40:20">כ׳</span> תבער ביום ובלילה  
+<span class="verse-num" data-source-ref="40:21">כ״א</span> ותאכל עפר ושורש,  
+<span class="verse-num" data-source-ref="40:22">כ״ב</span> אבנים ואילנות.  
+<span class="verse-num" data-source-ref="40:23">כ״ג</span> בימים ההם תשתגע הארץ והים.  
+<span class="verse-num" data-source-ref="40:24">כ״ד</span> עמים יקומו על עמים, ממלכה על ממלכה  
+<span class="verse-num" data-source-ref="40:25">כ״ה</span> ומדינה על מדינה; גיבורי הארץ  
+<span class="verse-num" data-source-ref="40:26">כ״ו</span> ימרדו איש באחיו.  
+<span class="verse-num" data-source-ref="40:27">כ״ז</span> בימים ההם ייצאו מלאכים לארבע רוחות השמים  
+<span class="verse-num" data-source-ref="40:28">כ״ח</span> לעשות פורענות וזעם מקרב הארץ.

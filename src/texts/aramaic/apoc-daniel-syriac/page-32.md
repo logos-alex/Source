@@ -20,27 +20,40 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-63:01  הּידין נכנש מריא חַילתנא לכלהון גבְיא דיסראיל  
-63:02  ולכלהון מבדרְא דיהודא٠  
-63:03  ולכלה זרעה דאברהמ٠  
-63:04  ונעבד חלולא לצהיון  
-63:05  ומשתותא לאורישלמ٠  
-63:06  אף פַצחא וחדותא ותשבוחתא  
-63:07  ובוסמא דשלמא٠  
-63:08  ביוְמוהי דמשיחא בפורקנהּ דצהיונ٠  
-63:09  אף בכונשא דגלותא דיסראיל٠  
-63:10  וכלהון כאְנא וזדיְקא٠  
-63:11  ומפיסינן למשיחא מרן דנַשוא לן להּו קַומא דמן גבא דילה  
-63:12  דימינא٠ ונ&#95;חלוט לן בגוְדא דקדיְשוהי٠ ובסדרְא דחבְיבוהי٠  
-63:13  דרחמוהי ונטרו פוקְדנוהי٠ בטיבותה וברְחמוהי סגיְאא  
-63:14  לעלמעלמין אמינ׃  
-63:15  שלם גלינא תמיהא דאתגלי לדניאיל נב&#95;יא בארעא דעילם  
-63:16  ובפרס  
+<span class="verse-num" data-source-ref="63:01">א׳</span> הּידין נכנש מריא חַילתנא לכלהון גבְיא דיסראיל    
+<span class="verse-num" data-source-ref="63:02">ב׳</span> ולכלהון מבדרְא דיהודא٠    
+<span class="verse-num" data-source-ref="63:03">ג׳</span> ולכלה זרעה דאברהמ٠    
+<span class="verse-num" data-source-ref="63:04">ד׳</span> ונעבד חלולא לצהיון    
+<span class="verse-num" data-source-ref="63:05">ה׳</span> ומשתותא לאורישלמ٠    
+<span class="verse-num" data-source-ref="63:06">ו׳</span> אף פַצחא וחדותא ותשבוחתא    
+<span class="verse-num" data-source-ref="63:07">ז׳</span> ובוסמא דשלמא٠    
+<span class="verse-num" data-source-ref="63:08">ח׳</span> ביוְמוהי דמשיחא בפורקנהּ דצהיונ٠    
+<span class="verse-num" data-source-ref="63:09">ט׳</span> אף בכונשא דגלותא דיסראיל٠    
+<span class="verse-num" data-source-ref="63:10">י׳</span> וכלהון כאְנא וזדיְקא٠    
+<span class="verse-num" data-source-ref="63:11">י״א</span> ומפיסינן למשיחא מרן דנַשוא לן להּו קַומא דמן גבא דילה    
+<span class="verse-num" data-source-ref="63:12">י״ב</span> דימינא٠ ונ&#95;חלוט לן בגוְדא דקדיְשוהי٠ ובסדרְא דחבְיבוהי٠    
+<span class="verse-num" data-source-ref="63:13">י״ג</span> דרחמוהי ונטרו פוקְדנוהי٠ בטיבותה וברְחמוהי סגיְאא    
+<span class="verse-num" data-source-ref="63:14">י״ד</span> לעלמעלמין אמינ׃    
+<span class="verse-num" data-source-ref="63:15">ט״ו</span> שלם גלינא תמיהא דאתגלי לדניאיל נב&#95;יא בארעא דעילם    
+<span class="verse-num" data-source-ref="63:16">ט״ז</span> ובפרס    
+
+
 
 ### תרגום עברי
 
-אז יקבץ האדון צבאות את כל בחירי ישראל, את כל נפוצי יהודה ואת כל זרע אברהם. הוא יעשה חג לציון ומשתה לירושלים, אף חג הפסח, שמחה ותהילה ומשתה שלום. הדבר יהיה בימי המשיח, בפדות ציון ובקיבוץ גלות ישראל; וכולם יהיו ענווים וצדיקים.
-
-ומבקשים אנו את המשיח אדוננו, שיזכה אותנו לעמוד לימינו, ויצרף אותנו לגדודי קדושיו ולשורות ידידיו, אשר אהבוהו ושמרו את מצוותיו, בחסדו וברחמיו הרבים, לעולמי עולמים. אמן.
-
-תם הגילוי המופלא אשר נתגלה לדניאל הנביא בארץ עילם ובפרס.
+<span class="verse-num" data-source-ref="63:01">א׳</span> אז יקבץ האדון צבאות את כל בחירי ישראל,  
+<span class="verse-num" data-source-ref="63:02">ב׳</span> את כל נפוצי יהודה  
+<span class="verse-num" data-source-ref="63:03">ג׳</span> ואת כל זרע אברהם.  
+<span class="verse-num" data-source-ref="63:04">ד׳</span> הוא יעשה חג לציון  
+<span class="verse-num" data-source-ref="63:05">ה׳</span> ומשתה לירושלים,  
+<span class="verse-num" data-source-ref="63:06">ו׳</span> אף חג הפסח, שמחה ותהילה  
+<span class="verse-num" data-source-ref="63:07">ז׳</span> ומשתה שלום.  
+<span class="verse-num" data-source-ref="63:08">ח׳</span> הדבר יהיה בימי המשיח,  
+<span class="verse-num" data-source-ref="63:09">ט׳</span> בפדות ציון  
+<span class="verse-num" data-source-ref="63:10">י׳</span> ובקיבוץ גלות ישראל;  
+<span class="verse-num" data-source-ref="63:11">י״א</span> וכולם יהיו ענווים וצדיקים.  
+<span class="verse-num" data-source-ref="63:12">י״ב</span> ומבקשים אנו את המשיח אדוננו,  
+<span class="verse-num" data-source-ref="63:13">י״ג</span> שיזכה אותנו לעמוד לימינו,  
+<span class="verse-num" data-source-ref="63:14">י״ד</span> ויצרף אותנו לגדודי קדושיו ולשורות ידידיו,  
+<span class="verse-num" data-source-ref="63:15">ט״ו</span> אשר אהבוהו ושמרו את מצוותיו, בחסדו וברחמיו הרבים, לעולמי עולמים. אמן.  
+<span class="verse-num" data-source-ref="63:16">ט״ז</span> תם הגילוי המופלא אשר נתגלה לדניאל הנביא בארץ עילם ובפרס.

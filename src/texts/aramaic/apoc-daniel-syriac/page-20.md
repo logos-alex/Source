@@ -20,77 +20,119 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-51:01  ושביבא דנורא וגוזלתא דש&#95;להביתא מן בית ענְנא  
-51:02  על אפְי ארעא נשתדון ונוקדון דלא שליא٠  
-51:03  ונתתזיעון ונתרהבון כלהון סופְיהּ דארעא٠  
-51:04  ועל כל עמְמין ואמְון ולשְנא  
-51:05  ועמרְי ימְמא ודירְי חרְבתא٠  
-51:06  דחלתא רבתא תפ&#95;לי עליהון ורתיתא תחודי אנונ٠  
-51:07  הּידין מן מַערבא נערקון למדנחא٠  
-51:08  ומן מדנחא למערבא٠  
-51:09  ומן גרביא לתימנא٠  
-51:10  ומן תימנא לגרביא٠  
-51:11  ומן כל דוך ומן כל פנְין  
-51:12  נורא דרוגזא תארועי ותאחודי אנונ٠  
-51:13  ורְוחא תוב עזיְזתא נדודון אנונ٠  
-51:14  וברְקא חסיְנא נַדחלון אנונ٠  
-51:15  ורְעמא תקיְפא נרהבון אנונ٠  
-51:16  ומנו נהוא בהּו יומא הּו٠  
-51:17  ומַנו נשתכח בה בעדנא הּו٠  
-51:18  כד מתחזא בה אלה אלהְין ומרא מרְונ٠  
-51:19  מריא חַילתנא גנבר מַלכותא׃  
-51:20  תזועי להּ מן קדמוהי ביומא הּו מן סרְניהּ תחְתיא٠  
-51:21  אף שמְיא נזועון מן עמו&#123;רְ&#125;&lt;דְ&gt;יהון ביומא הּו٠  
-51:22  וטורְא דין נתהפכונ٠  
-51:23  ורְמתא נתפשרְן איך שעותא מן קדם נורא٠  
-51:24  וגזרְתא כלהין דימא נתפְלגונ٠  
-51:25  אף נתבְעין ולא נשתכְחנ٠
+<span class="verse-num" data-source-ref="51:01">א׳</span> ושביבא דנורא וגוזלתא דש&#95;להביתא מן בית ענְנא    
+<span class="verse-num" data-source-ref="51:02">ב׳</span> על אפְי ארעא נשתדון ונוקדון דלא שליא٠    
+<span class="verse-num" data-source-ref="51:03">ג׳</span> ונתתזיעון ונתרהבון כלהון סופְיהּ דארעא٠    
+<span class="verse-num" data-source-ref="51:04">ד׳</span> ועל כל עמְמין ואמְון ולשְנא    
+<span class="verse-num" data-source-ref="51:05">ה׳</span> ועמרְי ימְמא ודירְי חרְבתא٠    
+<span class="verse-num" data-source-ref="51:06">ו׳</span> דחלתא רבתא תפ&#95;לי עליהון ורתיתא תחודי אנונ٠    
+<span class="verse-num" data-source-ref="51:07">ז׳</span> הּידין מן מַערבא נערקון למדנחא٠    
+<span class="verse-num" data-source-ref="51:08">ח׳</span> ומן מדנחא למערבא٠    
+<span class="verse-num" data-source-ref="51:09">ט׳</span> ומן גרביא לתימנא٠    
+<span class="verse-num" data-source-ref="51:10">י׳</span> ומן תימנא לגרביא٠    
+<span class="verse-num" data-source-ref="51:11">י״א</span> ומן כל דוך ומן כל פנְין    
+<span class="verse-num" data-source-ref="51:12">י״ב</span> נורא דרוגזא תארועי ותאחודי אנונ٠    
+<span class="verse-num" data-source-ref="51:13">י״ג</span> ורְוחא תוב עזיְזתא נדודון אנונ٠    
+<span class="verse-num" data-source-ref="51:14">י״ד</span> וברְקא חסיְנא נַדחלון אנונ٠    
+<span class="verse-num" data-source-ref="51:15">ט״ו</span> ורְעמא תקיְפא נרהבון אנונ٠    
+<span class="verse-num" data-source-ref="51:16">ט״ז</span> ומנו נהוא בהּו יומא הּו٠    
+<span class="verse-num" data-source-ref="51:17">י״ז</span> ומַנו נשתכח בה בעדנא הּו٠    
+<span class="verse-num" data-source-ref="51:18">י״ח</span> כד מתחזא בה אלה אלהְין ומרא מרְונ٠    
+<span class="verse-num" data-source-ref="51:19">י״ט</span> מריא חַילתנא גנבר מַלכותא׃    
+<span class="verse-num" data-source-ref="51:20">כ׳</span> תזועי להּ מן קדמוהי ביומא הּו מן סרְניהּ תחְתיא٠    
+<span class="verse-num" data-source-ref="51:21">כ״א</span> אף שמְיא נזועון מן עמו&#123;רְ&#125;&lt;דְ&gt;יהון ביומא הּו٠    
+<span class="verse-num" data-source-ref="51:22">כ״ב</span> וטורְא דין נתהפכונ٠    
+<span class="verse-num" data-source-ref="51:23">כ״ג</span> ורְמתא נתפשרְן איך שעותא מן קדם נורא٠    
+<span class="verse-num" data-source-ref="51:24">כ״ד</span> וגזרְתא כלהין דימא נתפְלגונ٠    
+<span class="verse-num" data-source-ref="51:25">כ״ה</span> אף נתבְעין ולא נשתכְחנ٠  
 
-52:01  הּידין מבוְעי מיְא נגוזונ٠
-52:02  ונהרְותא עמיְקא לבסתרהון נתהפכונ٠
-52:03  ונסתרהבון בדחלתא מן קדם מַלכא רבא דשמיא ודארעא٠
-52:04  מרא דכלהון עַבדְא٠
-52:05  ונהוא ביומא הּו٠
-52:06  חשוכא לארעא נכַסא
-52:07  וערְפלא לאמוְתא٠
-52:08  ותזועי ארעא מן קדמוהי٠
-52:09  ותרהטי איך אברא &#123;&#123;במיְא&#125;&#125;&lt;&lt;בנורא&gt;&gt;٠
-52:10  ונסגון רְעמא תקיְפא٠
-52:11  ולא נשתתקון ברְקא עזיְזא ותמיְהא٠
-52:12  וענְנא כמירְתא ודחיְלתא על ארעא נהלכְנ٠
-52:13  ומרְכבתא דמְלאכא על טורְא נהוְין רְהטנ٠
-52:14  ומְלאכי שמיא איך נורא נהוון מתחזין במרְכבתא קליְלתא٠
-52:15  ולא תתמצא ארעא חַילה למקמ&#123;י&#125;&lt;ו&gt; קדמוהי٠
-52:16  אפלא שמשא למסיברותה٠
-52:17  ובקלא דרְעמא תקיְפא ובזועא דחילא ובכאתא סגיאתא٠
-52:18  ובזהרא דברְקא סגיְאא ובקל נעמְתא דרְעמא תכיְבא
-52:19  נתמסא לבא דכלהון בנְינשא٠
-52:20  בדחלתא ובארתיתא٠
-52:21  ולא נסיברון למקמו ביומא הּו קדם חַילא דגנברותה٠
-52:22  וכלבסר נדמך לה ביומא הּו٠
-52:23  וכל דרחּש על אפְי ארעא
-52:24  לא נשתחר בעדנא הּו
-52:25  בהּו יומא רבא ותקיפא٠
-52:26  ממט תמוטי ארעא ומגז תגוז יַמא٠
-52:27  ומזע תזועי ארעא٠
-52:28  ונרהטון ונתרהבונ٠
-52:29  וגוְנחא רורְבא נהוון בתהוְמא דארעא٠
-52:30  וחזוא רבא וחַסינא ברקיעא דשמיא׃
+<span class="verse-num" data-source-ref="52:01">כ״ו</span> הּידין מבוְעי מיְא נגוזונ٠  
+<span class="verse-num" data-source-ref="52:02">כ״ז</span> ונהרְותא עמיְקא לבסתרהון נתהפכונ٠  
+<span class="verse-num" data-source-ref="52:03">כ״ח</span> ונסתרהבון בדחלתא מן קדם מַלכא רבא דשמיא ודארעא٠  
+<span class="verse-num" data-source-ref="52:04">כ״ט</span> מרא דכלהון עַבדְא٠  
+<span class="verse-num" data-source-ref="52:05">ל׳</span> ונהוא ביומא הּו٠  
+<span class="verse-num" data-source-ref="52:06">ל״א</span> חשוכא לארעא נכַסא  
+<span class="verse-num" data-source-ref="52:07">ל״ב</span> וערְפלא לאמוְתא٠  
+<span class="verse-num" data-source-ref="52:08">ל״ג</span> ותזועי ארעא מן קדמוהי٠  
+<span class="verse-num" data-source-ref="52:09">ל״ד</span> ותרהטי איך אברא &#123;&#123;במיְא&#125;&#125;&lt;&lt;בנורא&gt;&gt;٠  
+<span class="verse-num" data-source-ref="52:10">ל״ה</span> ונסגון רְעמא תקיְפא٠  
+<span class="verse-num" data-source-ref="52:11">ל״ו</span> ולא נשתתקון ברְקא עזיְזא ותמיְהא٠  
+<span class="verse-num" data-source-ref="52:12">ל״ז</span> וענְנא כמירְתא ודחיְלתא על ארעא נהלכְנ٠  
+<span class="verse-num" data-source-ref="52:13">ל״ח</span> ומרְכבתא דמְלאכא על טורְא נהוְין רְהטנ٠  
+<span class="verse-num" data-source-ref="52:14">ל״ט</span> ומְלאכי שמיא איך נורא נהוון מתחזין במרְכבתא קליְלתא٠  
+<span class="verse-num" data-source-ref="52:15">מ׳</span> ולא תתמצא ארעא חַילה למקמ&#123;י&#125;&lt;ו&gt; קדמוהי٠  
+<span class="verse-num" data-source-ref="52:16">מ״א</span> אפלא שמשא למסיברותה٠  
+<span class="verse-num" data-source-ref="52:17">מ״ב</span> ובקלא דרְעמא תקיְפא ובזועא דחילא ובכאתא סגיאתא٠  
+<span class="verse-num" data-source-ref="52:18">מ״ג</span> ובזהרא דברְקא סגיְאא ובקל נעמְתא דרְעמא תכיְבא  
+<span class="verse-num" data-source-ref="52:19">מ״ד</span> נתמסא לבא דכלהון בנְינשא٠  
+<span class="verse-num" data-source-ref="52:20">מ״ה</span> בדחלתא ובארתיתא٠  
+<span class="verse-num" data-source-ref="52:21">מ״ו</span> ולא נסיברון למקמו ביומא הּו קדם חַילא דגנברותה٠  
+<span class="verse-num" data-source-ref="52:22">מ״ז</span> וכלבסר נדמך לה ביומא הּו٠  
+<span class="verse-num" data-source-ref="52:23">מ״ח</span> וכל דרחּש על אפְי ארעא  
+<span class="verse-num" data-source-ref="52:24">מ״ט</span> לא נשתחר בעדנא הּו  
+<span class="verse-num" data-source-ref="52:25">נ׳</span> בהּו יומא רבא ותקיפא٠  
+<span class="verse-num" data-source-ref="52:26">נ״א</span> ממט תמוטי ארעא ומגז תגוז יַמא٠  
+<span class="verse-num" data-source-ref="52:27">נ״ב</span> ומזע תזועי ארעא٠  
+<span class="verse-num" data-source-ref="52:28">נ״ג</span> ונרהטון ונתרהבונ٠  
+<span class="verse-num" data-source-ref="52:29">נ״ד</span> וגוְנחא רורְבא נהוון בתהוְמא דארעא٠  
+<span class="verse-num" data-source-ref="52:30">נ״ה</span> וחזוא רבא וחַסינא ברקיעא דשמיא׃  
+
+
 
 ### תרגום עברי
 
-ושביבי אש ולהבות מתוך בית הענן יושלכו על פני הארץ ויבערו בלי הפוגה. קצות הארץ יזדעזעו ויירעדו. על כל העמים והאומות והלשונות, על יושבי הים ועל יושבי החורבות, תיפול אימה גדולה ורעדה תאחז בהם.
-
-אז יברחו מן המערב אל המזרח, מן המזרח אל המערב, מן הצפון אל הדרום ומן הדרום אל הצפון, ומכל מקום ומכל פינה. אש הזעם תפגע בהם ותאחז בהם. רוח עזה תנדוד בהם, וברק חזק יפחיד אותם ורעם תקיף יבהילם.
-
-מי יהיה ביום ההוא, ומי יימצא בעת ההיא, כאשר ייראה האל האלוהים ואדון האדונים — האדון גיבורנו, גיבור המלכות?
-
-הארץ תנוע מלפניו עד יסודותיה התחתונים; אף השמים ינועו ממעמדם. ההרים יתהפכו והרמות יימסו כשעווה מפני האש. כל איי הים ייבקעו, ואף יידרשו ולא יימצאו.
-
-אז ייגזרו מבועי המים, והנהרות העמוקים יתהפכו בנסתריהם. כולם ייבהלו בפחד מלפני המלך הגדול של השמים והארץ, אדון כל המעשים.
-
-ביום ההוא יכוסה הארץ בחושך ובערפל של מוות, והארץ תנוע מלפניו. היא תרוץ „כאברא” [הקריאה שבמקור מסומנת בשתי חלופות: „במים” ו„באש”]. הרעמים התקיפים יתרבו, והברקים העזים והמופלאים לא ישתקו. ענן סוער ומפחיד יתהלך על הארץ; מרכבות מלאכים ירוצו על ההרים, ומלאכי השמים ייראו כאש במרכבות קלות.
-
-לא תימצא בארץ גבורה לעמוד לפניו [כך לפי הקריאה המתוקנת המסומנת בתעתיק]. השמש תתפלא על מראיה. בקול רעם תקיף, ברעד מבהיל ובבכי גדול, בזוהר ברקים רבים ובקול רעם מהיר, יימס לב כל בני האדם מפחד וחרדה. לא יוכלו לעמוד ביום ההוא לפני חיל גבורתו, וכל בשר יידום.
-
-כל אשר נע על פני הארץ לא יימלט בעת ההיא, ביום הגדול והתקיף ההוא. הארץ תמוט, הים ייגזר, הארץ תזדעזע; בני האדם ירוצו וייבהלו, ואנחה גדולה תהיה בתהום הארץ. חזיון גדול וחזק ייראה ברקיע השמים.
+<span class="verse-num" data-source-ref="51:01">א׳</span> ושביבי אש ולהבות מתוך בית הענן  
+<span class="verse-num" data-source-ref="51:02">ב׳</span> יושלכו על פני הארץ ויבערו בלי הפוגה.  
+<span class="verse-num" data-source-ref="51:03">ג׳</span> קצות הארץ יזדעזעו ויירעדו.  
+<span class="verse-num" data-source-ref="51:04">ד׳</span> על כל העמים והאומות והלשונות,  
+<span class="verse-num" data-source-ref="51:05">ה׳</span> על יושבי הים ועל יושבי החורבות,  
+<span class="verse-num" data-source-ref="51:06">ו׳</span> תיפול אימה גדולה ורעדה תאחז בהם.  
+<span class="verse-num" data-source-ref="51:07">ז׳</span> אז יברחו מן המערב אל המזרח,  
+<span class="verse-num" data-source-ref="51:08">ח׳</span> מן המזרח אל המערב,  
+<span class="verse-num" data-source-ref="51:09">ט׳</span> מן הצפון אל הדרום  
+<span class="verse-num" data-source-ref="51:10">י׳</span> ומן הדרום אל הצפון,  
+<span class="verse-num" data-source-ref="51:11">י״א</span> ומכל מקום ומכל פינה.  
+<span class="verse-num" data-source-ref="51:12">י״ב</span> אש הזעם תפגע בהם ותאחז בהם.  
+<span class="verse-num" data-source-ref="51:13">י״ג</span> רוח עזה תנדוד בהם,  
+<span class="verse-num" data-source-ref="51:14">י״ד</span> וברק חזק יפחיד אותם  
+<span class="verse-num" data-source-ref="51:15">ט״ו</span> ורעם תקיף יבהילם.  
+<span class="verse-num" data-source-ref="51:16">ט״ז</span> מי יהיה ביום ההוא,  
+<span class="verse-num" data-source-ref="51:17">י״ז</span> ומי יימצא בעת ההיא,  
+<span class="verse-num" data-source-ref="51:18">י״ח</span> כאשר ייראה האל האלוהים ואדון האדונים —  
+<span class="verse-num" data-source-ref="51:19">י״ט</span> האדון גיבורנו, גיבור המלכות?  
+<span class="verse-num" data-source-ref="51:20">כ׳</span> הארץ תנוע מלפניו עד יסודותיה התחתונים;  
+<span class="verse-num" data-source-ref="51:21">כ״א</span> אף השמים ינועו ממעמדם.  
+<span class="verse-num" data-source-ref="51:22">כ״ב</span> ההרים יתהפכו  
+<span class="verse-num" data-source-ref="51:23">כ״ג</span> והרמות יימסו כשעווה מפני האש.  
+<span class="verse-num" data-source-ref="51:24">כ״ד</span> כל איי הים ייבקעו,  
+<span class="verse-num" data-source-ref="51:25">כ״ה</span> ואף יידרשו ולא יימצאו.  
+<span class="verse-num" data-source-ref="52:01">כ״ו</span> אז ייגזרו מבועי המים,  
+<span class="verse-num" data-source-ref="52:02">כ״ז</span> והנהרות העמוקים יתהפכו בנסתריהם.  
+<span class="verse-num" data-source-ref="52:03">כ״ח</span> כולם ייבהלו בפחד מלפני המלך הגדול של השמים והארץ,  
+<span class="verse-num" data-source-ref="52:04">כ״ט</span> אדון כל המעשים.  
+<span class="verse-num" data-source-ref="52:05">ל׳</span> ביום ההוא יכוסה הארץ  
+<span class="verse-num" data-source-ref="52:06">ל״א</span> בחושך ובערפל של מוות,  
+<span class="verse-num" data-source-ref="52:07">ל״ב</span> והארץ תנוע מלפניו.  
+<span class="verse-num" data-source-ref="52:08">ל״ג</span> היא תרוץ „כאברא” [הקריאה שבמקור מסומנת בשתי חלופות: „במים” ו„באש”].  
+<span class="verse-num" data-source-ref="52:09">ל״ד</span> הרעמים התקיפים יתרבו,  
+<span class="verse-num" data-source-ref="52:10">ל״ה</span> והברקים העזים והמופלאים לא ישתקו.  
+<span class="verse-num" data-source-ref="52:11">ל״ו</span> ענן סוער ומפחיד יתהלך על הארץ;  
+<span class="verse-num" data-source-ref="52:12">ל״ז</span> מרכבות מלאכים ירוצו על ההרים,  
+<span class="verse-num" data-source-ref="52:13">ל״ח</span> ומלאכי השמים ייראו כאש במרכבות קלות.  
+<span class="verse-num" data-source-ref="52:14">ל״ט</span> לא תימצא בארץ גבורה לעמוד לפניו [כך לפי הקריאה המתוקנת המסומנת בתעתיק].  
+<span class="verse-num" data-source-ref="52:15">מ׳</span> השמש תתפלא על מראיה.  
+<span class="verse-num" data-source-ref="52:16">מ״א</span> בקול רעם תקיף, ברעד מבהיל ובבכי גדול,  
+<span class="verse-num" data-source-ref="52:17">מ״ב</span> בזוהר ברקים רבים ובקול רעם מהיר,  
+<span class="verse-num" data-source-ref="52:18">מ״ג</span> יימס לב כל בני האדם  
+<span class="verse-num" data-source-ref="52:19">מ״ד</span> מפחד וחרדה.  
+<span class="verse-num" data-source-ref="52:20">מ״ה</span> לא יוכלו לעמוד ביום ההוא  
+<span class="verse-num" data-source-ref="52:21">מ״ו</span> לפני חיל גבורתו,  
+<span class="verse-num" data-source-ref="52:22">מ״ז</span> וכל בשר יידום.  
+<span class="verse-num" data-source-ref="52:23">מ״ח</span> כל אשר נע על פני הארץ  
+<span class="verse-num" data-source-ref="52:24">מ״ט</span> לא יימלט בעת ההיא,  
+<span class="verse-num" data-source-ref="52:25">נ׳</span> ביום הגדול והתקיף ההוא.  
+<span class="verse-num" data-source-ref="52:26">נ״א</span> הארץ תמוט,  
+<span class="verse-num" data-source-ref="52:27">נ״ב</span> הים ייגזר,  
+<span class="verse-num" data-source-ref="52:28">נ״ג</span> הארץ תזדעזע; בני האדם ירוצו וייבהלו,  
+<span class="verse-num" data-source-ref="52:29">נ״ד</span> ואנחה גדולה תהיה בתהום הארץ.  
+<span class="verse-num" data-source-ref="52:30">נ״ה</span> חזיון גדול וחזק ייראה ברקיע השמים.

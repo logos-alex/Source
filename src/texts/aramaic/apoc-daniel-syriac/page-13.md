@@ -20,41 +20,64 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-45:01  בהון ביוְמתא הּנון נשתקְפן גזרְתא בימא  
-45:02  ונתפַסקון עַברְי ימְמא ויּתבְי גזרְתא׃  
-45:03  והּידין נשלמון זבְנא٠  
-45:04  ונקרבון יוְמתא אחרְיא٠  
-45:05  ונהוְין אתוְתא הלינ٠  
-45:06  שמשא נפכה מן נוהרה٠  
-45:07  וסהרא נתכלא מן מרדיתה٠  
-45:08  אף רקיעא אפְוהי נכּסא٠  
-45:09  כד נשַרון למורב יוְמתא אחרְיא٠  
-45:10  נשַרין אתוְתא רורְבתא למתחזיו מן תחית שליא٠  
-45:11  וזועא רבא נהוא בארעא٠  
-45:12  וקלא תקיפא ותכיבא ברקיעא דשמיא٠  
-45:13  וגונחא רבא בעלמא٠  
-45:14  ונשתמע מן ימא לימא  
-45:15  ומן סופְי שמיא ועדמא לסופְי ארעא٠  
-45:16  וענְנא דרקיעא נסתרְקנ٠  
-45:17  ונורא עזיזתא בינתהון בארְבע רְוחי שמיא תֶשרא٠  
-45:18  ורְישי טורְא תוקדי ארְבע זבְנין ביומא חד٠  
-45:19  ומְלאכא נתחזון בצהיון  
-45:20  וקדְ&lt;ישא&gt; באורישלמ٠  
-45:21  אף משרְיתא דמְלאכא על גְ&#123;א&#125;&lt;ל&gt;לא דימא נתחְזינ٠  
-45:22  הּידין דחלתא בימא תֶשרא٠  
-45:23  ורתיתא בגזרְתא ת&#95;פלי٠  
-45:24  וזועא רבא בדירְוהי דעלמא٠  
-45:25  והּידין מְלאכא דשמיא איך נורא נתחזונ٠  
-45:26  ולבנְי אנשא סגיְאא בשבְיליהון נַוקדונ٠  
-45:27  הּידין תשתגשי ארעא וימא٠  
-45:28  ונשְבן רְוחא תקיְפתא ועזיְזתא׃
+<span class="verse-num" data-source-ref="45:01">א׳</span> בהון ביוְמתא הּנון נשתקְפן גזרְתא בימא    
+<span class="verse-num" data-source-ref="45:02">ב׳</span> ונתפַסקון עַברְי ימְמא ויּתבְי גזרְתא׃    
+<span class="verse-num" data-source-ref="45:03">ג׳</span> והּידין נשלמון זבְנא٠    
+<span class="verse-num" data-source-ref="45:04">ד׳</span> ונקרבון יוְמתא אחרְיא٠    
+<span class="verse-num" data-source-ref="45:05">ה׳</span> ונהוְין אתוְתא הלינ٠    
+<span class="verse-num" data-source-ref="45:06">ו׳</span> שמשא נפכה מן נוהרה٠    
+<span class="verse-num" data-source-ref="45:07">ז׳</span> וסהרא נתכלא מן מרדיתה٠    
+<span class="verse-num" data-source-ref="45:08">ח׳</span> אף רקיעא אפְוהי נכּסא٠    
+<span class="verse-num" data-source-ref="45:09">ט׳</span> כד נשַרון למורב יוְמתא אחרְיא٠    
+<span class="verse-num" data-source-ref="45:10">י׳</span> נשַרין אתוְתא רורְבתא למתחזיו מן תחית שליא٠    
+<span class="verse-num" data-source-ref="45:11">י״א</span> וזועא רבא נהוא בארעא٠    
+<span class="verse-num" data-source-ref="45:12">י״ב</span> וקלא תקיפא ותכיבא ברקיעא דשמיא٠    
+<span class="verse-num" data-source-ref="45:13">י״ג</span> וגונחא רבא בעלמא٠    
+<span class="verse-num" data-source-ref="45:14">י״ד</span> ונשתמע מן ימא לימא    
+<span class="verse-num" data-source-ref="45:15">ט״ו</span> ומן סופְי שמיא ועדמא לסופְי ארעא٠    
+<span class="verse-num" data-source-ref="45:16">ט״ז</span> וענְנא דרקיעא נסתרְקנ٠    
+<span class="verse-num" data-source-ref="45:17">י״ז</span> ונורא עזיזתא בינתהון בארְבע רְוחי שמיא תֶשרא٠    
+<span class="verse-num" data-source-ref="45:18">י״ח</span> ורְישי טורְא תוקדי ארְבע זבְנין ביומא חד٠    
+<span class="verse-num" data-source-ref="45:19">י״ט</span> ומְלאכא נתחזון בצהיון    
+<span class="verse-num" data-source-ref="45:20">כ׳</span> וקדְ&lt;ישא&gt; באורישלמ٠    
+<span class="verse-num" data-source-ref="45:21">כ״א</span> אף משרְיתא דמְלאכא על גְ&#123;א&#125;&lt;ל&gt;לא דימא נתחְזינ٠    
+<span class="verse-num" data-source-ref="45:22">כ״ב</span> הּידין דחלתא בימא תֶשרא٠    
+<span class="verse-num" data-source-ref="45:23">כ״ג</span> ורתיתא בגזרְתא ת&#95;פלי٠    
+<span class="verse-num" data-source-ref="45:24">כ״ד</span> וזועא רבא בדירְוהי דעלמא٠    
+<span class="verse-num" data-source-ref="45:25">כ״ה</span> והּידין מְלאכא דשמיא איך נורא נתחזונ٠    
+<span class="verse-num" data-source-ref="45:26">כ״ו</span> ולבנְי אנשא סגיְאא בשבְיליהון נַוקדונ٠    
+<span class="verse-num" data-source-ref="45:27">כ״ז</span> הּידין תשתגשי ארעא וימא٠    
+<span class="verse-num" data-source-ref="45:28">כ״ח</span> ונשְבן רְוחא תקיְפתא ועזיְזתא׃  
+
+
 
 ### תרגום עברי
 
-בימים ההם תיבקע הארץ אשר בתוך הים, ודרכי הים ייפסקו, ויושבי האיים יישבו. אז יושלם הזמן ויתקרבו הימים האחרונים.
-
-האותות האלה יהיו: השמש תתהפך ותאבד מאורה, הירח ייכלא מאורו, ואף פני הרקיע יתכסו. כאשר יתחילו הימים האחרונים להתקרב, יתחילו אותות גדולים להיראות מתחת לשמים.
-
-רעד גדול יהיה בארץ, קול תקיף ומהיר יישמע ברקיע השמים, ואנחה גדולה תהיה בעולם. הקול יישמע מן הים אל הים ומקצות השמים עד קצה הארץ. ענני הרקיע ייקרעו, ואש עזה תשכון ביניהם בארבע רוחות השמים. ראשי ההרים יבערו ארבע פעמים ביום אחד. מלאכים ייראו בציון, וקדושים בירושלים; אף מחנה המלאכים ייראה על גלי הים.
-
-אז תשרה אימה בים, רעדה תיפול על האיים, וחרדה גדולה תהיה ביושבי העולם. מלאכי השמים ייראו כאש, ובני אדם רבים יוקדו בגללם. אז תזדעזע הארץ והים, ורוחות תקיפות ועזות ינשבו.
+<span class="verse-num" data-source-ref="45:01">א׳</span> בימים ההם תיבקע הארץ אשר בתוך הים,  
+<span class="verse-num" data-source-ref="45:02">ב׳</span> ודרכי הים ייפסקו, ויושבי האיים יישבו.  
+<span class="verse-num" data-source-ref="45:03">ג׳</span> אז יושלם הזמן  
+<span class="verse-num" data-source-ref="45:04">ד׳</span> ויתקרבו הימים האחרונים.  
+<span class="verse-num" data-source-ref="45:05">ה׳</span> האותות האלה יהיו:  
+<span class="verse-num" data-source-ref="45:06">ו׳</span> השמש תתהפך ותאבד מאורה,  
+<span class="verse-num" data-source-ref="45:07">ז׳</span> הירח ייכלא מאורו,  
+<span class="verse-num" data-source-ref="45:08">ח׳</span> ואף פני הרקיע יתכסו.  
+<span class="verse-num" data-source-ref="45:09">ט׳</span> כאשר יתחילו הימים האחרונים להתקרב,  
+<span class="verse-num" data-source-ref="45:10">י׳</span> יתחילו אותות גדולים להיראות מתחת לשמים.  
+<span class="verse-num" data-source-ref="45:11">י״א</span> רעד גדול יהיה בארץ,  
+<span class="verse-num" data-source-ref="45:12">י״ב</span> קול תקיף ומהיר יישמע ברקיע השמים,  
+<span class="verse-num" data-source-ref="45:13">י״ג</span> ואנחה גדולה תהיה בעולם.  
+<span class="verse-num" data-source-ref="45:14">י״ד</span> הקול יישמע מן הים אל הים  
+<span class="verse-num" data-source-ref="45:15">ט״ו</span> ומקצות השמים עד קצה הארץ.  
+<span class="verse-num" data-source-ref="45:16">ט״ז</span> ענני הרקיע ייקרעו,  
+<span class="verse-num" data-source-ref="45:17">י״ז</span> ואש עזה תשכון ביניהם בארבע רוחות השמים.  
+<span class="verse-num" data-source-ref="45:18">י״ח</span> ראשי ההרים יבערו ארבע פעמים ביום אחד.  
+<span class="verse-num" data-source-ref="45:19">י״ט</span> מלאכים ייראו בציון,  
+<span class="verse-num" data-source-ref="45:20">כ׳</span> וקדושים בירושלים;  
+<span class="verse-num" data-source-ref="45:21">כ״א</span> אף מחנה המלאכים ייראה על גלי הים.  
+<span class="verse-num" data-source-ref="45:22">כ״ב</span> אז תשרה אימה בים,  
+<span class="verse-num" data-source-ref="45:23">כ״ג</span> רעדה תיפול על האיים,  
+<span class="verse-num" data-source-ref="45:24">כ״ד</span> וחרדה גדולה תהיה ביושבי העולם.  
+<span class="verse-num" data-source-ref="45:25">כ״ה</span> מלאכי השמים ייראו כאש,  
+<span class="verse-num" data-source-ref="45:26">כ״ו</span> ובני אדם רבים יוקדו בגללם.  
+<span class="verse-num" data-source-ref="45:27">כ״ז</span> אז תזדעזע הארץ והים,  
+<span class="verse-num" data-source-ref="45:28">כ״ח</span> ורוחות תקיפות ועזות ינשבו.

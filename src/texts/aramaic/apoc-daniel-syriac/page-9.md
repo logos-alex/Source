@@ -20,41 +20,64 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-41:01  ונשַרון לממחא ולמובדו בחרבא ובמַותנא٠  
-41:02  אף בנסְיונא דזנְין זנְינ׃  
-41:03  ובתרכן נהוא שליא בארעא٠  
-41:04  ונסגא שלמא٠  
-41:05  &#123;&#123;ונתכַנשונ&#125;&#125;^נתקנונ^ דירְוהי דעלמא٠  
-41:06  ותתאלצי ארעא מן יְתביהּ٠  
-41:07  ונתמלון ימְמא וגזרְתא עמורְא٠  
-41:08  ועומרְא ודירְתא כרְכא נהוונ٠  
-41:09  ומַחוְזא נארבונ٠  
-41:10  ותצטבְתי ארעא וימא בכרְכא ובמחְוזא٠  
-41:11  אף בהיְכלא לם ובבנְינא٠  
-41:12  ונתבנון כרְכא על טורְא٠  
-41:13  ושורְא ומְגדלא בגו פַקעְתא٠  
-41:14  הּידין מן תחית שליא רְוחא דשמיא נשתגשְנ٠  
-41:15  ומְלאכי שמיא על ארעא נהלכונ٠  
-41:16  ותתאלצי ארעא מן יתבְיהּ٠  
-41:17  ויממא וגזרְתא מן עמורְיהונ٠  
-41:18  ותתיהבי להון אתא דנכלא ורוחא מַטעיניתא٠  
-41:19  ובכל אתר ומדינא נסגון היְכלא ובנְינא דחבַלא٠  
-41:20  בזבנא הּו רְוחי ימא נתהְפכנ٠  
-41:21  ועפרא מן שמיא על ארעא נפל٠  
-41:22  וטורְא קטמא נהוון נחלין יוְמתא סגיְאא٠  
-41:23  ונזערון יוְמי ירְחא٠  
-41:24  ונסתרהבון יוְמי שנתא٠  
-41:25  ונתחַלפון דוברְי שמשא וסינא٠  
-41:26  ונתדגלון זבְנא הּנונ٠  
-41:27  ונתאסרְן רְוחי שמיא ולא נשְבנ٠  
-41:28  ונתכְלין ענְנא הלין דרקיעא ולא נהְלכנ٠
+<span class="verse-num" data-source-ref="41:01">א׳</span> ונשַרון לממחא ולמובדו בחרבא ובמַותנא٠    
+<span class="verse-num" data-source-ref="41:02">ב׳</span> אף בנסְיונא דזנְין זנְינ׃    
+<span class="verse-num" data-source-ref="41:03">ג׳</span> ובתרכן נהוא שליא בארעא٠    
+<span class="verse-num" data-source-ref="41:04">ד׳</span> ונסגא שלמא٠    
+<span class="verse-num" data-source-ref="41:05">ה׳</span> &#123;&#123;ונתכַנשונ&#125;&#125;^נתקנונ^ דירְוהי דעלמא٠    
+<span class="verse-num" data-source-ref="41:06">ו׳</span> ותתאלצי ארעא מן יְתביהּ٠    
+<span class="verse-num" data-source-ref="41:07">ז׳</span> ונתמלון ימְמא וגזרְתא עמורְא٠    
+<span class="verse-num" data-source-ref="41:08">ח׳</span> ועומרְא ודירְתא כרְכא נהוונ٠    
+<span class="verse-num" data-source-ref="41:09">ט׳</span> ומַחוְזא נארבונ٠    
+<span class="verse-num" data-source-ref="41:10">י׳</span> ותצטבְתי ארעא וימא בכרְכא ובמחְוזא٠    
+<span class="verse-num" data-source-ref="41:11">י״א</span> אף בהיְכלא לם ובבנְינא٠    
+<span class="verse-num" data-source-ref="41:12">י״ב</span> ונתבנון כרְכא על טורְא٠    
+<span class="verse-num" data-source-ref="41:13">י״ג</span> ושורְא ומְגדלא בגו פַקעְתא٠    
+<span class="verse-num" data-source-ref="41:14">י״ד</span> הּידין מן תחית שליא רְוחא דשמיא נשתגשְנ٠    
+<span class="verse-num" data-source-ref="41:15">ט״ו</span> ומְלאכי שמיא על ארעא נהלכונ٠    
+<span class="verse-num" data-source-ref="41:16">ט״ז</span> ותתאלצי ארעא מן יתבְיהּ٠    
+<span class="verse-num" data-source-ref="41:17">י״ז</span> ויממא וגזרְתא מן עמורְיהונ٠    
+<span class="verse-num" data-source-ref="41:18">י״ח</span> ותתיהבי להון אתא דנכלא ורוחא מַטעיניתא٠    
+<span class="verse-num" data-source-ref="41:19">י״ט</span> ובכל אתר ומדינא נסגון היְכלא ובנְינא דחבַלא٠    
+<span class="verse-num" data-source-ref="41:20">כ׳</span> בזבנא הּו רְוחי ימא נתהְפכנ٠    
+<span class="verse-num" data-source-ref="41:21">כ״א</span> ועפרא מן שמיא על ארעא נפל٠    
+<span class="verse-num" data-source-ref="41:22">כ״ב</span> וטורְא קטמא נהוון נחלין יוְמתא סגיְאא٠    
+<span class="verse-num" data-source-ref="41:23">כ״ג</span> ונזערון יוְמי ירְחא٠    
+<span class="verse-num" data-source-ref="41:24">כ״ד</span> ונסתרהבון יוְמי שנתא٠    
+<span class="verse-num" data-source-ref="41:25">כ״ה</span> ונתחַלפון דוברְי שמשא וסינא٠    
+<span class="verse-num" data-source-ref="41:26">כ״ו</span> ונתדגלון זבְנא הּנונ٠    
+<span class="verse-num" data-source-ref="41:27">כ״ז</span> ונתאסרְן רְוחי שמיא ולא נשְבנ٠    
+<span class="verse-num" data-source-ref="41:28">כ״ח</span> ונתכְלין ענְנא הלין דרקיעא ולא נהְלכנ٠  
+
+
 
 ### תרגום עברי
 
-המלאכים יתחילו להכות ולהשמיד בחרב ובמוות, ואף בניסיונות ממינים שונים.
-
-ואחר כך תהיה שלווה בארץ וירבה השלום. ייכון סדר העולם, והארץ תתמלא יושבים. הימים והאיים יתמלאו תושבים, והמעונות והמדורות יהיו כערים; המחוזות יתרבו. הארץ והים יתקשטו בערים ובמחוזות, בהיכלות ובבניינים. ערים ייבנו על ההרים, וחומות ומגדלים בתוך הבקעות.
-
-אז, מתוך השלווה, רוחות השמים יתגעשו ומלאכי השמים יתהלכו על הארץ. הארץ תתרוקן מיושביה, והימים והאיים מתושביהם. יינתן להם אות של מרמה ורוח מטעה. בכל מקום ומדינה יתרבו היכלות ובניינים של חורבן.
-
-בזמן ההוא יתהפכו רוחות הים, ועפר מן השמים ייפול על הארץ. ההרים יהיו לאפר, והנחלים יזרמו ימים רבים. ימי הירח יתקצרו, ימי השנה ימהרו, מהלכי השמש והירח יתחלפו והזמנים ישתבשו. רוחות השמים ייאסרו ולא ינשבו, והעננים אשר ברקיע ייכלאו ולא ילכו.
+<span class="verse-num" data-source-ref="41:01">א׳</span> המלאכים יתחילו להכות ולהשמיד בחרב ובמוות,  
+<span class="verse-num" data-source-ref="41:02">ב׳</span> ואף בניסיונות ממינים שונים.  
+<span class="verse-num" data-source-ref="41:03">ג׳</span> ואחר כך תהיה שלווה בארץ  
+<span class="verse-num" data-source-ref="41:04">ד׳</span> וירבה השלום.  
+<span class="verse-num" data-source-ref="41:05">ה׳</span> ייכון סדר העולם,  
+<span class="verse-num" data-source-ref="41:06">ו׳</span> והארץ תתמלא יושבים.  
+<span class="verse-num" data-source-ref="41:07">ז׳</span> הימים והאיים יתמלאו תושבים,  
+<span class="verse-num" data-source-ref="41:08">ח׳</span> והמעונות והמדורות יהיו כערים;  
+<span class="verse-num" data-source-ref="41:09">ט׳</span> המחוזות יתרבו.  
+<span class="verse-num" data-source-ref="41:10">י׳</span> הארץ והים יתקשטו בערים ובמחוזות,  
+<span class="verse-num" data-source-ref="41:11">י״א</span> בהיכלות ובבניינים.  
+<span class="verse-num" data-source-ref="41:12">י״ב</span> ערים ייבנו על ההרים,  
+<span class="verse-num" data-source-ref="41:13">י״ג</span> וחומות ומגדלים בתוך הבקעות.  
+<span class="verse-num" data-source-ref="41:14">י״ד</span> אז, מתוך השלווה, רוחות השמים יתגעשו  
+<span class="verse-num" data-source-ref="41:15">ט״ו</span> ומלאכי השמים יתהלכו על הארץ.  
+<span class="verse-num" data-source-ref="41:16">ט״ז</span> הארץ תתרוקן מיושביה,  
+<span class="verse-num" data-source-ref="41:17">י״ז</span> והימים והאיים מתושביהם.  
+<span class="verse-num" data-source-ref="41:18">י״ח</span> יינתן להם אות של מרמה ורוח מטעה.  
+<span class="verse-num" data-source-ref="41:19">י״ט</span> בכל מקום ומדינה יתרבו היכלות ובניינים של חורבן.  
+<span class="verse-num" data-source-ref="41:20">כ׳</span> בזמן ההוא יתהפכו רוחות הים,  
+<span class="verse-num" data-source-ref="41:21">כ״א</span> ועפר מן השמים ייפול על הארץ.  
+<span class="verse-num" data-source-ref="41:22">כ״ב</span> ההרים יהיו לאפר, והנחלים יזרמו ימים רבים.  
+<span class="verse-num" data-source-ref="41:23">כ״ג</span> ימי הירח יתקצרו,  
+<span class="verse-num" data-source-ref="41:24">כ״ד</span> ימי השנה ימהרו,  
+<span class="verse-num" data-source-ref="41:25">כ״ה</span> מהלכי השמש והירח יתחלפו  
+<span class="verse-num" data-source-ref="41:26">כ״ו</span> והזמנים ישתבשו.  
+<span class="verse-num" data-source-ref="41:27">כ״ז</span> רוחות השמים ייאסרו ולא ינשבו,  
+<span class="verse-num" data-source-ref="41:28">כ״ח</span> והעננים אשר ברקיע ייכלאו ולא ילכו.

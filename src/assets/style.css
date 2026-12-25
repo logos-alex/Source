@@ -1582,6 +1582,15 @@ main {
 .text-content p {
   margin: 0 0 var(--s-4);
 }
+.text-content .verse-num {
+  display: inline-block;
+  min-width: 2.2em;
+  margin-inline-end: 0.4em;
+  color: var(--c-gold);
+  font-size: 0.78em;
+  font-weight: 500;
+  opacity: 0.8;
+}
 .text-content h2 {
   margin-top: var(--s-7);
 }

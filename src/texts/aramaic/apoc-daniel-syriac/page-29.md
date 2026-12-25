@@ -20,41 +20,68 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-60:01  ונשבחונך עּבְדיך רורְבא וגנברְותך תמיְהתא٠  
-60:02  ונרמרמון שמך רבא ודח&#95;ילא٠  
-60:03  מיְתא דחיו  
-60:04  ושכְיבא דקמו  
-60:05  ודמְכא דאתתעירו׃  
-60:06  הּידין נתכנשון כלהון עמְמא לצהיונ٠  
-60:07  ואמוְתא לתרְעיהּ דאורישלמ٠  
-60:08  וכלהון כְאנא וזדיְקא٠  
-60:09  וכלהון דחְלי שמה דמריא חַילתנא٠  
-60:10  ועבְדי תרעותא דצבינה٠  
-60:11  וכלה זרעה דאברהם  
-60:12  ובנְי יעקוב בחירְא٠  
-60:13  וכלהין גלוְתא דיסראיל٠  
-60:14  וכל דאתבַדרו בכל רְוחי שמיא ובעברְוהי דימא٠  
-60:15  ובכנְפוהי דימא דעלמא٠  
-60:16  נתכנשון ונאתון ביומא הּו  
-60:17  מן מדנחא ומן מערבא  
-60:18  ומן גרביא ומן תימנא٠  
-60:19  ומן שרינהּ דארעא٠  
-60:20  ומן כלהין גזרְתא דימְמא٠  
-60:21  ומן טורְא ומן רְמתא ומן פקְעתא٠  
-60:22  ונתדרְשן אורְחתא בימא٠  
-60:23  ונהוון בהון שביְלא בימְמא עמיְקא٠  
-60:24  ונהוון עּברין כלהון גבְיא٠  
-60:25  למתכנשו בגוהּ דאורישלמ٠  
-60:26  ואיך דהוא להון איך דאפק אנון מן ארעא דמצרינ٠  
-60:27  ונתכַבשון טורְא קדמיהון ורְמתא נתתרְענ٠  
-60:28  איך דהוא בימא ביוְמי מושא כד עּברינ٠  
-60:29  ותהוא אורחא שפיתא٠  
-60:30  ולא נאזלון למתכרכו פרת ודקלת٠
+<span class="verse-num" data-source-ref="60:01">א׳</span> ונשבחונך עּבְדיך רורְבא וגנברְותך תמיְהתא٠    
+<span class="verse-num" data-source-ref="60:02">ב׳</span> ונרמרמון שמך רבא ודח&#95;ילא٠    
+<span class="verse-num" data-source-ref="60:03">ג׳</span> מיְתא דחיו    
+<span class="verse-num" data-source-ref="60:04">ד׳</span> ושכְיבא דקמו    
+<span class="verse-num" data-source-ref="60:05">ה׳</span> ודמְכא דאתתעירו׃    
+<span class="verse-num" data-source-ref="60:06">ו׳</span> הּידין נתכנשון כלהון עמְמא לצהיונ٠    
+<span class="verse-num" data-source-ref="60:07">ז׳</span> ואמוְתא לתרְעיהּ דאורישלמ٠    
+<span class="verse-num" data-source-ref="60:08">ח׳</span> וכלהון כְאנא וזדיְקא٠    
+<span class="verse-num" data-source-ref="60:09">ט׳</span> וכלהון דחְלי שמה דמריא חַילתנא٠    
+<span class="verse-num" data-source-ref="60:10">י׳</span> ועבְדי תרעותא דצבינה٠    
+<span class="verse-num" data-source-ref="60:11">י״א</span> וכלה זרעה דאברהם    
+<span class="verse-num" data-source-ref="60:12">י״ב</span> ובנְי יעקוב בחירְא٠    
+<span class="verse-num" data-source-ref="60:13">י״ג</span> וכלהין גלוְתא דיסראיל٠    
+<span class="verse-num" data-source-ref="60:14">י״ד</span> וכל דאתבַדרו בכל רְוחי שמיא ובעברְוהי דימא٠    
+<span class="verse-num" data-source-ref="60:15">ט״ו</span> ובכנְפוהי דימא דעלמא٠    
+<span class="verse-num" data-source-ref="60:16">ט״ז</span> נתכנשון ונאתון ביומא הּו    
+<span class="verse-num" data-source-ref="60:17">י״ז</span> מן מדנחא ומן מערבא    
+<span class="verse-num" data-source-ref="60:18">י״ח</span> ומן גרביא ומן תימנא٠    
+<span class="verse-num" data-source-ref="60:19">י״ט</span> ומן שרינהּ דארעא٠    
+<span class="verse-num" data-source-ref="60:20">כ׳</span> ומן כלהין גזרְתא דימְמא٠    
+<span class="verse-num" data-source-ref="60:21">כ״א</span> ומן טורְא ומן רְמתא ומן פקְעתא٠    
+<span class="verse-num" data-source-ref="60:22">כ״ב</span> ונתדרְשן אורְחתא בימא٠    
+<span class="verse-num" data-source-ref="60:23">כ״ג</span> ונהוון בהון שביְלא בימְמא עמיְקא٠    
+<span class="verse-num" data-source-ref="60:24">כ״ד</span> ונהוון עּברין כלהון גבְיא٠    
+<span class="verse-num" data-source-ref="60:25">כ״ה</span> למתכנשו בגוהּ דאורישלמ٠    
+<span class="verse-num" data-source-ref="60:26">כ״ו</span> ואיך דהוא להון איך דאפק אנון מן ארעא דמצרינ٠    
+<span class="verse-num" data-source-ref="60:27">כ״ז</span> ונתכַבשון טורְא קדמיהון ורְמתא נתתרְענ٠    
+<span class="verse-num" data-source-ref="60:28">כ״ח</span> איך דהוא בימא ביוְמי מושא כד עּברינ٠    
+<span class="verse-num" data-source-ref="60:29">כ״ט</span> ותהוא אורחא שפיתא٠    
+<span class="verse-num" data-source-ref="60:30">ל׳</span> ולא נאזלון למתכרכו פרת ודקלת٠  
+
+
 
 ### תרגום עברי
 
-ועבדיך הגדולים ישבחוך, וגבורתך מופלאה; ירוממו את שמך הגדול והנורא. המתים שחיו, הישנים שקמו והנמים שהתעוררו — הם ישבחוך.
-
-אז ייאספו כל העמים לציון והאומות לשערי ירושלים. כולם יהיו ענווים וצדיקים, יראי שם האדון צבאות ועושי רצונו. כל זרע אברהם ובני יעקב הבחירים, כל גולת ישראל וכל אשר נפוצו בכל רוחות השמים, במעברי הים ובכנפי ים העולם — כולם ייאספו ויבואו ביום ההוא מן המזרח ומן המערב, מן הצפון ומן הדרום, מקצות הארץ, מכל איי הימים, מן ההר, מן הרמה ומן הבקעה.
-
-דרכים תידרשנה בים, ושבילים יהיו במעמקי הימים, וכל הבחירים יעברו בהם להתאסף בתוך ירושלים. יהיה להם כאשר היה בהוציא האלוהים אותם מארץ מצרים: ההרים ייכבשו לפניהם והרמות ייפתחו, כמו שהיה בים בימי משה בעת שעברו. תהיה להם דרך סלולה, ולא ילכו לעקוף את פרת וחידקל.
+<span class="verse-num" data-source-ref="60:01">א׳</span> ועבדיך הגדולים ישבחוך, וגבורתך מופלאה;  
+<span class="verse-num" data-source-ref="60:02">ב׳</span> ירוממו את שמך הגדול והנורא.  
+<span class="verse-num" data-source-ref="60:03">ג׳</span> המתים שחיו,  
+<span class="verse-num" data-source-ref="60:04">ד׳</span> הישנים שקמו  
+<span class="verse-num" data-source-ref="60:05">ה׳</span> והנמים שהתעוררו — הם ישבחוך.  
+<span class="verse-num" data-source-ref="60:06">ו׳</span> אז ייאספו כל העמים לציון  
+<span class="verse-num" data-source-ref="60:07">ז׳</span> והאומות לשערי ירושלים.  
+<span class="verse-num" data-source-ref="60:08">ח׳</span> כולם יהיו ענווים וצדיקים,  
+<span class="verse-num" data-source-ref="60:09">ט׳</span> יראי שם האדון צבאות  
+<span class="verse-num" data-source-ref="60:10">י׳</span> ועושי רצונו.  
+<span class="verse-num" data-source-ref="60:11">י״א</span> כל זרע אברהם  
+<span class="verse-num" data-source-ref="60:12">י״ב</span> ובני יעקב הבחירים,  
+<span class="verse-num" data-source-ref="60:13">י״ג</span> כל גולת ישראל  
+<span class="verse-num" data-source-ref="60:14">י״ד</span> וכל אשר נפוצו בכל רוחות השמים,  
+<span class="verse-num" data-source-ref="60:15">ט״ו</span> במעברי הים  
+<span class="verse-num" data-source-ref="60:16">ט״ז</span> ובכנפי ים העולם —  
+<span class="verse-num" data-source-ref="60:17">י״ז</span> כולם ייאספו ויבואו ביום ההוא  
+<span class="verse-num" data-source-ref="60:18">י״ח</span> מן המזרח ומן המערב,  
+<span class="verse-num" data-source-ref="60:19">י״ט</span> מן הצפון ומן הדרום,  
+<span class="verse-num" data-source-ref="60:20">כ׳</span> מקצות הארץ,  
+<span class="verse-num" data-source-ref="60:21">כ״א</span> מכל איי הימים,  
+<span class="verse-num" data-source-ref="60:22">כ״ב</span> מן ההר, מן הרמה ומן הבקעה.  
+<span class="verse-num" data-source-ref="60:23">כ״ג</span> דרכים תידרשנה בים,  
+<span class="verse-num" data-source-ref="60:24">כ״ד</span> ושבילים יהיו במעמקי הימים,  
+<span class="verse-num" data-source-ref="60:25">כ״ה</span> וכל הבחירים יעברו בהם  
+<span class="verse-num" data-source-ref="60:26">כ״ו</span> להתאסף בתוך ירושלים.  
+<span class="verse-num" data-source-ref="60:27">כ״ז</span> יהיה להם כאשר היה בהוציא האלוהים אותם מארץ מצרים:  
+<span class="verse-num" data-source-ref="60:28">כ״ח</span> ההרים ייכבשו לפניהם והרמות ייפתחו,  
+<span class="verse-num" data-source-ref="60:29">כ״ט</span> כמו שהיה בים בימי משה בעת שעברו.  
+<span class="verse-num" data-source-ref="60:30">ל׳</span> תהיה להם דרך סלולה, ולא ילכו לעקוף את פרת וחידקל.
