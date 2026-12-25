@@ -194,8 +194,8 @@ for (const check of [
     markers: ["תשע מאות ותשעים וחמש שנה", "פרק א"],
   },
   {
-    file: "_site/texts/greek/tsavaat-avraham/b/page-3/index.html",
-    markers: ["סופר הצדק, חנוך", "פרק יא"],
+    file: "_site/texts/greek/tsavaat-avraham/b/page-11/index.html",
+    markers: ["סופר הצדק, חנוך", "פרק י״א"],
   },
   {
     file: "_site/texts/coptic/athanasius-prologue/index.html",
