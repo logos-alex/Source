@@ -20,17 +20,24 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-49:01  וסגי אתוְתא ותדמרְתא נעבד٠  
-49:02  מיְתא לא משכח סך למקמ٠  
-49:03  ותהוא מַלכותא דילה ואוחדנה עדן עדנְין ופלגות עדנ٠  
-49:04  הנו תלת שנְין ושתא ירְחינ٠  
-49:05  ונשַרא למקמו דח&#123;נ&#125;&lt;יי&gt;ן בצהיונ٠  
-49:06  ופולחן נוכרְי באורישלמ٠  
-49:07  ולוטתא מן שמיא נקבל٠  
-49:08  ונתנכל נכְלין ביְשין על קרְיבוהי٠
+<span class="verse-num" data-source-ref="49:01">א׳</span> וסגי אתוְתא ותדמרְתא נעבד٠    
+<span class="verse-num" data-source-ref="49:02">ב׳</span> מיְתא לא משכח סך למקמ٠    
+<span class="verse-num" data-source-ref="49:03">ג׳</span> ותהוא מַלכותא דילה ואוחדנה עדן עדנְין ופלגות עדנ٠    
+<span class="verse-num" data-source-ref="49:04">ד׳</span> הנו תלת שנְין ושתא ירְחינ٠    
+<span class="verse-num" data-source-ref="49:05">ה׳</span> ונשַרא למקמו דח&#123;נ&#125;&lt;יי&gt;ן בצהיונ٠    
+<span class="verse-num" data-source-ref="49:06">ו׳</span> ופולחן נוכרְי באורישלמ٠    
+<span class="verse-num" data-source-ref="49:07">ז׳</span> ולוטתא מן שמיא נקבל٠    
+<span class="verse-num" data-source-ref="49:08">ח׳</span> ונתנכל נכְלין ביְשין על קרְיבוהי٠  
+
+
 
 ### תרגום עברי
 
-ויעשה אותות רבים ותמיהות. המתים לא יוכל להקים. מלכותו ושלטונו יהיו עד עת עתים וחצי עת — שלוש שנים ושישה חודשים.
-
-הוא ישים את משכנו במקום חנייתם בציון ואת הפולחן הנוכרי בירושלים, וקללה מן השמים תקבל אותו. הוא יחשוב מחשבות רעות על קרוביו.
+<span class="verse-num" data-source-ref="49:01">א׳</span> ויעשה אותות רבים ותמיהות.  
+<span class="verse-num" data-source-ref="49:02">ב׳</span> המתים לא יוכל להקים.  
+<span class="verse-num" data-source-ref="49:03">ג׳</span> מלכותו ושלטונו יהיו עד עת עתים וחצי עת —  
+<span class="verse-num" data-source-ref="49:04">ד׳</span> שלוש שנים ושישה חודשים.  
+<span class="verse-num" data-source-ref="49:05">ה׳</span> הוא ישים את משכנו במקום חנייתם בציון  
+<span class="verse-num" data-source-ref="49:06">ו׳</span> ואת הפולחן הנוכרי בירושלים,  
+<span class="verse-num" data-source-ref="49:07">ז׳</span> וקללה מן השמים תקבל אותו.  
+<span class="verse-num" data-source-ref="49:08">ח׳</span> הוא יחשוב מחשבות רעות על קרוביו.
