@@ -44,7 +44,9 @@ description: "מדרש על אחוותם, מעלתם ושותפותם של אה�
 <span id="table-of-contents"></span>
 ## פרקי החיבור
 
-1. [אחוותם ומעלתם של אהרן ומשה](/Source/texts/hebrew/toldot-aharon-moshe/page-1/)
+1. [חלק 1 — אחוותם ומעלתם של אהרן ומשה — עמ׳ 228–229]({{ '/texts/hebrew/toldot-aharon-moshe/page-1/' | url }})
+2. [חלק 2 — המשך הדרשות על נבואת אהרן ושירות משה — עמ׳ 230–231]({{ '/texts/hebrew/toldot-aharon-moshe/page-2/' | url }})
+
 
 ## מקורות
 
