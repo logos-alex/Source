@@ -188,7 +188,7 @@
 
   {% if pageNumber and pageNumber != 0 and notes %}
     <div class="footnotes">
-      <h2 class="footnotes__heading">הערות וביאורים</h2>
+      <h2 class="footnotes__heading">{{ notesHeading or "הערות וביאורים" }}</h2>
       <ul>
         {% for note in notes %}
           <li id="note-{{ loop.index }}">
