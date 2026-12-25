@@ -33,11 +33,10 @@ description: "נוסח א׳ הארוך של צוואת אברהם — עשרים
 
 <h2 id="table-of-contents">פרקי החיבור</h2>
 
-1. [פרק א׳ — שנות אברהם, הכנסת האורחים ושליחות מיכאל]({{ '/texts/greek/tsavaat-avraham/a/page-1/' | url }})
-2. [פרקים ב׳–ה׳ — המפגש בשדה, העץ המדבר, הסעודה וחלום יצחק]({{ '/texts/greek/tsavaat-avraham/a/page-1/' | url }})
-3. [פרקים ו׳–י׳ — זיהוי שרה, סירוב אברהם והמסע במרכבת הכרובים]({{ '/texts/greek/tsavaat-avraham/a/page-2/' | url }})
-4. [פרקים י״א–ט״ו — שני השערים, ספר הדין, הבל ותפילת אברהם]({{ '/texts/greek/tsavaat-avraham/a/page-3/' | url }})
-5. [פרקים ט״ז–כ׳ — המוות, שבעת ראשי התנינים, מרמת היד ועליית אברהם]({{ '/texts/greek/tsavaat-avraham/a/page-4/' | url }})
+1. [חלק א׳ — פרקים א׳–ה׳: האירוח, שליחות מיכאל וחלום יצחק]({{ '/texts/greek/tsavaat-avraham/a/page-1/' | url }})
+2. [חלק ב׳ — פרקים ו׳–י׳: זיהוי שרה, סירוב אברהם והמסע במרכבת הכרובים]({{ '/texts/greek/tsavaat-avraham/a/page-2/' | url }})
+3. [חלק ג׳ — פרקים י״א–ט״ו: שני השערים, ספר הדין, הבל ותפילת אברהם]({{ '/texts/greek/tsavaat-avraham/a/page-3/' | url }})
+4. [חלק ד׳ — פרקים ט״ז–כ׳: המוות, שבעת ראשי התנינים, מרמת היד ועליית אברהם]({{ '/texts/greek/tsavaat-avraham/a/page-4/' | url }})
 
 ## השוואה לנוסחים אחרים
 
