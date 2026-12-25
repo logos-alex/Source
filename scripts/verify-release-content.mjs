@@ -313,43 +313,7 @@ try {
     console.error("❌ Missing updates.spotlight data for homepage current focus");
     failures.count += 1;
   }
-  if (updates.spotlightSecondary) {
-    expectIncludes(
-      home,
-      `data-home-current-focus-secondary="${updates.spotlightSecondary.id}"`,
-      "homepage secondary current-focus id",
-      homeFile,
-      failures,
-    );
-    expectIncludes(home, updates.spotlightSecondary.title, "homepage secondary current-focus title", homeFile, failures);
-    expectIncludes(home, updates.spotlightSecondary.note, "homepage secondary current-focus note", homeFile, failures);
-    expectIncludes(
-      home,
-      `data-home-spotlight-secondary-primary="${updates.spotlightSecondary.primaryLink.id}"`,
-      "homepage secondary current-focus primary link",
-      homeFile,
-      failures,
-    );
-    for (const link of updates.spotlightSecondary.links || []) {
-      expectIncludes(
-        home,
-        `data-home-spotlight-secondary-link="${link.id}"`,
-        `homepage secondary spotlight link '${link.id}'`,
-        homeFile,
-        failures,
-      );
-      expectIncludes(
-        home,
-        `href="${withSitePrefix(link.href)}"`,
-        `homepage secondary spotlight href '${link.href}'`,
-        homeFile,
-        failures,
-      );
-    }
-  } else {
-    console.error("❌ Missing updates.spotlightSecondary data for homepage secondary current focus");
-    failures.count += 1;
-  }
+  // The homepage uses one consolidated focus section; a secondary focus block is not required.
 
   for (const key of ["abraham", "moshe"]) {
     expectIncludes(
