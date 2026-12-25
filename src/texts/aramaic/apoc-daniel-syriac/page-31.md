@@ -20,40 +20,62 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-62:01  וכלהון כאְנא וזדיְקא٠  
-62:02  וכלהון דחְלי שמה דמריא חַילתנא׃  
-62:03  ונתכנשון ונעלון לגוהּ בגלֶא ריש בחדותא  
-62:04  למסב מדם דאתמלך להונ٠  
-62:05  ונחדון בחדותא דצהיון  
-62:06  ובדיּצהּ דאורישלמ٠  
-62:07  ובשורְיהּ דנורא נעלונ٠  
-62:08  ובשבְיבא דנורא נדרְכן רְגליהונ٠  
-62:09  וטלא תהוא נורא תחית רְגליהונ٠  
-62:10  ושבְיבא דנורא נהוון מיְא קדְישא٠  
-62:11  ונעלון כלהון כאְנא וזדיְקא٠  
-62:12  וכל דחְלי שמה דמריא חַילתנא ועבְדי צבינה٠  
-62:13  וכל גברא מנהון בתרעא דבית אבוהי נעול٠  
-62:14  ולמנתא דשבטה נאזל٠  
-62:15  וכל דלא משכח למעל בתרעא דנורא٠  
-62:16  שנְוהי נחַרק מנ לבר٠  
-62:17  ותהוא אורישלם משבחתא ומיתרתא ומחררתא٠  
-62:18  דירא דשלמא וקריתא דשלמא תתקרא٠  
-62:19  ועורלא וטמאא לא נעול להּ٠  
-62:20  ונהוון עמורְיהּ בחדותא ונשרון בגוהּ٠  
-62:21  ונתכלהון ונארתון ארעהּ לקימא דלעלמ٠  
-62:22  ותוב לליא לא נהוא עליהּ٠  
-62:23  ומערְבי שמשא וסהרא לא נהוון בגוהּ٠  
-62:24  ועל נוהרא דשמשא לא תסתנקי٠  
-62:25  ואפלא על סהרא٠  
-62:26  אלא נוהרה דמריא חַילתנא٠  
-62:27  וזיוה דמשיחא נהוא נהיר עליהּ לעלם עלמינ׃
+<span class="verse-num" data-source-ref="62:01">א׳</span> וכלהון כאְנא וזדיְקא٠    
+<span class="verse-num" data-source-ref="62:02">ב׳</span> וכלהון דחְלי שמה דמריא חַילתנא׃    
+<span class="verse-num" data-source-ref="62:03">ג׳</span> ונתכנשון ונעלון לגוהּ בגלֶא ריש בחדותא    
+<span class="verse-num" data-source-ref="62:04">ד׳</span> למסב מדם דאתמלך להונ٠    
+<span class="verse-num" data-source-ref="62:05">ה׳</span> ונחדון בחדותא דצהיון    
+<span class="verse-num" data-source-ref="62:06">ו׳</span> ובדיּצהּ דאורישלמ٠    
+<span class="verse-num" data-source-ref="62:07">ז׳</span> ובשורְיהּ דנורא נעלונ٠    
+<span class="verse-num" data-source-ref="62:08">ח׳</span> ובשבְיבא דנורא נדרְכן רְגליהונ٠    
+<span class="verse-num" data-source-ref="62:09">ט׳</span> וטלא תהוא נורא תחית רְגליהונ٠    
+<span class="verse-num" data-source-ref="62:10">י׳</span> ושבְיבא דנורא נהוון מיְא קדְישא٠    
+<span class="verse-num" data-source-ref="62:11">י״א</span> ונעלון כלהון כאְנא וזדיְקא٠    
+<span class="verse-num" data-source-ref="62:12">י״ב</span> וכל דחְלי שמה דמריא חַילתנא ועבְדי צבינה٠    
+<span class="verse-num" data-source-ref="62:13">י״ג</span> וכל גברא מנהון בתרעא דבית אבוהי נעול٠    
+<span class="verse-num" data-source-ref="62:14">י״ד</span> ולמנתא דשבטה נאזל٠    
+<span class="verse-num" data-source-ref="62:15">ט״ו</span> וכל דלא משכח למעל בתרעא דנורא٠    
+<span class="verse-num" data-source-ref="62:16">ט״ז</span> שנְוהי נחַרק מנ לבר٠    
+<span class="verse-num" data-source-ref="62:17">י״ז</span> ותהוא אורישלם משבחתא ומיתרתא ומחררתא٠    
+<span class="verse-num" data-source-ref="62:18">י״ח</span> דירא דשלמא וקריתא דשלמא תתקרא٠    
+<span class="verse-num" data-source-ref="62:19">י״ט</span> ועורלא וטמאא לא נעול להּ٠    
+<span class="verse-num" data-source-ref="62:20">כ׳</span> ונהוון עמורְיהּ בחדותא ונשרון בגוהּ٠    
+<span class="verse-num" data-source-ref="62:21">כ״א</span> ונתכלהון ונארתון ארעהּ לקימא דלעלמ٠    
+<span class="verse-num" data-source-ref="62:22">כ״ב</span> ותוב לליא לא נהוא עליהּ٠    
+<span class="verse-num" data-source-ref="62:23">כ״ג</span> ומערְבי שמשא וסהרא לא נהוון בגוהּ٠    
+<span class="verse-num" data-source-ref="62:24">כ״ד</span> ועל נוהרא דשמשא לא תסתנקי٠    
+<span class="verse-num" data-source-ref="62:25">כ״ה</span> ואפלא על סהרא٠    
+<span class="verse-num" data-source-ref="62:26">כ״ו</span> אלא נוהרה דמריא חַילתנא٠    
+<span class="verse-num" data-source-ref="62:27">כ״ז</span> וזיוה דמשיחא נהוא נהיר עליהּ לעלם עלמינ׃  
+
+
 
 ### תרגום עברי
 
-כולם יהיו ענווים וצדיקים, כולם יראי שם האדון צבאות.
-
-הם ייאספו ויבואו לתוכה בגילוי ראש ובשמחה, לקחת את אשר נגזר להם. ישמחו בשמחת ציון ובצהלת ירושלים. ייכנסו בחומות אש וידרכו בשלהבת אש; האש תהיה טל תחת רגליהם, ושביבי האש יהיו מים קדושים.
-
-כולם ייכנסו, ענווים וצדיקים, יראי שם האדון צבאות ועושי רצונו. כל איש מהם יבוא בשער בית אביו וילך למניין שבטו. וכל מי שלא יוכל להיכנס בשער האש — שיניו תחרוקנה בחוץ.
-
-ירושלים תהיה משובחת, נעלה וחופשייה; דירת שלום וקריית שלום תיקרא. ערל וטמא לא יבוא בה. יושביה ישבו בה בשמחה, יירשו וינחילו את ארצה לחוק עולם. עוד לא יהיה עליה לילה, ומעריבי שמש וירח לא יהיו בקרבה. היא לא תסמוך על אור השמש ואף לא על הירח, אלא אור האדון צבאות וזיו המשיח יאירו עליה לעולמי עולמים.
+<span class="verse-num" data-source-ref="62:01">א׳</span> כולם יהיו ענווים וצדיקים,  
+<span class="verse-num" data-source-ref="62:02">ב׳</span> כולם יראי שם האדון צבאות.  
+<span class="verse-num" data-source-ref="62:03">ג׳</span> הם ייאספו ויבואו לתוכה בגילוי ראש ובשמחה,  
+<span class="verse-num" data-source-ref="62:04">ד׳</span> לקחת את אשר נגזר להם.  
+<span class="verse-num" data-source-ref="62:05">ה׳</span> ישמחו בשמחת ציון  
+<span class="verse-num" data-source-ref="62:06">ו׳</span> ובצהלת ירושלים.  
+<span class="verse-num" data-source-ref="62:07">ז׳</span> ייכנסו בחומות אש  
+<span class="verse-num" data-source-ref="62:08">ח׳</span> וידרכו בשלהבת אש;  
+<span class="verse-num" data-source-ref="62:09">ט׳</span> האש תהיה טל תחת רגליהם,  
+<span class="verse-num" data-source-ref="62:10">י׳</span> ושביבי האש יהיו מים קדושים.  
+<span class="verse-num" data-source-ref="62:11">י״א</span> כולם ייכנסו,  
+<span class="verse-num" data-source-ref="62:12">י״ב</span> ענווים וצדיקים,  
+<span class="verse-num" data-source-ref="62:13">י״ג</span> יראי שם האדון צבאות ועושי רצונו.  
+<span class="verse-num" data-source-ref="62:14">י״ד</span> כל איש מהם יבוא בשער בית אביו  
+<span class="verse-num" data-source-ref="62:15">ט״ו</span> וילך למניין שבטו.  
+<span class="verse-num" data-source-ref="62:16">ט״ז</span> וכל מי שלא יוכל להיכנס בשער האש —  
+<span class="verse-num" data-source-ref="62:17">י״ז</span> שיניו תחרוקנה בחוץ.  
+<span class="verse-num" data-source-ref="62:18">י״ח</span> ירושלים תהיה משובחת, נעלה וחופשייה;  
+<span class="verse-num" data-source-ref="62:19">י״ט</span> דירת שלום וקריית שלום תיקרא.  
+<span class="verse-num" data-source-ref="62:20">כ׳</span> ערל וטמא לא יבוא בה.  
+<span class="verse-num" data-source-ref="62:21">כ״א</span> יושביה ישבו בה בשמחה,  
+<span class="verse-num" data-source-ref="62:22">כ״ב</span> יירשו וינחילו את ארצה לחוק עולם.  
+<span class="verse-num" data-source-ref="62:23">כ״ג</span> עוד לא יהיה עליה לילה,  
+<span class="verse-num" data-source-ref="62:24">כ״ד</span> ומעריבי שמש וירח לא יהיו בקרבה.  
+<span class="verse-num" data-source-ref="62:25">כ״ה</span> היא לא תסמוך על אור השמש ואף לא על הירח,  
+<span class="verse-num" data-source-ref="62:26">כ״ו</span> אלא אור האדון צבאות וזיו המשיח  
+<span class="verse-num" data-source-ref="62:27">כ״ז</span> יאירו עליה לעולמי עולמים.
