@@ -47,6 +47,15 @@ bodyClass: home-page
     <section class="home-description" aria-label="על האוצר">
               <p>ספרים חיצוניים הם חיבורים הקשורים למקרא ולדמויותיו — לעיתים מיוחסים להן — ולצדם כתבים מן המסורת הנוצרית הקדומה. הם לא נכללו בקאנון של כ״ד ספרי המקרא, ומעמדם בקאנונים הנוצריים משתנה. רבים מהם לא נשתמרו בעברית, ושרדו עד ימינו בתרגומים ללשונות אחרות, ולעיתים גם בעיבודים ובנוסחים שהתגלגלו במסורות שונות. הדים ומקבילות להם נשתמרו גם במדרש, בתלמוד, בפרשנות ובספרות האגדה והסוד.</p>
             </section>
+
+    <section class="home-on-deck" aria-labelledby="home-on-deck-title">
+      <h2 id="home-on-deck-title">על הפרק</h2>
+      <ul class="home-on-deck__list">
+        <li>כתבי ירמיהו וברוך החיצוניים</li>
+        <li>מסורות איוב החיצוניות</li>
+        <li>ספרות דניאל נוספת</li>
+      </ul>
+    </section>
     
     {% if updates.spotlight %}
         <section class="home-current-focus" aria-labelledby="home-current-focus-title" data-home-current-focus="{{ updates.spotlight.id }}">
