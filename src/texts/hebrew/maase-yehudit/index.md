@@ -48,15 +48,15 @@ description: "נוסח יהודי מאוחר של מעשה יהודית מתוך
 <span id="table-of-contents"></span>
 ## פרקי החיבור
 
-1. [פרק א׳ — פתיחת המעשה ותפילתה של יהודית]({{ '/texts/hebrew/maase-yehudit/page-1/' | url }})
-2. [פרק ב׳ — מצור הולופרנס על בתוליה]({{ '/texts/hebrew/maase-yehudit/page-2/' | url }})
-3. [פרק ג׳ — מצוקת העיר ותחינת הזקנים]({{ '/texts/hebrew/maase-yehudit/page-3/' | url }})
-4. [פרק ד׳ — שיחת יהודית עם עוזיה והחלטתה לצאת]({{ '/texts/hebrew/maase-yehudit/page-4/' | url }})
+1. [פרק א׳ — פלישת אליפורני ומצורו על ירושלים]({{ '/texts/hebrew/maase-yehudit/page-1/' | url }})
+2. [פרק ב׳ — המצור, הרעב ותפילת ישראל]({{ '/texts/hebrew/maase-yehudit/page-2/' | url }})
+3. [פרק ג׳ — יהודית האלמנה ותפילתה]({{ '/texts/hebrew/maase-yehudit/page-3/' | url }})
+4. [פרק ד׳ — תפילת יהודית וקבלת שליחותה]({{ '/texts/hebrew/maase-yehudit/page-4/' | url }})
 5. [פרק ה׳ — יציאת יהודית אל מחנה האויב]({{ '/texts/hebrew/maase-yehudit/page-5/' | url }})
-6. [פרק ו׳ — בואה אל הולופרנס והכנת המשתה]({{ '/texts/hebrew/maase-yehudit/page-6/' | url }})
-7. [פרק ז׳ — משתה הולופרנס ועריפת ראשו]({{ '/texts/hebrew/maase-yehudit/page-7/' | url }})
-8. [פרק ח׳ — מנוסת צבא האויב ותשועת ישראל]({{ '/texts/hebrew/maase-yehudit/page-8/' | url }})
-9. [פרק ט׳ — התגיירות המלך וחתימת המעשה]({{ '/texts/hebrew/maase-yehudit/page-9/' | url }})
+6. [פרק ו׳ — משתה אליפורני וההזמנה ליהודית]({{ '/texts/hebrew/maase-yehudit/page-6/' | url }})
+7. [פרק ז׳ — נאום יהודית ותשועת ישראל]({{ '/texts/hebrew/maase-yehudit/page-7/' | url }})
+8. [פרק ח׳ — מפלת צבא אליפורני וביזת המחנה]({{ '/texts/hebrew/maase-yehudit/page-8/' | url }})
+9. [פרק ט׳ — התגיירות המלך וישראל]({{ '/texts/hebrew/maase-yehudit/page-9/' | url }})
 
 
 ## מקורות
