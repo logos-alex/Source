@@ -64,7 +64,7 @@ description: "הנוסח היווני של אגדת ישעיה: עליית הנ�
 
 לקריאה משלימה באתר: [**עליית ישעיהו (מן הגעז)**](/Source/texts/geez/aliyat-yeshayahu/) · [**צוואת אברהם — הנוסחים היווניים**](/Source/texts/greek/tsavaat-avraham/).
 
-## תוכן העניינים
+<h2 id="table-of-contents">תוכן העניינים</h2>
 
 1. [יחידה א׳ — חזקיהו, מנשה ונבואת ישעיהו על מותו](/Source/texts/greek/maale-yeshayahu/page-1/)
 2. [יחידה ב׳ — עליית ישעיהו דרך שבעת הרקיעים](/Source/texts/greek/maale-yeshayahu/page-2/)
