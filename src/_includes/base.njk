@@ -8,7 +8,7 @@
     {% set clarity = thirdParty.clarity or {} %}
     {% set disqusConfig = thirdParty.disqus or {} %}
     {% set translate = thirdParty.translate or {} %}
-    {% set defaultDescription = "אפוקריפה — בית המדרש לספרים חיצוניים: חיבורים, חזיונות ומסורות חוץ־תנ״כיות שנשתמרו בעברית ובעדים בלשונות שונות, עם מבואות, הערות וביאורים." %}
+    {% set defaultDescription = "אפוקריפא — בית המדרש לספרים חיצוניים: חיבורים, חזיונות ומסורות חוץ־תנ״כיות שנשתמרו בעברית ובעדים בלשונות שונות, עם מבואות, הערות וביאורים." %}
     {% set pageDescription = description or defaultDescription %}
     {% set ogImageUrl = site.origin ~ site.pathPrefix ~ 'assets/og-image.png' %}
     {% set canonicalUrl = site.origin ~ site.pathPrefix %}
@@ -22,7 +22,7 @@
     {% if bEntry and bEntry.versions and version and bEntry.versions[version] and (bEntry.versions | length) > 1 %}
       {% set bName = bName + ", " + bEntry.versions[version].title %}
     {% endif %}
-    <title>{% if page.url == '/' %}אפוקריפה — בית המדרש לספרים חיצוניים{% elif bName and pageNumber and pageNumber != 0 %}{{ title }} — {{ bName }} | אפוקריפה{% else %}{{ title }} | אפוקריפה{% endif %}</title>
+    <title>{% if page.url == '/' %}אפוקריפא — בית המדרש לספרים חיצוניים{% elif bName and pageNumber and pageNumber != 0 %}{{ title }} — {{ bName }} | אפוקריפא{% else %}{{ title }} | אפוקריפא{% endif %}</title>
 
     {# Pre-paint theme script — prevents flash-of-wrong-theme (FOUC) #}
     <script>
@@ -53,14 +53,14 @@
     <meta name="theme-color" content="#FAF6EE" media="(prefers-color-scheme: light)">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="אפוקריפה">
+    <meta name="apple-mobile-web-app-title" content="אפוקריפא">
     <meta name="mobile-web-app-capable" content="yes">
     <link rel="manifest" href="{{ '/manifest.json' | url }}">
 
     <!-- SEO & Meta Tags -->
     <meta name="description" content="{{ pageDescription }}">
     {% if searchAliases %}<meta data-pagefind-meta="search_aliases:{{ searchAliases | join(' ') }}">{% endif %}
-    <meta name="author" content="אפוקריפה">
+    <meta name="author" content="אפוקריפא">
     <meta name="robots" content="{% if robots %}{{ robots }}{% elif comingSoon %}noindex, follow{% else %}index, follow{% endif %}">
     <link rel="canonical" href="{{ canonicalUrl }}">
 
@@ -90,23 +90,23 @@
       {% set jsonLdType = "Article" %}
     {% endif %}
     <meta property="og:type" content="{{ ogType }}">
-    <meta property="og:title" content="{% if page.url == '/' %}אפוקריפה — בית המדרש לספרים חיצוניים{% else %}{{ title }} | אפוקריפה{% endif %}">
+    <meta property="og:title" content="{% if page.url == '/' %}אפוקריפא — בית המדרש לספרים חיצוניים{% else %}{{ title }} | אפוקריפא{% endif %}">
     <meta property="og:description" content="{{ pageDescription }}">
     <meta property="og:url" content="{{ canonicalUrl }}">
-    <meta property="og:site_name" content="אפוקריפה">
+    <meta property="og:site_name" content="אפוקריפא">
     <meta property="og:locale" content="he_IL">
     <meta property="og:image" content="{{ ogImageUrl }}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="לוגו אפוקריפה — חותם מעגלי עם האות למדא על רקע שנהב-ברונזה">
+    <meta property="og:image:alt" content="לוגו אפוקריפא — חותם מעגלי עם האות למדא על רקע שנהב-ברונזה">
 
     <!-- Twitter/X Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{% if page.url == '/' %}אפוקריפה — בית המדרש לספרים חיצוניים{% else %}{{ title }} | אפוקריפה{% endif %}">
+    <meta name="twitter:title" content="{% if page.url == '/' %}אפוקריפא — בית המדרש לספרים חיצוניים{% else %}{{ title }} | אפוקריפא{% endif %}">
     <meta name="twitter:description" content="{{ pageDescription }}">
     <meta name="twitter:url" content="{{ canonicalUrl }}">
     <meta name="twitter:image" content="{{ ogImageUrl }}">
-    <meta name="twitter:image:alt" content="לוגו אפוקריפה — חותם מעגלי עם האות למדא על רקע שנהב-ברונזה">
+    <meta name="twitter:image:alt" content="לוגו אפוקריפא — חותם מעגלי עם האות למדא על רקע שנהב-ברונזה">
 
     {# JSON-LD Structured Data — Article/Book/WebSite #}
     {% if page.url != '/' %}
@@ -138,11 +138,11 @@
       {% endif %}
       "author": {
         "@type": "Organization",
-        "name": "אפוקריפה"
+        "name": "אפוקריפא"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "אפוקריפה",
+        "name": "אפוקריפא",
         "logo": {
           "@type": "ImageObject",
           "url": "{{ site.origin }}{{ site.pathPrefix }}assets/favicon-512.png"
@@ -157,7 +157,8 @@
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "אפוקריפה",
+      "name": "אפוקריפא",
+      "alternateName": "אפוקריפה",
       "url": "{{ site.origin }}{{ site.pathPrefix }}",
       "inLanguage": "he",
       "potentialAction": {
@@ -171,8 +172,8 @@
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "אפוקריפה",
-      "alternateName": "בית המדרש לספרים חיצוניים",
+      "name": "אפוקריפא",
+      "alternateName": ["אפוקריפה", "בית המדרש לספרים חיצוניים"],
       "url": "{{ site.origin }}{{ site.pathPrefix }}",
       "logo": "{{ site.origin }}{{ site.pathPrefix }}assets/favicon-512.png",
       "description": {{ defaultDescription | jsonify | safe }},
@@ -275,7 +276,7 @@
             <a href="{{ '/' | url }}" class="site-brand">
               <span class="site-brand__mark" aria-hidden="true">{% include "logo-mark.njk" %}</span>
               <span class="site-brand__text">
-                <span class="site-brand__name">אפוקריפה</span>
+                <span class="site-brand__name">אפוקריפא</span>
                 <span class="site-brand__tagline">בית המדרש לספרים חיצוניים</span>
               </span>
             </a>
@@ -356,7 +357,7 @@
         <div class="footer-brand">
           <span class="footer-brand__mark" aria-hidden="true">{% include "logo-mark.njk" %}</span>
           <div class="footer-brand__text">
-            <span class="footer-brand__name">אפוקריפה</span>
+            <span class="footer-brand__name">אפוקריפא</span>
             <span class="footer-brand__tagline">בית המדרש לספרים חיצוניים</span>
           </div>
         </div>
