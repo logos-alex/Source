@@ -13,10 +13,29 @@ eleventyComputed:
 <div class="text-main category-listing">
   {% set profile = figureProfiles[figureKey] %}
   {% if profile and profile.openingQuote %}
-    <blockquote class="intro-quote">
-      <p><strong>„{{ profile.openingQuote.beforeEmphasis }}<em>{{ profile.openingQuote.emphasis }}</em>{{ profile.openingQuote.afterEmphasis }}”</strong></p>
-      <cite>— {{ profile.openingQuote.source }}</cite>
-    </blockquote>
+    {% if profile.openingQuote.sourceLines %}
+      <div class="opening-quote">
+        <blockquote class="opening-text opening-text--transliteration" lang="{{ profile.openingQuote.lang or 'syc-Hebr' }}" dir="rtl">
+          {% for line in profile.openingQuote.sourceLines %}
+            <p><span class="verse-num">{{ line.number }}</span>{{ line.text }}</p>
+          {% endfor %}
+        </blockquote>
+        {% if profile.openingQuote.translation %}
+          <details class="opening-source">
+            <summary>ותרגומו</summary>
+            <blockquote class="opening-text opening-text--translation" lang="he" dir="rtl">
+              <p>{{ profile.openingQuote.translation }}</p>
+            </blockquote>
+          </details>
+        {% endif %}
+        {% if profile.openingQuote.source %}<cite>— {{ profile.openingQuote.source }}</cite>{% endif %}
+      </div>
+    {% else %}
+      <blockquote class="intro-quote">
+        <p><strong>„{{ profile.openingQuote.beforeEmphasis }}<em>{{ profile.openingQuote.emphasis }}</em>{{ profile.openingQuote.afterEmphasis }}”</strong></p>
+        <cite>— {{ profile.openingQuote.source }}</cite>
+      </blockquote>
+    {% endif %}
   {% endif %}
   <header class="text-header">
     <p class="text-header__eyebrow">מפתח הייחוסים</p>
