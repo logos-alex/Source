@@ -20,41 +20,68 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-53:01  הּידין שמיא ושמְישמיא נתבַזעונ٠  
-53:02  אף רְקיעא כלהון אתרא נתלונ٠  
-53:03  הּידין אדוני צבאוות  
-53:04  אלה אלהְין ומרא מרְון ומלך מְלכין  
-53:05  רבא ודחילא٠  
-53:06  מן שמיא בחילא עשינא ותקיפא  
-53:07  וברבות יּאיותא על ענְנא דנוהרא  
-53:08  ועל מרכבתא דמיְא קדיְשאּ  
-53:09  בחַילא דתדמרְתא  
-53:10  ובשלהביתא דיּקדא ובגוזלתא דנורא  
-53:11  ובמְלאכא גנברְי חַילא٠  
-53:12  ונשתמע קלא מן רְומא סגיְאא  
-53:13  ונמלל בנורא עזיזתא ובשלהביתא דיּקדא٠  
-53:14  ונחדרוניהי מרְכבתא דנורא  
-53:15  ומשרְיתא דמְלאכא קדיְשא٠  
-53:16  נהַלך על כנְפא ונסים על ענְנא מרכבתה٠  
-53:17  נרכן שמיא ונחות וערְפלא תחית רְגלוהי٠  
-53:18  תחזיוהי ארעא ותזועי מן קדמוהי٠  
-53:19  וטורְא איך שעותא נתפשרונ٠  
-53:20  אף תהוְמא וכל ארעא  
-53:21  איך מַרטוטא נתפרס עליהונ٠  
-53:22  ונחזוניהי מיְא ונתתזיעונ٠  
-53:23  וגְללי ימא רבא על רְישי טורְא דבגוהּ נקומונ٠  
-53:24  וענְנא סגיְאתא נורא נהוְין רְזפנ٠  
-53:25  ונתפתחְן סיְמתא דנורא٠  
-53:26  ואוצרְא דרוחא דטמירין ברקיעא٠  
-53:27  ונתגליְן קדמוהי ביומא הּו דכסיְתא דבגו תהוְמא٠  
-53:28  הּידין ביומא הּו תשתחלי ארעא בנורא איך אברא٠  
-53:29  ונתכרכון איך מגלתא٠  
-53:30  ואף כוכְבא נעבר נוהרהונ٠
+<span class="verse-num" data-source-ref="53:01">א׳</span> הּידין שמיא ושמְישמיא נתבַזעונ٠    
+<span class="verse-num" data-source-ref="53:02">ב׳</span> אף רְקיעא כלהון אתרא נתלונ٠    
+<span class="verse-num" data-source-ref="53:03">ג׳</span> הּידין אדוני צבאוות    
+<span class="verse-num" data-source-ref="53:04">ד׳</span> אלה אלהְין ומרא מרְון ומלך מְלכין    
+<span class="verse-num" data-source-ref="53:05">ה׳</span> רבא ודחילא٠    
+<span class="verse-num" data-source-ref="53:06">ו׳</span> מן שמיא בחילא עשינא ותקיפא    
+<span class="verse-num" data-source-ref="53:07">ז׳</span> וברבות יּאיותא על ענְנא דנוהרא    
+<span class="verse-num" data-source-ref="53:08">ח׳</span> ועל מרכבתא דמיְא קדיְשאּ    
+<span class="verse-num" data-source-ref="53:09">ט׳</span> בחַילא דתדמרְתא    
+<span class="verse-num" data-source-ref="53:10">י׳</span> ובשלהביתא דיּקדא ובגוזלתא דנורא    
+<span class="verse-num" data-source-ref="53:11">י״א</span> ובמְלאכא גנברְי חַילא٠    
+<span class="verse-num" data-source-ref="53:12">י״ב</span> ונשתמע קלא מן רְומא סגיְאא    
+<span class="verse-num" data-source-ref="53:13">י״ג</span> ונמלל בנורא עזיזתא ובשלהביתא דיּקדא٠    
+<span class="verse-num" data-source-ref="53:14">י״ד</span> ונחדרוניהי מרְכבתא דנורא    
+<span class="verse-num" data-source-ref="53:15">ט״ו</span> ומשרְיתא דמְלאכא קדיְשא٠    
+<span class="verse-num" data-source-ref="53:16">ט״ז</span> נהַלך על כנְפא ונסים על ענְנא מרכבתה٠    
+<span class="verse-num" data-source-ref="53:17">י״ז</span> נרכן שמיא ונחות וערְפלא תחית רְגלוהי٠    
+<span class="verse-num" data-source-ref="53:18">י״ח</span> תחזיוהי ארעא ותזועי מן קדמוהי٠    
+<span class="verse-num" data-source-ref="53:19">י״ט</span> וטורְא איך שעותא נתפשרונ٠    
+<span class="verse-num" data-source-ref="53:20">כ׳</span> אף תהוְמא וכל ארעא    
+<span class="verse-num" data-source-ref="53:21">כ״א</span> איך מַרטוטא נתפרס עליהונ٠    
+<span class="verse-num" data-source-ref="53:22">כ״ב</span> ונחזוניהי מיְא ונתתזיעונ٠    
+<span class="verse-num" data-source-ref="53:23">כ״ג</span> וגְללי ימא רבא על רְישי טורְא דבגוהּ נקומונ٠    
+<span class="verse-num" data-source-ref="53:24">כ״ד</span> וענְנא סגיְאתא נורא נהוְין רְזפנ٠    
+<span class="verse-num" data-source-ref="53:25">כ״ה</span> ונתפתחְן סיְמתא דנורא٠    
+<span class="verse-num" data-source-ref="53:26">כ״ו</span> ואוצרְא דרוחא דטמירין ברקיעא٠    
+<span class="verse-num" data-source-ref="53:27">כ״ז</span> ונתגליְן קדמוהי ביומא הּו דכסיְתא דבגו תהוְמא٠    
+<span class="verse-num" data-source-ref="53:28">כ״ח</span> הּידין ביומא הּו תשתחלי ארעא בנורא איך אברא٠    
+<span class="verse-num" data-source-ref="53:29">כ״ט</span> ונתכרכון איך מגלתא٠    
+<span class="verse-num" data-source-ref="53:30">ל׳</span> ואף כוכְבא נעבר נוהרהונ٠  
+
+
 
 ### תרגום עברי
 
-אז ייבקעו השמים ושמי השמים, ואף הרקיע כולו ייתן את מקומו. אז ייראה האדון צבאות, האל האלוהים ואדון האדונים, מלך המלכים הגדול והנורא, מן השמים בחיל עצום ותקיף וברוב הדר, על ענן האור ועל מרכבת המים הקדושה, בחיל מופלא, שלהבת בוערת וזיקי אש, ועמו מלאך גיבור חיל.
-
-קול גדול יישמע מן המרום והוא ידבר באש עזה ובשלהבת בוערת. מרכבת אש תקיף אותו ומחנה מלאכים קדושים. הוא ילך על כנף וירכב על ענן במרכבתו; השמים ירכינו ויירדו, וערפל יהיה תחת רגליו. הארץ תראה אותו ותזדעזע מלפניו; ההרים יימסו כשעווה, ואף התהום וכל הארץ ינועו כמרטוט הנפרש עליהם.
-
-המים יראו אותו ויזדעזעו, וגלי הים הגדול יקומו על ראשי ההרים אשר בתוכו. עננים רבים ואש יזהרו, מקורות האש ייפתחו ואוצרות הרוח הנסתרים שברקיע יתגלו לפניו ביום ההוא. אז תישרף הארץ באש כאש קוצים, תתכרבל כמגילה, ואף הכוכבים יעברו מאורם.
+<span class="verse-num" data-source-ref="53:01">א׳</span> אז ייבקעו השמים ושמי השמים,  
+<span class="verse-num" data-source-ref="53:02">ב׳</span> ואף הרקיע כולו ייתן את מקומו.  
+<span class="verse-num" data-source-ref="53:03">ג׳</span> אז ייראה האדון צבאות,  
+<span class="verse-num" data-source-ref="53:04">ד׳</span> האל האלוהים ואדון האדונים,  
+<span class="verse-num" data-source-ref="53:05">ה׳</span> מלך המלכים הגדול והנורא,  
+<span class="verse-num" data-source-ref="53:06">ו׳</span> מן השמים בחיל עצום ותקיף  
+<span class="verse-num" data-source-ref="53:07">ז׳</span> וברוב הדר, על ענן האור  
+<span class="verse-num" data-source-ref="53:08">ח׳</span> ועל מרכבת המים הקדושה,  
+<span class="verse-num" data-source-ref="53:09">ט׳</span> בחיל מופלא,  
+<span class="verse-num" data-source-ref="53:10">י׳</span> שלהבת בוערת וזיקי אש,  
+<span class="verse-num" data-source-ref="53:11">י״א</span> ועמו מלאך גיבור חיל.  
+<span class="verse-num" data-source-ref="53:12">י״ב</span> קול גדול יישמע מן המרום  
+<span class="verse-num" data-source-ref="53:13">י״ג</span> והוא ידבר באש עזה ובשלהבת בוערת.  
+<span class="verse-num" data-source-ref="53:14">י״ד</span> מרכבת אש תקיף אותו  
+<span class="verse-num" data-source-ref="53:15">ט״ו</span> ומחנה מלאכים קדושים.  
+<span class="verse-num" data-source-ref="53:16">ט״ז</span> הוא ילך על כנף וירכב על ענן במרכבתו;  
+<span class="verse-num" data-source-ref="53:17">י״ז</span> השמים ירכינו ויירדו, וערפל יהיה תחת רגליו.  
+<span class="verse-num" data-source-ref="53:18">י״ח</span> הארץ תראה אותו ותזדעזע מלפניו;  
+<span class="verse-num" data-source-ref="53:19">י״ט</span> ההרים יימסו כשעווה,  
+<span class="verse-num" data-source-ref="53:20">כ׳</span> ואף התהום וכל הארץ ינועו  
+<span class="verse-num" data-source-ref="53:21">כ״א</span> כמרטוט הנפרש עליהם.  
+<span class="verse-num" data-source-ref="53:22">כ״ב</span> המים יראו אותו ויזדעזעו,  
+<span class="verse-num" data-source-ref="53:23">כ״ג</span> וגלי הים הגדול יקומו על ראשי ההרים אשר בתוכו.  
+<span class="verse-num" data-source-ref="53:24">כ״ד</span> עננים רבים ואש יזהרו,  
+<span class="verse-num" data-source-ref="53:25">כ״ה</span> מקורות האש ייפתחו  
+<span class="verse-num" data-source-ref="53:26">כ״ו</span> ואוצרות הרוח הנסתרים שברקיע  
+<span class="verse-num" data-source-ref="53:27">כ״ז</span> יתגלו לפניו ביום ההוא.  
+<span class="verse-num" data-source-ref="53:28">כ״ח</span> אז תישרף הארץ באש כאש קוצים,  
+<span class="verse-num" data-source-ref="53:29">כ״ט</span> תתכרבל כמגילה,  
+<span class="verse-num" data-source-ref="53:30">ל׳</span> ואף הכוכבים יעברו מאורם.
