@@ -2,6 +2,7 @@
 layout: text-page
 title: "חלק א׳ — האירוח, שליחות מיכאל וחלום יצחק"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 source: greek
 figure: abraham
 pageNumber: 1
