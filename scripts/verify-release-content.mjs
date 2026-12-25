@@ -265,6 +265,11 @@ try {
     'class="home-entry-quote"',
     '<summary>ותרגומו</summary>',
     'class="home-description"',
+    'class="home-on-deck"',
+    'id="home-on-deck-title"',
+    "כתבי ירמיהו וברוך החיצוניים",
+    "מסורות איוב החיצוניות",
+    "ספרות דניאל נוספת",
     "ספרים חיצוניים הם חיבורים",
     "הדים ומקבילות להם נשתמרו",
     'class="home-collection-stats"',
@@ -286,6 +291,12 @@ try {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
   }
 
+  const onDeckCount = (home.match(/class="home-on-deck"/g) || []).length;
+  if (onDeckCount !== 1 || home.includes("נוסח עדכני, שלם ומתוקן של שלוש צוואות האבות")) {
+    console.error("❌ Homepage must retain one concise 'על הפרק' list without the retired Three Testaments item");
+    failures.count += 1;
+  }
+
   const focusCount = (home.match(/class="home-current-focus"/g) || []).length;
   if (focusCount !== 1 || home.includes("data-home-current-focus-secondary")) {
     console.error("❌ Homepage must contain exactly one consolidated current-focus section");
@@ -294,9 +305,10 @@ try {
 
   const quotationIndex = home.indexOf('class="home-entry-quote"');
   const descriptionIndex = home.indexOf('class="home-description"');
+  const onDeckIndex = home.indexOf('class="home-on-deck"');
   const focusIndex = home.indexOf('class="home-current-focus"');
-  if (!(quotationIndex >= 0 && quotationIndex < descriptionIndex && descriptionIndex < focusIndex)) {
-    console.error("❌ Homepage opening order must be quotation, description, then current focus");
+  if (!(quotationIndex >= 0 && quotationIndex < descriptionIndex && descriptionIndex < onDeckIndex && onDeckIndex < focusIndex)) {
+    console.error("❌ Homepage opening order must be quotation, description, 'על הפרק', then current focus");
     failures.count += 1;
   }
 
