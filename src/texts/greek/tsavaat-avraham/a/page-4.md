@@ -2,6 +2,7 @@
 layout: text-page
 title: "חלק ד׳ — המוות, פניו האמיתיים ופטירת אברהם"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 source: greek
 figure: abraham
 pageNumber: 4
