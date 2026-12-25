@@ -312,14 +312,16 @@ try {
     expectIncludes(home, "במוקד עכשיו", "homepage current-focus eyebrow", homeFile, failures);
     expectIncludes(home, updates.spotlight.title, "homepage current-focus title", homeFile, failures);
     expectIncludes(home, updates.spotlight.note, "homepage current-focus note", homeFile, failures);
-    expectIncludes(
-      home,
-      `data-home-spotlight-primary="${updates.spotlight.primaryLink.id}"`,
-      "homepage current-focus article link",
-      homeFile,
-      failures,
-    );
-    for (const link of updates.spotlight.links || []) {
+    const focusLinks = updates.spotlight.links || [];
+    if (focusLinks.length !== 6) {
+      console.error("❌ Homepage current focus must contain exactly six links");
+      failures.count += 1;
+    }
+    if (home.includes("data-home-spotlight-primary") || home.includes("home-current-focus__all-updates")) {
+      console.error("❌ Homepage current focus must not add generic links outside the curated work list");
+      failures.count += 1;
+    }
+    for (const link of focusLinks) {
       expectIncludes(
         home,
         `data-home-spotlight-link="${link.id}"`,
