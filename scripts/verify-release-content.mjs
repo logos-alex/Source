@@ -1,5 +1,8 @@
 import fs from "node:fs";
-import yaml from "js-yaml";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const yaml = require("js-yaml");
 
 const updates = JSON.parse(fs.readFileSync("src/_data/updates.json", "utf8"));
 const site = JSON.parse(fs.readFileSync("src/_data/site.json", "utf8"));
