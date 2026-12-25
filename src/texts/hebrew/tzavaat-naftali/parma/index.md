@@ -38,7 +38,9 @@ description: "מסירת פרמה של צוואת נפתלי, שנדפסה בש�
 
 <h3 id="table-of-contents">גוף החיבור</h3>
 
-1. [נוסח פרמה — „אגדה בבני יעקב”]({{ '/texts/hebrew/tzavaat-naftali/parma/page-1/' | url }})
+1. [חלק 1 — הפתיחה וחזון הכוכבים]({{ '/texts/hebrew/tzavaat-naftali/parma/page-1/' | url }})
+2. [חלק 2 — חזון האנייה ודברי הסיום]({{ '/texts/hebrew/tzavaat-naftali/parma/page-2/' | url }})
+
 
 ### מקורות ומהדורות
 
