@@ -6,9 +6,41 @@
   },
   "items": [
     {
+      "id": "testament-abraham-greek-2026-12-25",
+      "title": "צוואת אברהם — שני הנוסחים היווניים",
+      "summary": "נוסח א׳ הארוך ונוסח ב׳ הקצר מובאים כעת בעברית, כל אחד במלואו ובחלוקה נפרדת. המבוא הכללי עומד על דמות אברהם, חזון שני השערים, סדר הדין והזיקה בין הענף היווני לענף הקופטי־ערבי־געזי; תתי־מבואות מלווים כל נוסח בפני עצמו.",
+      "dateLabel": "25 בדצמבר 2026",
+      "pubDateRFC822": "Fri, 25 Dec 2026 12:00:00 GMT",
+      "category": "מהדורה חדשה",
+      "flags": [
+        "content",
+        "greek",
+        "abraham",
+        "new-text",
+        "multiple-recensions"
+      ],
+      "links": [
+        {
+          "id": "testament-abraham-greek-overview",
+          "href": "/texts/greek/tsavaat-avraham/",
+          "label": "המבוא הכללי לנוסחים היווניים"
+        },
+        {
+          "id": "testament-abraham-greek-a",
+          "href": "/texts/greek/tsavaat-avraham/a/",
+          "label": "נוסח א׳ — הארוך"
+        },
+        {
+          "id": "testament-abraham-greek-b",
+          "href": "/texts/greek/tsavaat-avraham/b/",
+          "label": "נוסח ב׳ — הקצר"
+        }
+      ]
+    },
+    {
       "id": "three-fathers-coptic-editions-2026-12-25",
-      "title": "צוואות שלושת האבות — שלוש מהדורות חדשות",
-      "summary": "פורסמו לקריאה שלוש יחידות ממסורת צוואות האבות: צוואת אברהם על פי העד הבוהיירי והערבי, צוואת יצחק על פי העד הסהידי ובהשוואה לשלושה עדים נוספים, וצוואת יעקב על פי העד הבוהיירי ובהשוואה לעדים הערבי והגעזי. הפתיחה המשותפת המיוחסת לאתנסיוס מובאת בנפרד; חילופי העדים והשלמות מתועדים במבואות ובהערות.",
+      "title": "צוואות שלושת האבות — מהדורות עבריות על פי עדים קופטיים, ערביים וגעזיים",
+      "summary": "הועמדו לקריאה שלוש יחידות ממסורת צוואות האבות: צוואת אברהם על פי העדים הבוהיירי והערבי, צוואת יצחק על פי העד הסהידי ובהשוואה לבוהיירי, לערבי ולגעז, וצוואת יעקב על פי העד הבוהיירי ובהשוואה לעדים הערבי והגעזי. הפתיחה המשותפת המיוחסת לאתנסיוס הופרדה מן החיבורים ומובאת בנספח; חילופי העדים, החסרים וההשלמות נידונים במבואות ובהערות.",
       "dateLabel": "25 בדצמבר 2026",
       "pubDateRFC822": "Fri, 25 Dec 2026 00:00:00 GMT",
       "category": "חטיבת חיבורים חדשה",
@@ -23,7 +55,7 @@
         {
           "id": "testament-abraham-coptic",
           "href": "/texts/coptic/tsavaat-avraham/",
-          "label": "צוואת אברהם"
+          "label": "צוואת אברהם — הנוסח הקופטי־ערבי"
         },
         {
           "id": "testament-isaac-coptic",
@@ -408,65 +440,88 @@
     }
   ],
   "spotlight": {
-    "id": "daniel-corpus-current-2026-12-24",
-    "eyebrow": "במוקד עכשיו · הספרות הדניאלית",
-    "title": "הספרות הדניאלית — חיבורים וחזיונות בכמה לשונות",
-    "summary": "חיבורים המיוחסים לדניאל נשתמרו בארמית, בארמנית, ביוונית, בסלאבית, בערבית ובעברית. באוצר נקבצו חזיונות, מעשים ומסורות על מלכויות, גאולה ואחרית הימים.",
-    "note": "אלה מסורות נבדלות: גם במקום שהן חולקות מראות וסמלים, אין לראות בהן נוסחים של יצירה אחת.",
-    "dateLabel": "24 בדצמבר 2026",
+    "id": "recent-work-2026-12-25",
+    "eyebrow": "במוקד עכשיו",
+    "title": "מה במוקד — חיבורים חדשים ונוסחים שהועמדו מחדש",
+    "summary": "בימים האחרונים הורחבו כמה מן המדורים המרכזיים באוצר: ספרות דניאל בכמה לשונות, מסורות ישעיהו, צוואות האבות ומהדורות עבריות שנבדקו ותוקנו מול עדים.",
+    "note": "הקישורים מובילים אל החיבורים עצמם או אל מדור הייחוס המרכזי; כל נוסח נשמר במסורתו ואינו נמזג עם ענף אחר.",
+    "dateLabel": "25 בדצמבר 2026",
     "primaryLink": {
-      "id": "daniel-hub-primary",
-      "href": "/by-figure/daniel/",
-      "label": "לעמוד דניאל ולכל החיבורים"
+      "id": "home-focus-library",
+      "href": "/texts/",
+      "label": "לספרייה כולה"
     },
     "links": [
       {
-        "id": "spotlight-daniel-aramaic",
-        "href": "/texts/aramaic/apoc-daniel-syriac/",
-        "label": "חזון דניאל הארמי"
+        "id": "spotlight-daniel-hub",
+        "href": "/by-figure/daniel/",
+        "label": "הספרות הדניאלית",
+        "summary": "מאגר רחב של חזיונות, מעשים ונוסחים בארמית, בארמנית, ביוונית, בסלאבית, בערבית ובעברית."
       },
       {
-        "id": "spotlight-daniel-zura",
-        "href": "/texts/aramaic/daniel-zura/",
-        "label": "ספר דניאל הקטן — דניאל זעורא"
+        "id": "spotlight-isaiah-geez",
+        "href": "/texts/geez/aliyat-yeshayahu/",
+        "label": "עליית ישעיהו",
+        "summary": "הנוסח השלם בן אחד־עשר הפרקים על פי מסורת געז, לצד המסורת היוונית הנבדלת."
       },
       {
-        "id": "spotlight-daniel-armenian",
-        "href": "/texts/armenian/vision-daniel-armenian/",
-        "label": "חזון דניאל השביעי"
+        "id": "spotlight-abraham-coptic",
+        "href": "/texts/coptic/tsavaat-avraham/",
+        "label": "צוואת אברהם — הנוסח הקופטי־ערבי",
+        "summary": "מהדורה על פי העדים הבוהיירי והערבי, בהסתייעות בעד געזי בחלקו האחרון."
       },
       {
-        "id": "spotlight-daniel-hebrew",
-        "href": "/texts/hebrew/maase-daniel/",
-        "label": "מעשה דניאל"
+        "id": "spotlight-abraham-greek",
+        "href": "/texts/greek/tsavaat-avraham/",
+        "label": "צוואת אברהם — הנוסחים היווניים",
+        "summary": "נוסח א׳ הארוך ונוסח ב׳ הקצר, כל אחד בתרגום עברי מלא ובמבוא נפרד."
+      },
+      {
+        "id": "spotlight-isaac",
+        "href": "/texts/coptic/tsavaat-yitzchak/",
+        "label": "צוואת יצחק",
+        "summary": "נוסח עברי על פי העד הסהידי, בהשוואה לשלושה עדים מקבילים."
+      },
+      {
+        "id": "spotlight-jacob",
+        "href": "/texts/coptic/tsavaat-yaakov/",
+        "label": "צוואת יעקב",
+        "summary": "נוסח עברי על פי העד הבוהיירי, תוך הבחנה בין הקטעים שנשתמרו בו ובין העדים המקבילים."
+      },
+      {
+        "id": "spotlight-revised-maryam",
+        "href": "/texts/arabic/maase-maryam-isa/",
+        "label": "מעשה מרים וישוע",
+        "summary": "נוסח עברי שנבדק מחדש מול כתב־היד הערבי."
+      },
+      {
+        "id": "spotlight-revised-abraham-sara",
+        "href": "/texts/arabic/maase-avraham-sara/",
+        "label": "מעשה אברהם ושרה",
+        "summary": "מהדורה עברית מחודשת על פי העד הערבי."
+      },
+      {
+        "id": "spotlight-revised-yona",
+        "href": "/texts/arabic/maase-yona/",
+        "label": "מעשה יונה",
+        "summary": "הנוסח הערבי הנוצרי, בחלוקה רציפה ובהבחנה בין שכבות המסירה."
+      },
+      {
+        "id": "spotlight-revised-job",
+        "href": "/texts/arabic/shivhei-iyov/",
+        "label": "שבחי איוב",
+        "summary": "תרגום עברי של המימר הערבי מכתב־יד פריז."
+      },
+      {
+        "id": "spotlight-revised-job-greek",
+        "href": "/texts/greek/midrash-iyov-hanotzri/",
+        "label": "מדרש איוב ע״פ חכמי הנוצרים",
+        "summary": "חיבור עברי רצוף על פי המסורת הדרשנית היוונית."
       }
     ],
     "updatesLink": {
       "href": "/updates/",
-      "label": "למה חדש באוצר"
-    }
-  },
-  "spotlightSecondary": {
-    "id": "aliyat-yeshayahu-geez-2026-12-24",
-    "eyebrow": "במוקד נוסף · מסורת געז",
-    "title": "עליית ישעיהו — חיבור שלם ממסורת געז",
-    "summary": "נוסף נוסח עברי שלם בן אחד־עשר פרקים, המספר את מות ישעיהו בימי מנשה ואת חזיונו בעלייה דרך שבעת השמים. הנוסח נשען על מסורת געז, שבה נשתמר החיבור בשלמותו.",
-    "note": "החיבור מובא כיצירה עצמאית, לצד „אגדת ישעיה” היוונית — עיבוד קרוב אך נבדל.",
-    "primaryLink": {
-      "id": "geez-isaiah-primary",
-      "href": "/texts/geez/aliyat-yeshayahu/",
-      "label": "עליית ישעיהו"
-    },
-    "links": [
-      {
-        "id": "spotlight-isaiah-greek",
-        "href": "/texts/greek/maale-yeshayahu/",
-        "label": "אגדת ישעיה"
-      }
-    ],
-    "updatesLink": {
-      "href": "/updates/",
-      "label": "למה חדש באוצר"
+      "label": "לכל העדכונים"
     }
   }
 }

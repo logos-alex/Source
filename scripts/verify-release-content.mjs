@@ -167,7 +167,7 @@ for (const check of [
   },
   {
     file: "_site/texts/coptic/tsavaat-avraham/index.html",
-    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-avraham/page-1/"', "מהדורה"],
+    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-avraham/page-1/"', "מהדורה", "הנוסחים היווניים"],
   },
   {
     file: "_site/texts/coptic/tsavaat-yitzchak/index.html",
@@ -176,6 +176,26 @@ for (const check of [
   {
     file: "_site/texts/coptic/tsavaat-yaakov/index.html",
     markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-yaakov/page-1/"', "בוהיירי"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/greek/tsavaat-avraham/a/"', 'href="/Source/texts/greek/tsavaat-avraham/b/"', "שני הנוסחים היווניים"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/a/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/greek/tsavaat-avraham/a/page-1/"', "עשרים פרקים"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/b/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/greek/tsavaat-avraham/b/page-1/"', "ארבעה־עשר פרקים"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/a/page-1/index.html",
+    markers: ["תשע מאות ותשעים וחמש שנה", "פרק א"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/b/page-3/index.html",
+    markers: ["סופר הצדק, חנוך", "פרק יא"],
   },
   {
     file: "_site/texts/coptic/athanasius-prologue/index.html",
@@ -266,6 +286,12 @@ try {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
   }
 
+  const focusCount = (home.match(/class="home-current-focus"/g) || []).length;
+  if (focusCount !== 1 || home.includes("data-home-current-focus-secondary")) {
+    console.error("❌ Homepage must contain exactly one consolidated current-focus section");
+    failures.count += 1;
+  }
+
   const quotationIndex = home.indexOf('class="home-entry-quote"');
   const descriptionIndex = home.indexOf('class="home-description"');
   const focusIndex = home.indexOf('class="home-current-focus"');
@@ -313,43 +339,7 @@ try {
     console.error("❌ Missing updates.spotlight data for homepage current focus");
     failures.count += 1;
   }
-  if (updates.spotlightSecondary) {
-    expectIncludes(
-      home,
-      `data-home-current-focus-secondary="${updates.spotlightSecondary.id}"`,
-      "homepage secondary current-focus id",
-      homeFile,
-      failures,
-    );
-    expectIncludes(home, updates.spotlightSecondary.title, "homepage secondary current-focus title", homeFile, failures);
-    expectIncludes(home, updates.spotlightSecondary.note, "homepage secondary current-focus note", homeFile, failures);
-    expectIncludes(
-      home,
-      `data-home-spotlight-secondary-primary="${updates.spotlightSecondary.primaryLink.id}"`,
-      "homepage secondary current-focus primary link",
-      homeFile,
-      failures,
-    );
-    for (const link of updates.spotlightSecondary.links || []) {
-      expectIncludes(
-        home,
-        `data-home-spotlight-secondary-link="${link.id}"`,
-        `homepage secondary spotlight link '${link.id}'`,
-        homeFile,
-        failures,
-      );
-      expectIncludes(
-        home,
-        `href="${withSitePrefix(link.href)}"`,
-        `homepage secondary spotlight href '${link.href}'`,
-        homeFile,
-        failures,
-      );
-    }
-  } else {
-    console.error("❌ Missing updates.spotlightSecondary data for homepage secondary current focus");
-    failures.count += 1;
-  }
+  // The homepage uses one consolidated focus section; a secondary focus block is not required.
 
   for (const key of ["abraham", "moshe"]) {
     expectIncludes(
@@ -498,6 +488,9 @@ try {
     "slavic/apocalypse-abraham/c",
     "hebrew/dibre-hayamim-moshe",
     "coptic/tsavaat-avraham",
+    "greek/tsavaat-avraham",
+    "greek/tsavaat-avraham/a",
+    "greek/tsavaat-avraham/b",
     "armenian/vision-daniel-armenian",
     "aramaic/apoc-daniel-syriac",
     "greek/maase-shlomo-binyan-hamikdash",
