@@ -13,6 +13,7 @@ const WORKING_VOICE = [
   "השארתי את",
   "תיקנתי ל",
   "העדפתי לתקן",
+  "תעתיק העבודה",
 ];
 // מונחים אקדמיים שאסורים בגוף
 const ACADEMIC = [
@@ -45,7 +46,7 @@ function check(file) {
   }
   // 2. אין לשון עבודה
   for (const phrase of WORKING_VOICE) {
-    if (body.includes(phrase))
+    if (raw.includes(phrase))
       errors.push(`${file}: לשון עבודה בגוף — „${phrase}”`);
   }
   // 3. אין מונחים אקדמיים
