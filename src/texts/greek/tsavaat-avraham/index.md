@@ -2,6 +2,7 @@
 layout: category-page.njk
 title: "צוואת אברהם — הנוסחים היווניים"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 version: main
 source: greek
 figure: abraham
@@ -86,7 +87,9 @@ description: "שני הנוסחים היווניים של צוואת אברהם 
 
 <h2 id="table-of-contents">הנוסחים שבמהדורה</h2>
 
+<a id="recension-a"></a>
 1. [נוסח א׳ — הנוסח הארוך, עשרים פרקים]({{ '/texts/greek/tsavaat-avraham/a/' | url }})
+<a id="recension-b"></a>
 2. [נוסח ב׳ — הנוסח הקצר, ארבעה־עשר פרקים]({{ '/texts/greek/tsavaat-avraham/b/' | url }})
 
 ## מקורות ומהדורות
