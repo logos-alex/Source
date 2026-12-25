@@ -98,7 +98,7 @@ eyebrow: "מאמרים ועיונים"
 
 ### מקורות וקריאה נוספת
 
-- **הטקסט המלא באתר:** *חזון דניאל הארמי*, בתוך אוצר *אפוקריפה* (על פי התעתיק הארמי שבמאגר CAL ומהדורת מתיאס הנצה).
+- **הטקסט המלא באתר:** *חזון דניאל הארמי*, בתוך אוצר *אפוקריפא* (על פי התעתיק הארמי שבמאגר CAL ומהדורת מתיאס הנצה).
 - Matthias Henze, *The Syriac Apocalypse of Daniel: Introduction, Text, and Commentary*, Tübingen: Mohr Siebeck, 2001.
 - Sebastian P. Brock, “‘Young Daniel’: A Little Known Syriac Apocalyptic Text”, in *Revealed Wisdom: Studies in Apocalyptic in Honour of C. Rowland*, Leiden: Brill, 2014.
 - Alexander Golitzin, “Making the Inside Like the Outside: Toward a Monastic *Sitz im Leben* for the Syriac Apocalypse of Daniel”.

@@ -1,7 +1,7 @@
 {
   "name": "apocrypha",
   "version": "1.0.0",
-  "description": "LOGIA — אוצר הכתבים הגנוזים. Hebrew digital archive of apocryphal and pseudepigraphical texts.",
+  "description": "Apocrypha — Hebrew digital library of ancient extra-biblical writings, visions, and traditions preserved in multiple languages and textual witnesses.",
   "private": true,
   "main": ".eleventy.js",
   "scripts": {
@@ -42,7 +42,7 @@
     "static-site",
     "archive"
   ],
-  "author": "אפוקריפה",
+  "author": "אפוקריפא",
   "engines": {
     "node": ">=22"
   },
