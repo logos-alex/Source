@@ -42,7 +42,11 @@ description: "עיבוד מדרשי עברי של מסורת אנטיוכוס: �
 <span id="table-of-contents"></span>
 ## פרקי החיבור
 
-1. [מעשה חנוכה ב׳ — נוסח ניו יורק](/Source/texts/hebrew/maase-hanukkah-b/page-1/)
+1. [יחידת קריאה 1 — אנטיוכוס, גזרותיו ומסע ניקנור]({{ '/texts/hebrew/maase-hanukkah-b/page-1/' | url }})
+2. [יחידת קריאה 2 — בת מתתיהו ותחבולת יוחנן]({{ '/texts/hebrew/maase-hanukkah-b/page-2/' | url }})
+3. [יחידת קריאה 3 — העמידה בגזרות ומלחמת בני מתתיהו]({{ '/texts/hebrew/maase-hanukkah-b/page-3/' | url }})
+4. [יחידת קריאה 4 — טיהור המקדש ונס פך השמן]({{ '/texts/hebrew/maase-hanukkah-b/page-4/' | url }})
+
 
 ## מקורות
 
