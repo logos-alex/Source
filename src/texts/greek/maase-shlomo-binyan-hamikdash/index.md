@@ -41,20 +41,19 @@ description: "הנער, חותם הטבעת וכינוס השדים — סיפו
 
 התרגום העברי שלהלן מתבסס על הטקסט היווני שבמהדורת C. C. McCown (1922), ובעיקר על נוסח א׳ (Recension A), תוך השוואה מתמדת לנוסח ב׳ והבאת חילופי הגרסאות הבולטים בהערות השוליים. במקום ששם שד, כוכב או מלאך מופיע בשיבושי כתיב או בצורה חלופית בין העדים, נשמרה התמונה הגלויה ומובא הפירוש בצדה.
 
-<h2 id="table-of-contents">יחידות קריאה</h2>
+<h2 id="table-of-contents">פרקי החיבור ונספח</h2>
 
-1. [ראשית תולדות שלמה — דוד, נתן ובת שבע]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-1/' | url }})
-2. [הנער וחותם הטבעת]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-2/' | url }})
-3. [שלמה והשדים — חקירת אורניאס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-3/' | url }})
-4. [ידיעתם המוקדמת של השדים — מריבת האב והבן]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-4/' | url }})
-5. [מלכת הדרום, הסיבילה ואפיפס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-5/' | url }})
-6. [סמאל, שר השדים, וגדולתו וחכמתו של שלמה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-6/' | url }})
+1. [I. ראשית תולדות שלמה — דוד, נתן ובת שבע]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-1/' | url }})
+2. [II. הנער וחותם הטבעת]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-2/' | url }})
+3. [III. שלמה והשדים — חקירת אורניאס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-3/' | url }})
+4. [IV. ידיעתם המוקדמת של השדים — מריבת האב והבן]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-4/' | url }})
+5. [V. מלכת הדרום והסיבילה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-5/' | url }})
+6. [VI. הרוח שבארץ ערב — מכתב מלך הערבים ואפיפס]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-6/' | url }})
+7. [VII. סמאל, שר השדים]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-7/' | url }})
+8. [VIII. גדולתו וחכמתו של שלמה]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-8/' | url }})
+9. [נספח — חילופי נוסח והערות המהדיר]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-9/' | url }})
 
-**הערת סדר:** בסוף היחידה השישית הובא גם הקטע VIII.4, על פי הצעת מ״ר ג׳יימס; הביאור מובא בנספח חילופי הנוסח והערות המהדיר.
-
-## נספח — חילופי נוסח והערות המהדיר
-
-[חילופי נוסח והערות המהדיר]({{ '/texts/greek/maase-shlomo-binyan-hamikdash/page-7/' | url }})
+**הערת סדר:** הקטע VIII.4, על הצלת שלמה והשבתו לארמונו, מובא בסוף יחידה VII ולפני יחידה VIII על פי הצעת ג׳יימס. סדר זה נשמר בגוף הטקסט; הדיון בו מובא בנספח.
 
 ## מקורות
 
