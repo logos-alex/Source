@@ -59,12 +59,12 @@ description: "חזון אברהם, נוסח ד'. הנוסח המשוקע בפל�
 7. **[קטע ז' — עשר המכות (א), קריאת ה׳ מן הענן — כפילות נוסח קולומנה]({{ '/texts/slavic/apocalypse-abraham/d/page-7/' | url }})** — דף 62ג–63א
 8. **[קטע ח' — התוספת הפולמוסית הגדולה; חתימת החיבור — עשר המכות בפירוט]({{ '/texts/slavic/apocalypse-abraham/d/page-8/' | url }})** — דף 63א–64ג
 
-## השוואה לנוסחים אחרים
+## נוסחים נוספים
 
 - [המבוא הכללי לחזון אברהם]({{ '/texts/slavic/apocalypse-abraham/' | url }})
 - [נוסח א׳]({{ '/texts/slavic/apocalypse-abraham/a/' | url }})
 - [נוסח ב׳]({{ '/texts/slavic/apocalypse-abraham/b/' | url }})
-- [נוסח ג׳ — הנוסח המובחר]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
+- [הקריאה]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
 
 ## מקורות
 
