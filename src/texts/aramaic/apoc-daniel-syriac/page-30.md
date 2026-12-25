@@ -23,40 +23,66 @@ notes:
 
 ### מקור סורי (בתעתיק עברי)
 
-61:01  נהרְותא עמְיקא٠  
-61:02  ולתרתעסרְא אורְחין נתפַסקונ٠  
-61:03  ונהוון עברין מתעברין במְסנא٠  
-61:04  ונשלון מיְיהון ונקומונ٠  
-61:05  ולא נרדון למחַלפו אורְחתא דנהוְין בגוהונ٠  
-61:06  ונעברון כאְנא וזדיְקא  
-61:07  וכלה זרעה דאברהם  
-61:08  וגלותא דיסראיל٠  
-61:09  וכלהון דחְלי שמה דמריא חַילתנא٠  
-61:10  ועבְדי מאמרא דפומה׃  
-61:11  הּידין נהוון אתיּן עמְמא עמְמא ואמְון אמְונ٠  
-61:12  ושרְבן שרְבן מן כל אתר ומנכל טורְינ٠  
-61:13  ונהוון אחידין באיְדיהון סוְכא דדקְלא ודזיְתא٠  
-61:14  ודשרְוינא והבְבא שפירְתא  
-61:15  ועופינְא רְגיגא וקַניא דריחא בַסימא٠  
-61:16  ונהוין קּעין ומשבחין למַלכא רבא דעְלמא٠  
-61:17  ונסגדון לה כלהון עמְמא ואמְותא  
-61:18  ומְלכא ורורְבנא٠  
-61:19  וכלבסר נסגדון ונשַבחון לתרְעיהּ דברת צהיונ٠  
-61:20  אף לנוהרא דזיוה נתכנשונ٠  
-61:21  וכרובא דקודשא נַתקן בטורא דצהיונ٠  
-61:22  וכורסיא דזדיקותא באורישלם חדתא٠  
-61:23  ונתב עלוהי משיחא רבא בר אנשְינ٠  
-61:24  ונדון עמְמא בזדיקותא ואמוְתא בתריצותא٠  
-61:25  ונאחוד ונמלך לעלם עלמין ולדר דרְינ٠  
-61:26  ונסגדון לה כלהון סוְפיהּ דארעא٠  
-61:27  ונורא עַזיזתא תהוא חדירא להּ לצהיונ٠  
-61:28  ושבְיבא דנורא נהוון מתגוזלין חדריהּ דאורישלמ٠  
-61:29  ולתמן נתכנשון כלהון עמְמא ואמוְתא
+<span class="verse-num" data-source-ref="61:01">א׳</span> נהרְותא עמְיקא٠    
+<span class="verse-num" data-source-ref="61:02">ב׳</span> ולתרתעסרְא אורְחין נתפַסקונ٠    
+<span class="verse-num" data-source-ref="61:03">ג׳</span> ונהוון עברין מתעברין במְסנא٠    
+<span class="verse-num" data-source-ref="61:04">ד׳</span> ונשלון מיְיהון ונקומונ٠    
+<span class="verse-num" data-source-ref="61:05">ה׳</span> ולא נרדון למחַלפו אורְחתא דנהוְין בגוהונ٠    
+<span class="verse-num" data-source-ref="61:06">ו׳</span> ונעברון כאְנא וזדיְקא    
+<span class="verse-num" data-source-ref="61:07">ז׳</span> וכלה זרעה דאברהם    
+<span class="verse-num" data-source-ref="61:08">ח׳</span> וגלותא דיסראיל٠    
+<span class="verse-num" data-source-ref="61:09">ט׳</span> וכלהון דחְלי שמה דמריא חַילתנא٠    
+<span class="verse-num" data-source-ref="61:10">י׳</span> ועבְדי מאמרא דפומה׃    
+<span class="verse-num" data-source-ref="61:11">י״א</span> הּידין נהוון אתיּן עמְמא עמְמא ואמְון אמְונ٠    
+<span class="verse-num" data-source-ref="61:12">י״ב</span> ושרְבן שרְבן מן כל אתר ומנכל טורְינ٠    
+<span class="verse-num" data-source-ref="61:13">י״ג</span> ונהוון אחידין באיְדיהון סוְכא דדקְלא ודזיְתא٠    
+<span class="verse-num" data-source-ref="61:14">י״ד</span> ודשרְוינא והבְבא שפירְתא    
+<span class="verse-num" data-source-ref="61:15">ט״ו</span> ועופינְא רְגיגא וקַניא דריחא בַסימא٠    
+<span class="verse-num" data-source-ref="61:16">ט״ז</span> ונהוין קּעין ומשבחין למַלכא רבא דעְלמא٠    
+<span class="verse-num" data-source-ref="61:17">י״ז</span> ונסגדון לה כלהון עמְמא ואמְותא    
+<span class="verse-num" data-source-ref="61:18">י״ח</span> ומְלכא ורורְבנא٠    
+<span class="verse-num" data-source-ref="61:19">י״ט</span> וכלבסר נסגדון ונשַבחון לתרְעיהּ דברת צהיונ٠    
+<span class="verse-num" data-source-ref="61:20">כ׳</span> אף לנוהרא דזיוה נתכנשונ٠    
+<span class="verse-num" data-source-ref="61:21">כ״א</span> וכרובא דקודשא נַתקן בטורא דצהיונ٠    
+<span class="verse-num" data-source-ref="61:22">כ״ב</span> וכורסיא דזדיקותא באורישלם חדתא٠    
+<span class="verse-num" data-source-ref="61:23">כ״ג</span> ונתב עלוהי משיחא רבא בר אנשְינ٠    
+<span class="verse-num" data-source-ref="61:24">כ״ד</span> ונדון עמְמא בזדיקותא ואמוְתא בתריצותא٠    
+<span class="verse-num" data-source-ref="61:25">כ״ה</span> ונאחוד ונמלך לעלם עלמין ולדר דרְינ٠    
+<span class="verse-num" data-source-ref="61:26">כ״ו</span> ונסגדון לה כלהון סוְפיהּ דארעא٠    
+<span class="verse-num" data-source-ref="61:27">כ״ז</span> ונורא עַזיזתא תהוא חדירא להּ לצהיונ٠    
+<span class="verse-num" data-source-ref="61:28">כ״ח</span> ושבְיבא דנורא נהוון מתגוזלין חדריהּ דאורישלמ٠    
+<span class="verse-num" data-source-ref="61:29">כ״ט</span> ולתמן נתכנשון כלהון עמְמא ואמוְתא  
+
+
 
 ### תרגום עברי
 
-נהרות עמוקים ייפסקו לשנים־עשר נתיבים. העוברים יעברו בנעליהם, ישתו מימיהם והם יעמדו, ולא ירדו להחליף את הדרכים אשר בהן. יעברו ענווים וצדיקים, כל זרע אברהם וגולת ישראל, יראי שם האדון צבאות ועושי מאמר פיו.
-
-אז יבואו עמים ואומות, ושבטים ושבטים מכל מקום ומכל ההרים. בידיהם יהיו ענפי דקל וזית, שרונא והבבא הנאים, עלי עופיא וקנים של ריח בשמים. הם יקראו וישבחו למלך הגדול של העולם, וכל העמים והאומות, המלכים והשרים ישתחוו לו. כל בשר ישתחווה וישבח לשערי בת ציון ויתקבץ לאור זיוו.
-
-הכרוב הקדוש ייכון בהר ציון וכיסא הצדק בירושלים החדשה. עליו יישב המשיח הגדול בן האדם; הוא ידין עמים בצדקה ואומות במישרים, יחזיק במלוכה וימלוך לעולמי עולמים ולדור דורים. כל קצות הארץ ישתחוו לו; אש עזה תהיה סביב ציון ושביבי אש יבערו בחדרי ירושלים, ולשם ייאספו כל העמים והאומות.
+<span class="verse-num" data-source-ref="61:01">א׳</span> נהרות עמוקים ייפסקו  
+<span class="verse-num" data-source-ref="61:02">ב׳</span> לשנים־עשר נתיבים.  
+<span class="verse-num" data-source-ref="61:03">ג׳</span> העוברים יעברו בנעליהם,  
+<span class="verse-num" data-source-ref="61:04">ד׳</span> ישתו מימיהם והם יעמדו,  
+<span class="verse-num" data-source-ref="61:05">ה׳</span> ולא ירדו להחליף את הדרכים אשר בהן.  
+<span class="verse-num" data-source-ref="61:06">ו׳</span> יעברו ענווים וצדיקים,  
+<span class="verse-num" data-source-ref="61:07">ז׳</span> כל זרע אברהם  
+<span class="verse-num" data-source-ref="61:08">ח׳</span> וגולת ישראל,  
+<span class="verse-num" data-source-ref="61:09">ט׳</span> יראי שם האדון צבאות  
+<span class="verse-num" data-source-ref="61:10">י׳</span> ועושי מאמר פיו.  
+<span class="verse-num" data-source-ref="61:11">י״א</span> אז יבואו עמים ואומות,  
+<span class="verse-num" data-source-ref="61:12">י״ב</span> ושבטים ושבטים מכל מקום ומכל ההרים.  
+<span class="verse-num" data-source-ref="61:13">י״ג</span> בידיהם יהיו ענפי דקל וזית,  
+<span class="verse-num" data-source-ref="61:14">י״ד</span> שרונא והבבא הנאים,  
+<span class="verse-num" data-source-ref="61:15">ט״ו</span> עלי עופיא וקנים של ריח בשמים.  
+<span class="verse-num" data-source-ref="61:16">ט״ז</span> הם יקראו וישבחו למלך הגדול של העולם,  
+<span class="verse-num" data-source-ref="61:17">י״ז</span> וכל העמים והאומות,  
+<span class="verse-num" data-source-ref="61:18">י״ח</span> המלכים והשרים ישתחוו לו.  
+<span class="verse-num" data-source-ref="61:19">י״ט</span> כל בשר ישתחווה וישבח לשערי בת ציון  
+<span class="verse-num" data-source-ref="61:20">כ׳</span> ויתקבץ לאור זיוו.  
+<span class="verse-num" data-source-ref="61:21">כ״א</span> הכרוב הקדוש ייכון בהר ציון  
+<span class="verse-num" data-source-ref="61:22">כ״ב</span> וכיסא הצדק בירושלים החדשה.  
+<span class="verse-num" data-source-ref="61:23">כ״ג</span> עליו יישב המשיח הגדול בן האדם;  
+<span class="verse-num" data-source-ref="61:24">כ״ד</span> הוא ידין עמים בצדקה ואומות במישרים,  
+<span class="verse-num" data-source-ref="61:25">כ״ה</span> יחזיק במלוכה וימלוך לעולמי עולמים ולדור דורים.  
+<span class="verse-num" data-source-ref="61:26">כ״ו</span> כל קצות הארץ ישתחוו לו;  
+<span class="verse-num" data-source-ref="61:27">כ״ז</span> אש עזה תהיה סביב ציון  
+<span class="verse-num" data-source-ref="61:28">כ״ח</span> ושביבי אש יבערו בחדרי ירושלים,  
+<span class="verse-num" data-source-ref="61:29">כ״ט</span> ולשם ייאספו כל העמים והאומות.
