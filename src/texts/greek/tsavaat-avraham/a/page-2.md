@@ -2,6 +2,7 @@
 layout: text-page
 title: "חלק ב׳ — סירוב אברהם והמסע לראות את העולם"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 source: greek
 figure: abraham
 pageNumber: 2
