@@ -2,6 +2,7 @@
 layout: text-page
 title: "חלק ג׳ — הבל וחנוך, שרה והמוות"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 source: greek
 figure: abraham
 pageNumber: 3
