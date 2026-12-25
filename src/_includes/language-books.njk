@@ -1,4 +1,4 @@
-{# --- מדף לשון — כל לשון מוצגת בשתי החטיבות הספרותיות של האוצר --- #}
+{# --- מדף לשון: מציג חיבור בלשון המקור שלו, ובמדפי לשונות אחרות כעד מקביל בלבד --- #}
 <div class="library-shelves library-shelves--catalog">
   {% set allLanguageItems = [] %}
   {% for shelfKey in ["books", "traditions"] %}
@@ -7,7 +7,10 @@
     {% set comingItems = [] %}
     {% for bookId in shelf.items %}
       {% for item in collections.texts %}
-        {% if item.data.book == bookId and item.data.source == langSlug and item.data.book and not item.data.draft and (item.data.pageNumber == 0 or not item.data.pageNumber) and not (item.data.tags | hasTag("sub-intro")) %}
+        {% set sourceCatalogEntry = item.data.book | bookCatalogEntry %}
+        {% set isPrimaryLanguage = item.data.source == langSlug %}
+        {% set witnessNote = sourceCatalogEntry.witnessLanguages[langSlug] if sourceCatalogEntry and sourceCatalogEntry.witnessLanguages else "" %}
+        {% if item.data.book == bookId and item.data.book and (isPrimaryLanguage or witnessNote) and not item.data.draft and (item.data.pageNumber == 0 or not item.data.pageNumber) and not (item.data.tags | hasTag("sub-intro")) %}
           {% set _ = allLanguageItems.push(item) %}
           {% if item.data.comingSoon %}
             {% set _ = comingItems.push(item) %}
@@ -27,10 +30,17 @@
         {% if activeItems.length %}
           <div class="library-shelf__active">
             {% for item in activeItems %}
+              {% set sourceCatalogEntry = item.data.book | bookCatalogEntry %}
+              {% set isPrimaryLanguage = item.data.source == langSlug %}
+              {% set witnessNote = sourceCatalogEntry.witnessLanguages[langSlug] if sourceCatalogEntry and sourceCatalogEntry.witnessLanguages else "" %}
               <article class="library-book" data-catalog-id="{{ item.data.book }}" data-catalog-shelf="{{ shelfKey }}">
                 <a href="{{ item.url | url }}" class="library-book__link">{{ item | displayBookTitle }}</a>
                 <p class="library-book__desc">{{ item.data.description }}</p>
-                <p class="library-book__meta">ייחוס: {{ figures[item.data.figure] or item.data.figure }} · טקסט מלא</p>
+                {% if isPrimaryLanguage %}
+                  <p class="library-book__meta">מקור הנוסח: {{ sourceCatalogEntry.sourceLabel or languages[item.data.source].label }} · טקסט מלא</p>
+                {% else %}
+                  <p class="library-book__meta">עד מקביל: {{ languages[langSlug].label }} — {{ witnessNote }}</p>
+                {% endif %}
               </article>
             {% endfor %}
           </div>
