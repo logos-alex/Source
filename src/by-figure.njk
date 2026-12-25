@@ -12,6 +12,12 @@ eleventyComputed:
 
 <div class="text-main category-listing">
   {% set profile = figureProfiles[figureKey] %}
+  {% if profile and profile.openingQuote %}
+    <blockquote class="intro-quote">
+      <p><strong>„{{ profile.openingQuote.beforeEmphasis }}<em>{{ profile.openingQuote.emphasis }}</em>{{ profile.openingQuote.afterEmphasis }}”</strong></p>
+      <cite>— {{ profile.openingQuote.source }}</cite>
+    </blockquote>
+  {% endif %}
   <header class="text-header">
     <p class="text-header__eyebrow">מפתח הייחוסים</p>
     <h1>{{ figures[figureKey] or figureKey }}</h1>
