@@ -442,86 +442,41 @@
   "spotlight": {
     "id": "recent-work-2026-12-25",
     "eyebrow": "במוקד עכשיו",
-    "title": "מה במוקד — חיבורים חדשים ונוסחים שהועמדו מחדש",
-    "summary": "בימים האחרונים הורחבו כמה מן המדורים המרכזיים באוצר: ספרות דניאל בכמה לשונות, מסורות ישעיהו, צוואות האבות ומהדורות עבריות שנבדקו ותוקנו מול עדים.",
-    "note": "הקישורים מובילים אל החיבורים עצמם או אל מדור הייחוס המרכזי; כל נוסח נשמר במסורתו ואינו נמזג עם ענף אחר.",
+    "title": "חיבורים שבמוקד",
+    "summary": "במוקד הפעם: הספרות הדניאלית, עליית ישעיהו במסורת געז וצוואות שלושת האבות. כל חיבור וכל ענף נוסח מובאים בפני עצמם.",
+    "note": "הקישורים מובילים אל מפתח דניאל, אל עליית ישעיהו בגעז ואל המהדורות השונות של צוואות האבות.",
     "dateLabel": "25 בדצמבר 2026",
-    "primaryLink": {
-      "id": "home-focus-library",
-      "href": "/texts/",
-      "label": "לספרייה כולה"
-    },
     "links": [
       {
         "id": "spotlight-daniel-hub",
         "href": "/by-figure/daniel/",
-        "label": "הספרות הדניאלית",
-        "summary": "מאגר רחב של חזיונות, מעשים ונוסחים בארמית, בארמנית, ביוונית, בסלאבית, בערבית ובעברית."
+        "label": "הספרות הדניאלית"
       },
       {
         "id": "spotlight-isaiah-geez",
         "href": "/texts/geez/aliyat-yeshayahu/",
-        "label": "עליית ישעיהו",
-        "summary": "הנוסח השלם בן אחד־עשר הפרקים על פי מסורת געז, לצד המסורת היוונית הנבדלת."
+        "label": "עליית ישעיהו — נוסח געז"
       },
       {
         "id": "spotlight-abraham-coptic",
         "href": "/texts/coptic/tsavaat-avraham/",
-        "label": "צוואת אברהם — הנוסח הקופטי־ערבי",
-        "summary": "מהדורה על פי העדים הבוהיירי והערבי, בהסתייעות בעד געזי בחלקו האחרון."
+        "label": "צוואת אברהם — הנוסח הקופטי־ערבי"
       },
       {
         "id": "spotlight-abraham-greek",
         "href": "/texts/greek/tsavaat-avraham/",
-        "label": "צוואת אברהם — הנוסחים היווניים",
-        "summary": "נוסח א׳ הארוך ונוסח ב׳ הקצר, כל אחד בתרגום עברי מלא ובמבוא נפרד."
+        "label": "צוואת אברהם — הנוסחים היווניים"
       },
       {
         "id": "spotlight-isaac",
         "href": "/texts/coptic/tsavaat-yitzchak/",
-        "label": "צוואת יצחק",
-        "summary": "נוסח עברי על פי העד הסהידי, בהשוואה לשלושה עדים מקבילים."
+        "label": "צוואת יצחק"
       },
       {
         "id": "spotlight-jacob",
         "href": "/texts/coptic/tsavaat-yaakov/",
-        "label": "צוואת יעקב",
-        "summary": "נוסח עברי על פי העד הבוהיירי, תוך הבחנה בין הקטעים שנשתמרו בו ובין העדים המקבילים."
-      },
-      {
-        "id": "spotlight-revised-maryam",
-        "href": "/texts/arabic/maase-maryam-isa/",
-        "label": "מעשה מרים וישוע",
-        "summary": "נוסח עברי שנבדק מחדש מול כתב־היד הערבי."
-      },
-      {
-        "id": "spotlight-revised-abraham-sara",
-        "href": "/texts/arabic/maase-avraham-sara/",
-        "label": "מעשה אברהם ושרה",
-        "summary": "מהדורה עברית מחודשת על פי העד הערבי."
-      },
-      {
-        "id": "spotlight-revised-yona",
-        "href": "/texts/arabic/maase-yona/",
-        "label": "מעשה יונה",
-        "summary": "הנוסח הערבי הנוצרי, בחלוקה רציפה ובהבחנה בין שכבות המסירה."
-      },
-      {
-        "id": "spotlight-revised-job",
-        "href": "/texts/arabic/shivhei-iyov/",
-        "label": "שבחי איוב",
-        "summary": "תרגום עברי של המימר הערבי מכתב־יד פריז."
-      },
-      {
-        "id": "spotlight-revised-job-greek",
-        "href": "/texts/greek/midrash-iyov-hanotzri/",
-        "label": "מדרש איוב ע״פ חכמי הנוצרים",
-        "summary": "חיבור עברי רצוף על פי המסורת הדרשנית היוונית."
+        "label": "צוואת יעקב"
       }
-    ],
-    "updatesLink": {
-      "href": "/updates/",
-      "label": "לכל העדכונים"
-    }
+    ]
   }
 }
