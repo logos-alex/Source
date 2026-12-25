@@ -20,36 +20,62 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-56:19  הּידין אורישלם חדתא תתבנא٠  
-56:20  וצהיון גמיראית תתעמרי٠  
-56:21  ומריא חַילתנא נבניהּ לצהיונ٠  
-56:22  ומשיחא דקודשה נ&#95;נהר באורישלמ٠  
-56:23  גנברְי חַילא נבנון שורְיהּ٠  
-56:24  ומְלאכי קודשא נשַכללון מגדְליהּ٠  
-56:25  בכְאפא דכאנותא תתבני٠  
-56:26  ובחומרְא דזדיקותא תשתכללי٠  
-56:27  וארדיכלא נהוא משיחא٠  
-56:28  ובַניהּ מלאכא דשלמא  
-56:29  ובנינא דלעלם תתבנא٠  
-57:01  ועדמא לסופְיהּ דארעא נהוא מתחזא נוהרהּ٠  
-57:02  על טורְא קדישְא ועל ענְנא נהירְתא תשתכללי٠  
-57:03  ותהוא אורישלם דכיתא ומשבחתא٠  
-57:04  כד שקְלן להּ ענְנא קדיְשתא٠  
-57:05  ועלמא בזיוהּ נ&#95;נהר٠  
-57:06  ושבְעא שורְין נהוון להּ٠  
-57:07  ותרְעסר תרְעין נתפַתחון בגוהּ דאורישלמ٠  
-57:08  ונהוון כתבין עליהון שמְהא דבנְי יעקוב٠  
-57:09  ונקומון מְלאכי קודשא על שורְיהּ  
-57:10  ונטורְא דזדיקותא על מגדְליהּ٠  
-57:11  ונהוא שלמא על תרְעיהּ٠  
-57:12  ונתפתחון ותוב לא נתתחדונ٠  
-57:13  ונהוון פתיחין לעְאלי שַינא ולנפְקי שלמא٠  
-57:14  ותהוא גנברותא דזדיקותא٠  
-57:15  ושיפורא דנורא בגוהּ נמַלל٠  
-57:16  וכל תשבחְתא דזדיקְא מנ גוהּ נשתמְענ׃
+<span class="verse-num" data-source-ref="56:19">א׳</span> הּידין אורישלם חדתא תתבנא٠    
+<span class="verse-num" data-source-ref="56:20">ב׳</span> וצהיון גמיראית תתעמרי٠    
+<span class="verse-num" data-source-ref="56:21">ג׳</span> ומריא חַילתנא נבניהּ לצהיונ٠    
+<span class="verse-num" data-source-ref="56:22">ד׳</span> ומשיחא דקודשה נ&#95;נהר באורישלמ٠    
+<span class="verse-num" data-source-ref="56:23">ה׳</span> גנברְי חַילא נבנון שורְיהּ٠    
+<span class="verse-num" data-source-ref="56:24">ו׳</span> ומְלאכי קודשא נשַכללון מגדְליהּ٠    
+<span class="verse-num" data-source-ref="56:25">ז׳</span> בכְאפא דכאנותא תתבני٠    
+<span class="verse-num" data-source-ref="56:26">ח׳</span> ובחומרְא דזדיקותא תשתכללי٠    
+<span class="verse-num" data-source-ref="56:27">ט׳</span> וארדיכלא נהוא משיחא٠    
+<span class="verse-num" data-source-ref="56:28">י׳</span> ובַניהּ מלאכא דשלמא    
+<span class="verse-num" data-source-ref="56:29">י״א</span> ובנינא דלעלם תתבנא٠    
+<span class="verse-num" data-source-ref="57:01">י״ב</span> ועדמא לסופְיהּ דארעא נהוא מתחזא נוהרהּ٠    
+<span class="verse-num" data-source-ref="57:02">י״ג</span> על טורְא קדישְא ועל ענְנא נהירְתא תשתכללי٠    
+<span class="verse-num" data-source-ref="57:03">י״ד</span> ותהוא אורישלם דכיתא ומשבחתא٠    
+<span class="verse-num" data-source-ref="57:04">ט״ו</span> כד שקְלן להּ ענְנא קדיְשתא٠    
+<span class="verse-num" data-source-ref="57:05">ט״ז</span> ועלמא בזיוהּ נ&#95;נהר٠    
+<span class="verse-num" data-source-ref="57:06">י״ז</span> ושבְעא שורְין נהוון להּ٠    
+<span class="verse-num" data-source-ref="57:07">י״ח</span> ותרְעסר תרְעין נתפַתחון בגוהּ דאורישלמ٠    
+<span class="verse-num" data-source-ref="57:08">י״ט</span> ונהוון כתבין עליהון שמְהא דבנְי יעקוב٠    
+<span class="verse-num" data-source-ref="57:09">כ׳</span> ונקומון מְלאכי קודשא על שורְיהּ    
+<span class="verse-num" data-source-ref="57:10">כ״א</span> ונטורְא דזדיקותא על מגדְליהּ٠    
+<span class="verse-num" data-source-ref="57:11">כ״ב</span> ונהוא שלמא על תרְעיהּ٠    
+<span class="verse-num" data-source-ref="57:12">כ״ג</span> ונתפתחון ותוב לא נתתחדונ٠    
+<span class="verse-num" data-source-ref="57:13">כ״ד</span> ונהוון פתיחין לעְאלי שַינא ולנפְקי שלמא٠    
+<span class="verse-num" data-source-ref="57:14">כ״ה</span> ותהוא גנברותא דזדיקותא٠    
+<span class="verse-num" data-source-ref="57:15">כ״ו</span> ושיפורא דנורא בגוהּ נמַלל٠    
+<span class="verse-num" data-source-ref="57:16">כ״ז</span> וכל תשבחְתא דזדיקְא מנ גוהּ נשתמְענ׃  
+
+
 
 ### תרגום עברי
 
-ירושלים החדשה תיבנה, וציון תתכונן לתפארתה. האדון צבאות יבנה את ציון, ומשיח הקודש יאיר בירושלים. מלאכי חיל יבנו את חומותיה, ומלאכי קודש ישכללו את מגדליה. היא תיבנה באבן טהורה ותושלם בחומר של צדקה. המשיח יהיה האדריכל, ומלאך השלום יבנה אותה; הבניין יהיה לעולם.
-
-עד קצות הארץ ייראה אורה. על הר הקודש ועל ענן בהיר תשתכלל. ירושלים תהיה טהורה ומשובחת, והעננים הקדושים יישאו אותה; העולם יאיר בזיוה. שבע חומות יהיו לה, ושנים־עשר שערים ייפתחו בקרבה, ושמות בני יעקב יהיו כתובים עליהם. מלאכי קודש יעמדו על חומותיה ושומרי צדקה על מגדליה; שלום יהיה על שעריה. השערים ייפתחו ולא ייסגרו עוד; יהיו פתוחים לבאי שלום וליוצאי שלום. שם תהיה גבורת הצדקה, ושופר אש ידבר בקרבה, וכל תהילת הצדיק תישמע מתוכה.
+<span class="verse-num" data-source-ref="56:19">א׳</span> ירושלים החדשה תיבנה,  
+<span class="verse-num" data-source-ref="56:20">ב׳</span> וציון תתכונן לתפארתה.  
+<span class="verse-num" data-source-ref="56:21">ג׳</span> האדון צבאות יבנה את ציון,  
+<span class="verse-num" data-source-ref="56:22">ד׳</span> ומשיח הקודש יאיר בירושלים.  
+<span class="verse-num" data-source-ref="56:23">ה׳</span> מלאכי חיל יבנו את חומותיה,  
+<span class="verse-num" data-source-ref="56:24">ו׳</span> ומלאכי קודש ישכללו את מגדליה.  
+<span class="verse-num" data-source-ref="56:25">ז׳</span> היא תיבנה באבן טהורה  
+<span class="verse-num" data-source-ref="56:26">ח׳</span> ותושלם בחומר של צדקה.  
+<span class="verse-num" data-source-ref="56:27">ט׳</span> המשיח יהיה האדריכל,  
+<span class="verse-num" data-source-ref="56:28">י׳</span> ומלאך השלום יבנה אותה;  
+<span class="verse-num" data-source-ref="56:29">י״א</span> הבניין יהיה לעולם.  
+<span class="verse-num" data-source-ref="57:01">י״ב</span> עד קצות הארץ ייראה אורה.  
+<span class="verse-num" data-source-ref="57:02">י״ג</span> על הר הקודש ועל ענן בהיר תשתכלל.  
+<span class="verse-num" data-source-ref="57:03">י״ד</span> ירושלים תהיה טהורה ומשובחת,  
+<span class="verse-num" data-source-ref="57:04">ט״ו</span> והעננים הקדושים יישאו אותה;  
+<span class="verse-num" data-source-ref="57:05">ט״ז</span> העולם יאיר בזיוה.  
+<span class="verse-num" data-source-ref="57:06">י״ז</span> שבע חומות יהיו לה,  
+<span class="verse-num" data-source-ref="57:07">י״ח</span> ושנים־עשר שערים ייפתחו בקרבה,  
+<span class="verse-num" data-source-ref="57:08">י״ט</span> ושמות בני יעקב יהיו כתובים עליהם.  
+<span class="verse-num" data-source-ref="57:09">כ׳</span> מלאכי קודש יעמדו על חומותיה  
+<span class="verse-num" data-source-ref="57:10">כ״א</span> ושומרי צדקה על מגדליה;  
+<span class="verse-num" data-source-ref="57:11">כ״ב</span> שלום יהיה על שעריה.  
+<span class="verse-num" data-source-ref="57:12">כ״ג</span> השערים ייפתחו ולא ייסגרו עוד;  
+<span class="verse-num" data-source-ref="57:13">כ״ד</span> יהיו פתוחים לבאי שלום וליוצאי שלום.  
+<span class="verse-num" data-source-ref="57:14">כ״ה</span> שם תהיה גבורת הצדקה,  
+<span class="verse-num" data-source-ref="57:15">כ״ו</span> ושופר אש ידבר בקרבה,  
+<span class="verse-num" data-source-ref="57:16">כ״ז</span> וכל תהילת הצדיק תישמע מתוכה.
