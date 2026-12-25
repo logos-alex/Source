@@ -2,6 +2,7 @@
 layout: text-page
 title: "חלק ג׳ — שני השערים, אדם הראשון ובית הדין"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 source: greek
 figure: abraham
 pageNumber: 3
