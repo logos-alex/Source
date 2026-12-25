@@ -2,6 +2,7 @@
 layout: text-page
 title: "חלק ב׳ — העלייה אל אוקיינוס ושני השערים"
 book: tsavaat-avraham-greek
+bookSlug: tsavaat-avraham
 source: greek
 figure: abraham
 pageNumber: 2
