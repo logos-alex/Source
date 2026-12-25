@@ -167,7 +167,7 @@ for (const check of [
   },
   {
     file: "_site/texts/coptic/tsavaat-avraham/index.html",
-    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-avraham/page-1/"', "מהדורה"],
+    markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-avraham/page-1/"', "מהדורה", "הנוסחים היווניים"],
   },
   {
     file: "_site/texts/coptic/tsavaat-yitzchak/index.html",
@@ -176,6 +176,26 @@ for (const check of [
   {
     file: "_site/texts/coptic/tsavaat-yaakov/index.html",
     markers: ['id="table-of-contents"', 'href="/Source/texts/coptic/tsavaat-yaakov/page-1/"', "בוהיירי"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/greek/tsavaat-avraham/a/"', 'href="/Source/texts/greek/tsavaat-avraham/b/"', "שני הנוסחים היווניים"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/a/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/greek/tsavaat-avraham/a/page-1/"', "עשרים פרקים"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/b/index.html",
+    markers: ['id="table-of-contents"', 'href="/Source/texts/greek/tsavaat-avraham/b/page-1/"', "ארבעה־עשר פרקים"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/a/page-1/index.html",
+    markers: ["תשע מאות ותשעים וחמש שנה", "פרק א"],
+  },
+  {
+    file: "_site/texts/greek/tsavaat-avraham/b/page-3/index.html",
+    markers: ["סופר הצדק, חנוך", "פרק י״א"],
   },
   {
     file: "_site/texts/coptic/athanasius-prologue/index.html",
@@ -264,6 +284,12 @@ try {
   ];
   for (const marker of markers) {
     expectIncludes(home, marker, "homepage entry element", homeFile, failures);
+  }
+
+  const focusCount = (home.match(/class="home-current-focus"/g) || []).length;
+  if (focusCount !== 1 || home.includes("data-home-current-focus-secondary")) {
+    console.error("❌ Homepage must contain exactly one consolidated current-focus section");
+    failures.count += 1;
   }
 
   const quotationIndex = home.indexOf('class="home-entry-quote"');
@@ -462,6 +488,9 @@ try {
     "slavic/apocalypse-abraham/c",
     "hebrew/dibre-hayamim-moshe",
     "coptic/tsavaat-avraham",
+    "greek/tsavaat-avraham",
+    "greek/tsavaat-avraham/a",
+    "greek/tsavaat-avraham/b",
     "armenian/vision-daniel-armenian",
     "aramaic/apoc-daniel-syriac",
     "greek/maase-shlomo-binyan-hamikdash",
