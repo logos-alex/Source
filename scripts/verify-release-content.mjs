@@ -1,4 +1,8 @@
 import fs from "node:fs";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const yaml = require("js-yaml");
 
 const updates = JSON.parse(fs.readFileSync("src/_data/updates.json", "utf8"));
 const site = JSON.parse(fs.readFileSync("src/_data/site.json", "utf8"));
@@ -656,6 +660,61 @@ try {
   if (new Set(sitemapLocations).size !== sitemapLocations.length) {
     console.error("❌ Sitemap contains duplicate URLs");
     failures.count += 1;
+  }
+
+  // Every published text Markdown page must be discoverable in the generated sitemap.
+  // Keep this in sync with src/sitemap.njk: the "texts" tag is required, while
+  // draft and comingSoon pages are intentionally excluded.
+  const sitemapUrlSet = new Set(sitemapLocations);
+  const sourceTextRoot = "src/texts";
+  const sourceTextFiles = [];
+  const collectSourceTextFiles = (directory) => {
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      const fullPath = `${directory}/${entry.name}`;
+      if (entry.isDirectory()) {
+        collectSourceTextFiles(fullPath);
+      } else if (entry.isFile() && entry.name.endsWith(".md")) {
+        sourceTextFiles.push(fullPath);
+      }
+    }
+  };
+  collectSourceTextFiles(sourceTextRoot);
+
+  let publishedTextCount = 0;
+  for (const file of sourceTextFiles) {
+    const source = fs.readFileSync(file, "utf8");
+    const frontmatterMatch = source.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
+    if (!frontmatterMatch) continue;
+
+    const data = yaml.load(frontmatterMatch[1]) || {};
+    const tags = Array.isArray(data.tags) ? data.tags : [data.tags];
+    const isPublishedText =
+      tags.includes("texts") && !data.draft && !data.comingSoon;
+    if (!isPublishedText) continue;
+
+    publishedTextCount += 1;
+    if (!data.permalink) {
+      console.error(`❌ Published text page has no permalink: ${file}`);
+      failures.count += 1;
+      continue;
+    }
+
+    const expectedUrl = `${site.origin}${withSitePrefix(data.permalink)}`;
+    if (!sitemapUrlSet.has(expectedUrl)) {
+      console.error(
+        `❌ Published text page is missing from sitemap: ${file} -> ${expectedUrl}`,
+      );
+      failures.count += 1;
+    }
+  }
+
+  if (publishedTextCount === 0) {
+    console.error("❌ No published text pages were found for sitemap verification");
+    failures.count += 1;
+  } else {
+    console.log(
+      `Sitemap coverage: ${publishedTextCount} published text pages checked.`,
+    );
   }
 
   for (const file of articleFiles) {
