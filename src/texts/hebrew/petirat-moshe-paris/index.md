@@ -41,7 +41,10 @@ description: "קטע סיום מנוסח נוסף של מדרש פטירת מש�
 
 <h2 id="table-of-contents">פרקי החיבור</h2>
 
-1. [קטע פטירת משה מנוסח פריז 710](/Source/texts/hebrew/petirat-moshe-paris/page-1/)
+1. [קטע 1 — ברכות משה וצערו על הארץ]({{ '/texts/hebrew/petirat-moshe-paris/page-1/' | url }})
+2. [קטע 2 — מאבקו של משה במלאך המוות]({{ '/texts/hebrew/petirat-moshe-paris/page-2/' | url }})
+3. [קטע 3 — קבלת נשמת משה וקבורתו]({{ '/texts/hebrew/petirat-moshe-paris/page-3/' | url }})
+
 
 ## מקורות
 
