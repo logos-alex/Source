@@ -9,6 +9,7 @@
      - page: the current Eleventy page object (for URL detection)
 #}
 {% set catalogEntry = book | bookCatalogEntry %}
+{% set bookPath = bookSlug if bookSlug else book %}
 {# Only the versions that belong to this page's own language tradition. #}
 {% set versions = catalogEntry | versionsForSource(source) %}
 {% if versions and versions | length > 1 %}
@@ -24,7 +25,7 @@
   {% endif %}
 
   {# Build base path: /texts/<source>/<book>/ (for main) or /texts/<source>/<book>/<version>/ (for versioned) #}
-  {% set basePath = "/texts/" ~ source ~ "/" ~ book ~ "/" %}
+  {% set basePath = "/texts/" ~ source ~ "/" ~ bookPath ~ "/" %}
 
   {# Load the alignment map once (used for soft cross-links between versions
      and — when a commentary layer exists — for the commentary tab). #}
@@ -58,7 +59,7 @@
         {% set versionEntry = versions[versionKey] %}
         {% set isActive = (version == versionKey) %}
         {% set versionSource = versionEntry.source if versionEntry.source else source %}
-        {% set versionBasePath = "/texts/" ~ versionSource ~ "/" ~ book ~ "/" %}
+        {% set versionBasePath = "/texts/" ~ versionSource ~ "/" ~ bookPath ~ "/" %}
         {% set targetUrl = versionBasePath %}
 
         {% if versionKey == "main" %}
