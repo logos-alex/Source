@@ -66,11 +66,11 @@ description: "חזון אברהם, נוסח א׳: שבעה־עשר פרקים פ
 
 [נספח: צְמָתִים טְעוּנֵי דִּיּוּן]({{ '/texts/slavic/apocalypse-abraham/a/page-18/' | url }})
 
-## השוואה לנוסחים אחרים
+## נוסחים נוספים
 
 - [מבוא כללי לחזון אברהם]({{ '/texts/slavic/apocalypse-abraham/' | url }})
 - [נוסח ב׳]({{ '/texts/slavic/apocalypse-abraham/b/' | url }})
-- [נוסח ג׳ — הנוסח המובחר]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
+- [הקריאה]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
 - [נוסח ד׳]({{ '/texts/slavic/apocalypse-abraham/d/' | url }})
 
 
