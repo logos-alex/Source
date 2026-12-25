@@ -20,42 +20,70 @@ tags:
 
 ### מקור סורי (בתעתיק עברי)
 
-54:01  ונּתרין איך טרְפא מן איְלנא٠  
-54:02  ושמשא וסַהרא לא נַנהרונ٠  
-54:03  ורקיעא דאחיד מטרא וטּאלא٠  
-54:04  בה ביומא הּו משתרא ועבּר٠  
-54:05  ומְלאכא דתהוְמא תחְתיא נערון אידְיהונ٠  
-54:06  ועמְורא דשמיא נתרפונ׃  
-54:07  והּידין אלה אלהְין ומרא מרְון ומלך מְלכין  
-54:08  אדוני צבאוות מריא חַילתנא٠  
-54:09  על צהיון גמיראית נתחזא٠  
-54:10  וכרובא דקודשא על צהיון נּתקנ٠  
-54:11  וכורסיא דזדיקותא על טורְא דאורישלמ٠  
-54:12  אף דמַלכא משיחא מן שמיא על ארעא תתחזא٠  
-54:13  וסרְפי זיוא נהוון קּימין קדמוהי٠  
-54:14  ומְלאכי איקרא נהוון משמשין קדמוהי٠  
-54:15  ונשרא שכינתה על טורְא דאורישלמ٠  
-54:16  ונאגן עליהּ ונקדשיהּ٠  
-54:17  ובטללא דכנְפוהי נסתריהּ٠  
-54:18  ונַצמח עליהּ זיוא דפַרצופה٠  
-54:19  וימינא דילה הּי גנברת חַילא٠ ה&#95;י תטלי עליהּ׃  
-54:20  הּידין תהוא מאתיתה דמַלכא משיחא בשובחא רבא٠  
-54:21  דמן קדם שמשא איתוהי שמה٠  
-54:22  ומן קדם סהרא איתוהי שולטנה ומַלכותה٠  
-54:23  עמה נאתון כאנְא וזדיְקא٠  
-54:24  ונתחזון בענְנא קדיְשתא בריש גלינא דמאתיתה٠  
-54:25  איך גנברא ואיך קרבתנא וחסינא בגו קרבא٠  
-54:26  נורא תכולי קדמוהי ושלהביתא חדרוהי תתגוזלי٠  
-54:27  וקדמוהי תהוא רהטא ומַוקדא לבעלדבְבוהי٠  
-54:28  ותהוא אכלא בארעא כאְפא ואיְלנא٠  
-54:29  ומַוקדא מיְא ופרזלא ונחשא٠  
-54:30  ותשתלטי בטורְא ובמבוְעא דנהרְותא٠  
-54:31  ולית מּן דנשתחר٠
+<span class="verse-num" data-source-ref="54:01">א׳</span> ונּתרין איך טרְפא מן איְלנא٠    
+<span class="verse-num" data-source-ref="54:02">ב׳</span> ושמשא וסַהרא לא נַנהרונ٠    
+<span class="verse-num" data-source-ref="54:03">ג׳</span> ורקיעא דאחיד מטרא וטּאלא٠    
+<span class="verse-num" data-source-ref="54:04">ד׳</span> בה ביומא הּו משתרא ועבּר٠    
+<span class="verse-num" data-source-ref="54:05">ה׳</span> ומְלאכא דתהוְמא תחְתיא נערון אידְיהונ٠    
+<span class="verse-num" data-source-ref="54:06">ו׳</span> ועמְורא דשמיא נתרפונ׃    
+<span class="verse-num" data-source-ref="54:07">ז׳</span> והּידין אלה אלהְין ומרא מרְון ומלך מְלכין    
+<span class="verse-num" data-source-ref="54:08">ח׳</span> אדוני צבאוות מריא חַילתנא٠    
+<span class="verse-num" data-source-ref="54:09">ט׳</span> על צהיון גמיראית נתחזא٠    
+<span class="verse-num" data-source-ref="54:10">י׳</span> וכרובא דקודשא על צהיון נּתקנ٠    
+<span class="verse-num" data-source-ref="54:11">י״א</span> וכורסיא דזדיקותא על טורְא דאורישלמ٠    
+<span class="verse-num" data-source-ref="54:12">י״ב</span> אף דמַלכא משיחא מן שמיא על ארעא תתחזא٠    
+<span class="verse-num" data-source-ref="54:13">י״ג</span> וסרְפי זיוא נהוון קּימין קדמוהי٠    
+<span class="verse-num" data-source-ref="54:14">י״ד</span> ומְלאכי איקרא נהוון משמשין קדמוהי٠    
+<span class="verse-num" data-source-ref="54:15">ט״ו</span> ונשרא שכינתה על טורְא דאורישלמ٠    
+<span class="verse-num" data-source-ref="54:16">ט״ז</span> ונאגן עליהּ ונקדשיהּ٠    
+<span class="verse-num" data-source-ref="54:17">י״ז</span> ובטללא דכנְפוהי נסתריהּ٠    
+<span class="verse-num" data-source-ref="54:18">י״ח</span> ונַצמח עליהּ זיוא דפַרצופה٠    
+<span class="verse-num" data-source-ref="54:19">י״ט</span> וימינא דילה הּי גנברת חַילא٠ ה&#95;י תטלי עליהּ׃    
+<span class="verse-num" data-source-ref="54:20">כ׳</span> הּידין תהוא מאתיתה דמַלכא משיחא בשובחא רבא٠    
+<span class="verse-num" data-source-ref="54:21">כ״א</span> דמן קדם שמשא איתוהי שמה٠    
+<span class="verse-num" data-source-ref="54:22">כ״ב</span> ומן קדם סהרא איתוהי שולטנה ומַלכותה٠    
+<span class="verse-num" data-source-ref="54:23">כ״ג</span> עמה נאתון כאנְא וזדיְקא٠    
+<span class="verse-num" data-source-ref="54:24">כ״ד</span> ונתחזון בענְנא קדיְשתא בריש גלינא דמאתיתה٠    
+<span class="verse-num" data-source-ref="54:25">כ״ה</span> איך גנברא ואיך קרבתנא וחסינא בגו קרבא٠    
+<span class="verse-num" data-source-ref="54:26">כ״ו</span> נורא תכולי קדמוהי ושלהביתא חדרוהי תתגוזלי٠    
+<span class="verse-num" data-source-ref="54:27">כ״ז</span> וקדמוהי תהוא רהטא ומַוקדא לבעלדבְבוהי٠    
+<span class="verse-num" data-source-ref="54:28">כ״ח</span> ותהוא אכלא בארעא כאְפא ואיְלנא٠    
+<span class="verse-num" data-source-ref="54:29">כ״ט</span> ומַוקדא מיְא ופרזלא ונחשא٠    
+<span class="verse-num" data-source-ref="54:30">ל׳</span> ותשתלטי בטורְא ובמבוְעא דנהרְותא٠    
+<span class="verse-num" data-source-ref="54:31">ל״א</span> ולית מּן דנשתחר٠  
+
+
 
 ### תרגום עברי
 
-הכוכבים ייפלו כעלה מן האילן, והשמש והירח לא יאירו. הרקיע האוחז במטר ובטל ייפתח ויעבור; מלאכי התהום התחתונה יושיטו את ידיהם, ועמודי השמים יתפרקו.
-
-אז ייראו האל האלוהים ואדון האדונים, האדון צבאות גיבורנו, על ציון בבירור. הכרוב הקדוש ייכון על ציון וכיסא הצדק על הר ירושלים. גם מלך המשיח ייראה מן השמים על הארץ. שרפי הזיו יעמדו לפניו, ומלאכי הכבוד ישרתו לפניו. שכינתו תשרה על הר ירושלים, תסוכך עליו ותקדש אותו; תחת צל כנפיה תסתיר אותו, וזיו פניו יצמח עליו. ימינו, שהיא גבורת החיל, תישא אותו.
-
-אז תהיה ביאת מלך המשיח בכבוד גדול. שמו קיים לפני השמש, ושלטונו ומלכותו לפני הירח. עמו יבואו הישרים והצדיקים, וייראו בענן קדוש את ראשית גילוי בואו. הוא יהיה גיבור, קרוב וחזק במלחמה. אש תאכל לפניו, שלהבת תבער מסביבו; לפניו תרוץ ותשרוף את אויביו. היא תאכל בארץ אבן ועץ, ותבעיר מים, ברזל ונחושת; תשלוט בהרים ובמקורות הנהרות, ולא יהיה מי שיימלט ממנה.
+<span class="verse-num" data-source-ref="54:01">א׳</span> הכוכבים ייפלו כעלה מן האילן,  
+<span class="verse-num" data-source-ref="54:02">ב׳</span> והשמש והירח לא יאירו.  
+<span class="verse-num" data-source-ref="54:03">ג׳</span> הרקיע האוחז במטר ובטל  
+<span class="verse-num" data-source-ref="54:04">ד׳</span> ייפתח ויעבור;  
+<span class="verse-num" data-source-ref="54:05">ה׳</span> מלאכי התהום התחתונה יושיטו את ידיהם,  
+<span class="verse-num" data-source-ref="54:06">ו׳</span> ועמודי השמים יתפרקו.  
+<span class="verse-num" data-source-ref="54:07">ז׳</span> אז ייראו האל האלוהים ואדון האדונים,  
+<span class="verse-num" data-source-ref="54:08">ח׳</span> האדון צבאות גיבורנו,  
+<span class="verse-num" data-source-ref="54:09">ט׳</span> על ציון בבירור.  
+<span class="verse-num" data-source-ref="54:10">י׳</span> הכרוב הקדוש ייכון על ציון  
+<span class="verse-num" data-source-ref="54:11">י״א</span> וכיסא הצדק על הר ירושלים.  
+<span class="verse-num" data-source-ref="54:12">י״ב</span> גם מלך המשיח ייראה מן השמים על הארץ.  
+<span class="verse-num" data-source-ref="54:13">י״ג</span> שרפי הזיו יעמדו לפניו,  
+<span class="verse-num" data-source-ref="54:14">י״ד</span> ומלאכי הכבוד ישרתו לפניו.  
+<span class="verse-num" data-source-ref="54:15">ט״ו</span> שכינתו תשרה על הר ירושלים,  
+<span class="verse-num" data-source-ref="54:16">ט״ז</span> תסוכך עליו ותקדש אותו;  
+<span class="verse-num" data-source-ref="54:17">י״ז</span> תחת צל כנפיה תסתיר אותו,  
+<span class="verse-num" data-source-ref="54:18">י״ח</span> וזיו פניו יצמח עליו.  
+<span class="verse-num" data-source-ref="54:19">י״ט</span> ימינו, שהיא גבורת החיל, תישא אותו.  
+<span class="verse-num" data-source-ref="54:20">כ׳</span> אז תהיה ביאת מלך המשיח בכבוד גדול.  
+<span class="verse-num" data-source-ref="54:21">כ״א</span> שמו קיים לפני השמש,  
+<span class="verse-num" data-source-ref="54:22">כ״ב</span> ושלטונו ומלכותו לפני הירח.  
+<span class="verse-num" data-source-ref="54:23">כ״ג</span> עמו יבואו הישרים והצדיקים,  
+<span class="verse-num" data-source-ref="54:24">כ״ד</span> וייראו בענן קדוש את ראשית גילוי בואו.  
+<span class="verse-num" data-source-ref="54:25">כ״ה</span> הוא יהיה גיבור, קרוב וחזק במלחמה.  
+<span class="verse-num" data-source-ref="54:26">כ״ו</span> אש תאכל לפניו, שלהבת תבער מסביבו;  
+<span class="verse-num" data-source-ref="54:27">כ״ז</span> לפניו תרוץ ותשרוף את אויביו.  
+<span class="verse-num" data-source-ref="54:28">כ״ח</span> היא תאכל בארץ אבן ועץ,  
+<span class="verse-num" data-source-ref="54:29">כ״ט</span> ותבעיר מים, ברזל ונחושת;  
+<span class="verse-num" data-source-ref="54:30">ל׳</span> תשלוט בהרים ובמקורות הנהרות,  
+<span class="verse-num" data-source-ref="54:31">ל״א</span> ולא יהיה מי שיימלט ממנה.
