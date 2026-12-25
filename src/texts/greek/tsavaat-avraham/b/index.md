@@ -35,7 +35,20 @@ description: "נוסח ב׳ הקצר של צוואת אברהם — ארבעה־
 
 <h2 id="table-of-contents">פרקי החיבור</h2>
 
-
+1. [פרק א׳ — שליחות מיכאל אל אברהם]({{ '/texts/greek/tsavaat-avraham/b/page-1/' | url }})
+2. [פרק ב׳ — הפגישה בשדה, שינוי השם וסיפור ארבעים הריס]({{ '/texts/greek/tsavaat-avraham/b/page-2/' | url }})
+3. [פרק ג׳ — עץ האשל המדבר, אבן הדמעות ומי הרחצה]({{ '/texts/greek/tsavaat-avraham/b/page-3/' | url }})
+4. [פרק ד׳ — תפילת מיכאל והוראת האל]({{ '/texts/greek/tsavaat-avraham/b/page-4/' | url }})
+5. [פרק ה׳ — סעודת הערב והתרחקות יצחק אל חדרו]({{ '/texts/greek/tsavaat-avraham/b/page-5/' | url }})
+6. [פרק ו׳ — יקיצת יצחק והכרת שרה את שליח סדום]({{ '/texts/greek/tsavaat-avraham/b/page-6/' | url }})
+7. [פרק ז׳ — חלום העטרה, אבי האור ופשר החלום]({{ '/texts/greek/tsavaat-avraham/b/page-7/' | url }})
+8. [פרק ח׳ — העלייה אל אוקיינוס, שני השערים ואדם הראשון]({{ '/texts/greek/tsavaat-avraham/b/page-8/' | url }})
+9. [פרק ט׳ — שער החוטאים, שש הרבבות והנפש בתווך]({{ '/texts/greek/tsavaat-avraham/b/page-9/' | url }})
+10. [פרק י׳ — גן עדן, מעמד הדין וגילוי עטרות העדות]({{ '/texts/greek/tsavaat-avraham/b/page-10/' | url }})
+11. [פרק י״א — הבל השופט וחנוך סופר הצדק]({{ '/texts/greek/tsavaat-avraham/b/page-11/' | url }})
+12. [פרק י״ב — ענישת החוטאים מן הענן ומיתת שרה]({{ '/texts/greek/tsavaat-avraham/b/page-12/' | url }})
+13. [פרק י״ג — בוא המוות היפה והוויכוח על השם המר]({{ '/texts/greek/tsavaat-avraham/b/page-13/' | url }})
+14. [פרק י״ד — שני ראשי המוות, מות העבדים ונטילת נשמת אברהם]({{ '/texts/greek/tsavaat-avraham/b/page-14/' | url }})
 
 
 ## השוואה לנוסחים אחרים
