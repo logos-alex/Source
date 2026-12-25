@@ -54,9 +54,18 @@ description: "מעשה עברי מימי הביניים על יהודית ויש
 <span id="table-of-contents"></span>
 ## פרקי המגילה
 
-1. [סליוקוס מלך יוון והמלחמה בערי יהודה](/Source/texts/hebrew/megillat-yehudit/page-1/)
-2. [יהודית בת אחיטוב וסליוקוס](/Source/texts/hebrew/megillat-yehudit/page-2/)
-3. [מות סליוקוס ותשועת ישראל](/Source/texts/hebrew/megillat-yehudit/page-3/)
+1. [פרק א׳ — פתיחת המגילה וייעודה לחנוכה]({{ '/texts/hebrew/megillat-yehudit/page-1/' | url }})
+2. [פרק ב׳ — דוכוס עולה על ירושלים ומטיל מצור]({{ '/texts/hebrew/megillat-yehudit/page-2/' | url }})
+3. [פרק ג׳ — שבויי ירושלים וגזרות השלטון]({{ '/texts/hebrew/megillat-yehudit/page-3/' | url }})
+4. [פרק ד׳ — הגזרות על הנשים ושביתת קול השמחה]({{ '/texts/hebrew/megillat-yehudit/page-4/' | url }})
+5. [פרק ה׳ — תשובת ישראל וראשית מעשה יהודית]({{ '/texts/hebrew/megillat-yehudit/page-5/' | url }})
+6. [פרק ו׳ — מסע אליפורני וגיוס צבאו]({{ '/texts/hebrew/megillat-yehudit/page-6/' | url }})
+7. [פרק ז׳ — עצת היועץ ונסיגת אליפורני]({{ '/texts/hebrew/megillat-yehudit/page-7/' | url }})
+8. [פרק ח׳ — תפילתה של יהודית ויציאתה אל המחנה]({{ '/texts/hebrew/megillat-yehudit/page-8/' | url }})
+9. [פרק ט׳ — פגישת יהודית עם אליפורני והבטחתו]({{ '/texts/hebrew/megillat-yehudit/page-9/' | url }})
+10. [פרק י׳ — משתה יהודית ומפלת אליפורני]({{ '/texts/hebrew/megillat-yehudit/page-10/' | url }})
+11. [פרק י״א — תשועת ישראל ומלכות יהודית]({{ '/texts/hebrew/megillat-yehudit/page-11/' | url }})
+
 
 ## מקורות
 
