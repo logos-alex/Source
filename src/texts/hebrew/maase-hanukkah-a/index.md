@@ -48,7 +48,11 @@ description: "מעשה מדרשי על גזרות היוונים, הפגיעה �
 <span id="table-of-contents"></span>
 ## פרקי החיבור
 
-1. [מעשה חנוכה א׳ — נוסח קיימברידג׳](/Source/texts/hebrew/maase-hanukkah-a/page-1/)
+1. [יחידת קריאה 1 — גזרת הדלתות — פגיעה בכבוד הבית ובחיי המשפחה]({{ '/texts/hebrew/maase-hanukkah-a/page-1/' | url }})
+2. [יחידת קריאה 2 — גזרת הבהמות — ניסיון להרחיק את ישראל מן הבשר]({{ '/texts/hebrew/maase-hanukkah-a/page-2/' | url }})
+3. [יחידת קריאה 3 — גזרת הטבילה — פגיעה בטהרת המשפחה]({{ '/texts/hebrew/maase-hanukkah-a/page-3/' | url }})
+4. [יחידת קריאה 4 — גזרת ליל הכלולות — מעשה בת מתתיהו וישועת ישראל]({{ '/texts/hebrew/maase-hanukkah-a/page-4/' | url }})
+
 
 ## מקורות
 
