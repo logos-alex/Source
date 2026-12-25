@@ -55,31 +55,31 @@ tags:
 ### תרגום עברי
 
 <span class="verse-num" data-source-ref="38:01">א׳</span> ונראה לו חלום בלילה,  
-<span class="verse-num" data-source-ref="38:02">ב׳</span> מפני שחשב מחשבות רעות: ללכת ולקחת את כלי האוצר של האלוהים.  
+<span class="verse-num" data-source-ref="38:02">ב׳</span> מפני שחשב מחשבות רעות ללכת ולקחת את כלי האוצר של האלוהים.  
 <span class="verse-num" data-source-ref="38:03">ג׳</span> ונראה לו בחלום שעליו ללכת לירושלים, לעלות לבית האדון ולהשתחוות שם;  
-<span class="verse-num" data-source-ref="38:04">ד׳</span> ושם יינתן לו מאור עיניו.  
-<span class="verse-num" data-source-ref="38:05">ה׳</span> ודריוש המלך הגדול שלח את שריו ללכת עמו לירושלים.  
-<span class="verse-num" data-source-ref="38:06">ו׳</span> ואז עלינו לירושלים בחיל תקיף ובמרכבות רבות,  
-<span class="verse-num" data-source-ref="38:07">ז׳</span> ובפרשים עושי מלחמה; עלינו לירושלים אל המקום שהיה בית אבותיי.  
-<span class="verse-num" data-source-ref="38:08">ח׳</span> ומצאנו את ירושלים חרבה ושוממה מתושביה,  
-<span class="verse-num" data-source-ref="38:09">ט׳</span> ומשודדת מיושביה; ומצאנו שם אנשים מבני משפחותינו ומבני גילנו,  
-<span class="verse-num" data-source-ref="38:10">י׳</span> אשר היו שם באותם ימים, קודם שנשבתה.  
-<span class="verse-num" data-source-ref="38:11">י״א</span> אך אותי לא מצאנו.  
-<span class="verse-num" data-source-ref="38:12">י״ב</span> ודריוש המלך הלך אל בית המקדש,  
-<span class="verse-num" data-source-ref="38:13">י״ג</span> רחץ בשילוח, האמין באלוהי אבותיי והשתחווה בבית המקדש.  
-<span class="verse-num" data-source-ref="38:14">י״ד</span> נפקחו עיניו והוא ראה אור,  
-<span class="verse-num" data-source-ref="38:15">ט״ו</span> ושיבח את האל החי, והלך  
-<span class="verse-num" data-source-ref="38:16">ט״ז</span> בכל רחובות ירושלים.  
-<span class="verse-num" data-source-ref="38:17">י״ז</span> דריוש המלך קרא לכל הזקנים הישישים  
-<span class="verse-num" data-source-ref="38:18">י״ח</span> שנמצאו, ולכוהנים שנותרו מחרב נבוכדנצר המלך,  
-<span class="verse-num" data-source-ref="38:19">י״ט</span> ולאנשים הזקנים אשר היו בימים ההם.  
-<span class="verse-num" data-source-ref="38:20">כ׳</span> ושאל אותם, והם סיפרו לו  
-<span class="verse-num" data-source-ref="38:21">כ״א</span> על האוצר אשר לקח משם נבוכדנצר המלך, על יופיו ועל כלי בית המקדש.  
-<span class="verse-num" data-source-ref="38:22">כ״ב</span> כל אשר שאל דריוש המלך את הזקנים ההם — סיפרו לו באמת,  
-<span class="verse-num" data-source-ref="38:23">כ״ג</span> ופייסו אותו, כל אחד במקומו; והוא נתן להם מתנות גדולות.  
-<span class="verse-num" data-source-ref="38:24">כ״ד</span> וכל מה שסיפרתי להם בפרס ובעילם על ירושלים נמצא אמת.  
-<span class="verse-num" data-source-ref="38:25">כ״ה</span> ודריוש לקח עמו מן הכוהנים ומן הסופרים, והם הלכו לפרס ולעילם.  
-<span class="verse-num" data-source-ref="38:26">כ״ו</span> וכאשר הלכו, כבש דריוש המלך כרך גדול ומדינה גדולה;  
-<span class="verse-num" data-source-ref="38:27">כ״ז</span> בארצות רבות השתרע שלטונו, והוא קנה את ארץ מדי.  
-<span class="verse-num" data-source-ref="38:28">כ״ח</span> וכאשר הלכתי עמו לפרס ולעילם, נגלו לי שם נבואות רבות;  
-<span class="verse-num" data-source-ref="38:29">כ״ט</span> וראיתי חזיונות מופלאים שאין להם סוף ואין להם מספר, עתים ואותות וחזון תימהון; והראיתי את זמן הקץ, את ימי העולם ואת קץ השלום, כפי שראיתי ברוח הקודש.
+<span class="verse-num" data-source-ref="38:04">ד׳</span> ושם יינתן לו מאור עיניו, ודריוש המלך הגדול שלח את שריו וסרניו שילכו עמו  
+<span class="verse-num" data-source-ref="38:05">ה׳</span> לירושלים. אז עלינו לירושלים בחיל תקיף, במרכבות רבות  
+<span class="verse-num" data-source-ref="38:06">ו׳</span> ובפרשים עושי מלחמה; עלינו לירושלים אל המקום שהיה בית אבותיי.  
+<span class="verse-num" data-source-ref="38:07">ז׳</span> ומצאנו את ירושלים חרבה ושוממה מתושביה,  
+<span class="verse-num" data-source-ref="38:08">ח׳</span> ומשודדת מיושביה; ומצאנו שם אנשים מבני משפחותינו ומבני  
+<span class="verse-num" data-source-ref="38:09">ט׳</span> גילנו, אשר נותרו שם בשנים ההן, קודם שנשבתה;  
+<span class="verse-num" data-source-ref="38:10">י׳</span> אך אותי לא מצאנו. ודריוש המלך הלך אל בית המקדש,  
+<span class="verse-num" data-source-ref="38:11">י״א</span> רחץ בשילוח, האמין באלוהי אבותיי והשתחווה בבית המקדש.  
+<span class="verse-num" data-source-ref="38:12">י״ב</span> נפקחו עיניו והוא ראה אור, שיבח את האל החי והלך  
+<span class="verse-num" data-source-ref="38:13">י״ג</span> בכל רחובות ירושלים.  
+<span class="verse-num" data-source-ref="38:14">י״ד</span> ודריוש המלך קרא לכל הזקנים הישישים  
+<span class="verse-num" data-source-ref="38:15">ט״ו</span> שנמצאו, ולכוהנים שנותרו מחרב נבוכדנצר המלך,  
+<span class="verse-num" data-source-ref="38:16">ט״ז</span> ולאנשים הזקנים אשר היו בימים ההם; ושאל אותם, והם סיפרו לו  
+<span class="verse-num" data-source-ref="38:17">י״ז</span> על האוצר אשר לקח משם נבוכדנצר המלך, על יופיו ועל  
+<span class="verse-num" data-source-ref="38:18">י״ח</span> כלי בית המקדש. וכל אשר שאל דריוש המלך את הזקנים ההם,  
+<span class="verse-num" data-source-ref="38:19">י״ט</span> סיפרו לו באמת, ופייסו אותו, כל אחד במקומו.  
+<span class="verse-num" data-source-ref="38:20">כ׳</span> והוא נתן להם מתנות גדולות. וכל מה שסיפרתי להם  
+<span class="verse-num" data-source-ref="38:21">כ״א</span> בפרס ובעילם על ירושלים נמצא אמת. ודריוש לקח עמו  
+<span class="verse-num" data-source-ref="38:22">כ״ב</span> מן הכוהנים ומן הסופרים, והם הלכו לפרס ולעילם. וכאשר  
+<span class="verse-num" data-source-ref="38:23">כ״ג</span> הלכו, כבש דריוש המלך כרך גדול.  
+<span class="verse-num" data-source-ref="38:24">כ״ד</span> ומדינה גדולה; ובמקומות רבים היה שלטונו, והוא קנה  
+<span class="verse-num" data-source-ref="38:25">כ״ה</span> את ארץ מדי.  
+<span class="verse-num" data-source-ref="38:26">כ״ו</span> וכאשר הלכתי עמו לפרס ולעילם, נגלו לי שם נבואות  
+<span class="verse-num" data-source-ref="38:27">כ״ז</span> רבות; וראיתי חזיונות מופלאים, שאין להם סוף ואין להם מספר.  
+<span class="verse-num" data-source-ref="38:28">כ״ח</span> עתים ואותות וחזון תימהון; והראיתי את זמן הקץ, את  
+<span class="verse-num" data-source-ref="38:29">כ״ט</span> ימי העולם ואת קץ השלום, כפי שראיתי ברוח הקודש.
