@@ -680,7 +680,7 @@ try {
   let publishedTextCount = 0;
   for (const file of sourceTextFiles) {
     const source = fs.readFileSync(file, "utf8");
-    const frontmatterMatch = source.match(/^---\\r?\\n([\\s\\S]*?)\\r?\\n---(?:\\r?\\n|$)/);
+    const frontmatterMatch = source.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
     if (!frontmatterMatch) continue;
 
     const data = yaml.load(frontmatterMatch[1]) || {};
