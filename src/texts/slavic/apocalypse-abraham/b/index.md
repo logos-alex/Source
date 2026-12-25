@@ -65,11 +65,11 @@ description: "חזון אברהם, נוסח ב'. הועתק ללשון עברי�
 
 [נספח: הֶבְדְּלֵי נֻסָּח מוּל נֻסָּח א']({{ '/texts/slavic/apocalypse-abraham/b/page-25/' | url }}) — חילופי הנוסח בין שני העדים.
 
-## השוואה לנוסחים אחרים
+## נוסחים נוספים
 
 - [מבוא כללי לחזון אברהם]({{ '/texts/slavic/apocalypse-abraham/' | url }})
 - [נוסח א׳]({{ '/texts/slavic/apocalypse-abraham/a/' | url }})
-- [נוסח ג׳ — הנוסח המובחר]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
+- [הקריאה]({{ '/texts/slavic/apocalypse-abraham/c/' | url }})
 - [נוסח ד׳]({{ '/texts/slavic/apocalypse-abraham/d/' | url }})
 
 
