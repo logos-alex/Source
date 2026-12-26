@@ -187,9 +187,17 @@
   </article>
 
   {% if pageNumber and pageNumber != 0 and notes %}
-    <div class="footnotes">
+    {% set footnotesClass = "footnotes footnotes--pesher" if notesType == "pesher" else "footnotes" %}
+    <div class="{{ footnotesClass }}">
       <h2 class="footnotes__heading">{{ notesHeading or "הערות וביאורים" }}</h2>
-      <ul>
+      {% if notesIntro %}
+        <p class="footnotes__intro">{{ notesIntro | renderMarkdownInline | safe }}</p>
+      {% endif %}
+      {% if notesType == "pesher" %}
+        <ol>
+      {% else %}
+        <ul>
+      {% endif %}
         {% for note in notes %}
           <li id="note-{{ loop.index }}">
             {{ note | renderMarkdownInline | safe }}
@@ -198,7 +206,11 @@
             {% endif %}
           </li>
         {% endfor %}
-      </ul>
+      {% if notesType == "pesher" %}
+        </ol>
+      {% else %}
+        </ul>
+      {% endif %}
     </div>
   {% endif %}
 

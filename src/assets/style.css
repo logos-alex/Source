@@ -1629,6 +1629,41 @@ main {
   border-radius: var(--r-lg);
   border-top: 2px solid var(--c-accent);
 }
+
+/* Commentary presentation: a quiet reading apparatus rather than a callout card. */
+.footnotes--pesher {
+  padding: var(--s-5) 0 0;
+  background: transparent;
+  border-radius: 0;
+  border-top: 1px solid var(--c-border-soft);
+}
+.footnotes--pesher .footnotes__heading {
+  margin: 0 0 var(--s-3);
+  color: var(--c-text);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+.footnotes--pesher .footnotes__intro {
+  margin: 0 0 var(--s-4);
+  color: var(--c-text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+}
+.footnotes--pesher ol {
+  margin: 0;
+  padding-inline-start: 1.6em;
+  font-size: var(--fs-base);
+}
+.footnotes--pesher li {
+  margin-bottom: var(--s-4);
+  padding-inline-start: 0.25em;
+  color: var(--c-text);
+  line-height: 1.85;
+}
+.footnotes--pesher li::marker {
+  color: var(--c-accent-ink);
+  font-weight: 700;
+}
 .footnotes h3 {
   margin-top: 0;
   color: var(--c-accent-ink);
