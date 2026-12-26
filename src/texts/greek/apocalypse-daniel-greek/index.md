@@ -52,10 +52,10 @@ tags:
 <span id="table-of-contents"></span>
 ## יחידות החיבור
 
-1. [חלק א׳ — המלחמות והמצור על עיר שבע הגבעות](/Source/texts/greek/apocalypse-daniel-greek/page-1/)
-2. [חלק ב׳ — מלכויות רומא וראשית המשבר](/Source/texts/greek/apocalypse-daniel-greek/page-2/)
-3. [חלק ג׳ — האנטיכריסטוס וראשית אחרית הימים](/Source/texts/greek/apocalypse-daniel-greek/page-3/)
-4. [חלק ד׳ — האותות, העדים והמשפט](/Source/texts/greek/apocalypse-daniel-greek/page-4/)
+1. [חלק א׳ — המלחמות והמצור על עיר שבע הגבעות — פרקים א׳–ד׳](/Source/texts/greek/apocalypse-daniel-greek/page-1/)
+2. [חלק ב׳ — מלכויות רומא וראשית המשבר — פרקים ה׳–ח׳](/Source/texts/greek/apocalypse-daniel-greek/page-2/)
+3. [חלק ג׳ — האנטיכריסטוס וראשית אחרית הימים — פרקים ט׳–י״א](/Source/texts/greek/apocalypse-daniel-greek/page-3/)
+4. [חלק ד׳ — האותות, העדים והמשפט — פרקים י״ב–י״ד](/Source/texts/greek/apocalypse-daniel-greek/page-4/)
 
 ## מקורות
 
