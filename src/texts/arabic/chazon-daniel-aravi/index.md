@@ -51,11 +51,11 @@ tags:
 <span id="table-of-contents"></span>
 ## יחידות החזון
 
-1. [חלק א׳ — המלאך, המגילה והקרניים](/Source/texts/arabic/chazon-daniel-aravi/page-1/)
-2. [חלק ב׳ — תשעת המטות ונפילת בית אומיה](/Source/texts/arabic/chazon-daniel-aravi/page-2/)
-3. [חלק ג׳ — האריה, השור ותפילת דניאל](/Source/texts/arabic/chazon-daniel-aravi/page-3/)
-4. [חלק ד׳ — כפיר הארי ומלכות 1,173 השנים](/Source/texts/arabic/chazon-daniel-aravi/page-4/)
-5. [חלק ה׳ — קץ המלכויות ואחרית הימים](/Source/texts/arabic/chazon-daniel-aravi/page-5/)
+1. [חלק א׳ — המלאך, המגילה והקרניים — פסוקים א׳–י״ג](/Source/texts/arabic/chazon-daniel-aravi/page-1/)
+2. [חלק ב׳ — תשעת המטות ונפילת בית אומיה — פסוקים י״ד–כ״ז](/Source/texts/arabic/chazon-daniel-aravi/page-2/)
+3. [חלק ג׳ — האריה, השור ותפילת דניאל — פסוקים כ״ח–מ׳](/Source/texts/arabic/chazon-daniel-aravi/page-3/)
+4. [חלק ד׳ — כפיר הארי ומלכות 1,173 השנים — פסוקים מ״א–נ״ח](/Source/texts/arabic/chazon-daniel-aravi/page-4/)
+5. [חלק ה׳ — קץ המלכויות ואחרית הימים — פסוקים נ״ט–ס״ט](/Source/texts/arabic/chazon-daniel-aravi/page-5/)
 
 ## מקורות
 
