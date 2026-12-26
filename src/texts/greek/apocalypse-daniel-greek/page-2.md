@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "אפוקליפסת דניאל — חלק ב׳ — מלכויות רומא וראשית המשבר"
-description: "פרקים 5–8: המלך המנצח, השרביטים והאישה הטמאה."
+description: "פרקים ה׳–ח׳: המלך המנצח, השרביטים והאישה הטמאה."
 book: apocalypse-daniel-greek
 source: greek
 figure: daniel
