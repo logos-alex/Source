@@ -51,11 +51,11 @@ description: "הסיפור הארמי על גזרות אנטיוכוס, בני �
 <span id="table-of-contents"></span>
 ## חלקי המגילה
 
-1. [חלק 1 — פתיחת המגילה וגזרות המלך — פסוקים א׳–י״ח]({{ '/texts/aramaic/megillat-antiochus/page-1/' | url }})
-2. [חלק 2 — יוחנן בן מתתיהו וניקנור — פסוקים י״ט–כ״ח]({{ '/texts/aramaic/megillat-antiochus/page-2/' | url }})
-3. [חלק 3 — גזרת בגראס והעמידה בשבת — פסוקים כ״ט–מ׳]({{ '/texts/aramaic/megillat-antiochus/page-3/' | url }})
-4. [חלק 4 — מלחמת בני מתתיהו — פסוקים מ״א–ס׳]({{ '/texts/aramaic/megillat-antiochus/page-4/' | url }})
-5. [חלק 5 — טיהור המקדש ונס פך השמן — פסוקים ס״א–ס״ו]({{ '/texts/aramaic/megillat-antiochus/page-5/' | url }})
+1. [חלק א׳ — פתיחת המגילה וגזרות המלך — פסוקים א׳–י״ח]({{ '/texts/aramaic/megillat-antiochus/page-1/' | url }})
+2. [חלק ב׳ — יוחנן בן מתתיהו וניקנור — פסוקים י״ט–כ״ח]({{ '/texts/aramaic/megillat-antiochus/page-2/' | url }})
+3. [חלק ג׳ — גזרת בגראס והעמידה בשבת — פסוקים כ״ט–מ׳]({{ '/texts/aramaic/megillat-antiochus/page-3/' | url }})
+4. [חלק ד׳ — מלחמת בני מתתיהו — פסוקים מ״א–ס׳]({{ '/texts/aramaic/megillat-antiochus/page-4/' | url }})
+5. [חלק ה׳ — טיהור המקדש ונס פך השמן — פסוקים ס״א–ס״ו]({{ '/texts/aramaic/megillat-antiochus/page-5/' | url }})
 
 
 ## מקורות
