@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "אפוקליפסת דניאל — חלק ד׳ — האותות, העדים והמשפט"
-description: "פרקים 12–14: השדים, העדים, מפלת התרמית והמשפט."
+description: "פרקים י״ב–י״ד: השדים, העדים, מפלת התרמית והמשפט."
 book: apocalypse-daniel-greek
 source: greek
 figure: daniel
