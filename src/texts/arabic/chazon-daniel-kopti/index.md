@@ -50,10 +50,10 @@ tags:
 <span id="table-of-contents"></span>
 ## יחידות החזון
 
-1. [חלק א׳ — ארבע החיות וארבע הממלכות](/Source/texts/arabic/chazon-daniel-kopti/page-1/)
-2. [חלק ב׳ — מלכי בני ישמעאל](/Source/texts/arabic/chazon-daniel-kopti/page-2/)
-3. [חלק ג׳ — המלכים החמישה עשר עד התשעה עשר](/Source/texts/arabic/chazon-daniel-kopti/page-3/)
-4. [חלק ד׳ — מפלת סארבידוס ואחרית הימים](/Source/texts/arabic/chazon-daniel-kopti/page-4/)
+1. [חלק א׳ — ארבע החיות וארבע הממלכות — פסוקים א׳–כ״ג](/Source/texts/arabic/chazon-daniel-kopti/page-1/)
+2. [חלק ב׳ — מלכי בני ישמעאל — פסוקים כ״ד–ל״ט](/Source/texts/arabic/chazon-daniel-kopti/page-2/)
+3. [חלק ג׳ — המלכים החמישה עשר עד התשעה עשר — פסוקים מ׳–ס״ד](/Source/texts/arabic/chazon-daniel-kopti/page-3/)
+4. [חלק ד׳ — מפלת סארבידוס ואחרית הימים — פסוקים ס״ה–פ״ח](/Source/texts/arabic/chazon-daniel-kopti/page-4/)
 
 ## מקורות
 
