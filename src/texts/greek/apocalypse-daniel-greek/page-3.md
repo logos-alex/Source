@@ -1,7 +1,7 @@
 ---
 layout: text-page
 title: "אפוקליפסת דניאל — חלק ג׳ — האנטיכריסטוס וראשית אחרית הימים"
-description: "פרקים 9–11: הופעת האנטיכריסטוס, השפע והרעב."
+description: "פרקים ט׳–י״א: הופעת האנטיכריסטוס, השפע והרעב."
 book: apocalypse-daniel-greek
 source: greek
 figure: daniel
