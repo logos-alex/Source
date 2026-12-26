@@ -76,23 +76,23 @@ notes:
 <span class="verse-num" data-source-ref="50:08">ח׳</span> ומניין השנים ייבחן ממנה.  
 <span class="verse-num" data-source-ref="50:09">ט׳</span> השלום, הזמן והאותות ייבחנו בזמן ההוא,  
 <span class="verse-num" data-source-ref="50:10">י׳</span> ויתקרב הקץ לסוף העולם.  
-<span class="verse-num" data-source-ref="50:11">י״א</span> כאשר יתקרב זמן האחרית,  
-<span class="verse-num" data-source-ref="50:12">י״ב</span> תתבקע הארץ ותיפער.  
-<span class="verse-num" data-source-ref="50:13">י״ג</span> יסודות הארץ יזדעזעו מלמטה,  
-<span class="verse-num" data-source-ref="50:14">י״ד</span> מקורות האש ייפתחו,  
-<span class="verse-num" data-source-ref="50:15">ט״ו</span> ההרים והרמות ייבלעו בתוכה,  
-<span class="verse-num" data-source-ref="50:16">ט״ז</span> והם יושלכו אל תהום עמוקה.  
-<span class="verse-num" data-source-ref="50:17">י״ז</span> מי יהיה ביום ההוא?  
-<span class="verse-num" data-source-ref="50:18">י״ח</span> מי יימצא בעת ההיא,  
-<span class="verse-num" data-source-ref="50:19">י״ט</span> כאשר ייראה הצלב הגדול, ויראת אלוהי האלוהים ואדון האדונים —  
-<span class="verse-num" data-source-ref="50:20">כ׳</span> האל האלוהים ואדון האדונים?  
-<span class="verse-num" data-source-ref="50:21">כ״א</span> ביום ההוא יצווה האדון  
-<span class="verse-num" data-source-ref="50:22">כ״ב</span> על ארבע רוחות השמים לנשוב ברעד גדול  
-<span class="verse-num" data-source-ref="50:23">כ״ג</span> ובסערה חזקה.  
-<span class="verse-num" data-source-ref="50:24">כ״ד</span> אז ייאספו עננים תקיפים ומפחידים מכל קצות השמים,  
-<span class="verse-num" data-source-ref="50:25">כ״ה</span> ומלאכי השמים בראשם.  
-<span class="verse-num" data-source-ref="50:26">כ״ו</span> מרוצה מהירה תגיע  
-<span class="verse-num" data-source-ref="50:27">כ״ז</span> לארבע רוחות העולם,  
+<span class="verse-num" data-source-ref="50:11">י״א</span> כאשר יתקרב זמן היום האחרון,  
+<span class="verse-num" data-source-ref="50:12">י״ב</span> ישרור שלום באחרית קץ העולם.  
+<span class="verse-num" data-source-ref="50:13">י״ג</span> הארץ תיסדק ותיבקע,  
+<span class="verse-num" data-source-ref="50:14">י״ד</span> ויסודותיה יזדעזעו מלמטה.  
+<span class="verse-num" data-source-ref="50:15">ט״ו</span> מקורות האש ייפתחו,  
+<span class="verse-num" data-source-ref="50:16">ט״ז</span> וההרים והרמות ייבלעו בתוכה;  
+<span class="verse-num" data-source-ref="50:17">י״ז</span> והם יושלכו אל תהום עמוקה.  
+<span class="verse-num" data-source-ref="50:18">י״ח</span> מי יהיה ביום ההוא?  
+<span class="verse-num" data-source-ref="50:19">י״ט</span> מי יימצא בעת ההיא,  
+<span class="verse-num" data-source-ref="50:20">כ׳</span> כאשר ייראה הצלב הגדול,  
+<span class="verse-num" data-source-ref="50:21">כ״א</span> ותיפול אימה מפני אלוהי האלוהים ואדון האדונים.  
+<span class="verse-num" data-source-ref="50:22">כ״ב</span> וביום ההוא יצווה האדון  
+<span class="verse-num" data-source-ref="50:23">כ״ג</span> על ארבע רוחות השמים לנשוב ברעד גדול,  
+<span class="verse-num" data-source-ref="50:24">כ״ד</span> בסערה וברוח עזה.  
+<span class="verse-num" data-source-ref="50:25">כ״ה</span> אז ייאספו עננים תקיפים ומפחידים מכל קצות השמים,  
+<span class="verse-num" data-source-ref="50:26">כ״ו</span> ומלאכי השמים בראשם.  
+<span class="verse-num" data-source-ref="50:27">כ״ז</span> רוח סערה מהירה תנוע בארבע רוחות העולם,  
 <span class="verse-num" data-source-ref="50:28">כ״ח</span> וייצאו ברקים רבים ורעמים תקיפים ומבהילים,  
 <span class="verse-num" data-source-ref="50:29">כ״ט</span> ויפחידו את העולם כולו.  
 <span class="verse-num" data-source-ref="50:30">ל׳</span> אף ענני הרקיע ייקרעו.
