@@ -45,7 +45,7 @@
     {% include "version-tabs.njk" %}
 
     {# --- תצוגה מקבילית בין נוסחים (client-side, טוען את הפרק המקביל בצד) --- #}
-    {% if book | hasMultipleVersions and version and version != "main" and pageNumber != 0 %}
+    {% if book | hasMultipleVersions and version and version != "main" and pageNumber != 0 and book != "tsavaat-avraham-greek" %}
       {# טען את טבלת ההתאמה אם קיימת לחיבור זה #}
       {% set alignmentKey = book ~ "-alignment" %}
       {% set alignmentData = alignmentKey | getGlobalData %}
@@ -74,6 +74,28 @@
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v6M12 17v6M4.22 4.22l4.24 4.24M15.54 15.54l4.24 4.24M1 12h6M17 12h6M4.22 19.78l4.24-4.24M15.54 8.46l4.24-4.24"/></svg>
           <span>הדגש הבדלים</span>
         </button>
+        <span class="version-parallel-controls__section" data-version-parallel-section hidden></span>
+      </div>
+    {% endif %}
+  {% endif %}
+
+  {% set isAbrahamComparison = (book == "tsavaat-avraham" or book == "tsavaat-avraham-greek") and pageNumber != 0 %}
+  {% if isAbrahamComparison %}
+    {% set currentTradition = "c" if source == "coptic" else version %}
+    {% set alignmentData = "tsavaat-avraham-alignment" | getGlobalData %}
+    {% if alignmentData and (currentTradition == "c" or currentTradition == "a" or currentTradition == "b") %}
+      <script type="application/json" data-abraham-alignment>{{ alignmentData | dump | safe }}</script>
+      <div class="version-parallel-controls" data-abraham-comparison data-current-key="{{ currentTradition }}" data-page-number="{{ pageNumber }}" data-default-target="{{ 'a' if currentTradition == 'c' else 'c' }}" role="group" aria-label="השוואת מסורות צוואת אברהם">
+        <span class="version-parallel-controls__label">השוואת המסורות:</span>
+        <button class="version-parallel-toggle" type="button" data-version-parallel="off" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+          <span>כבויה</span>
+        </button>
+        <select class="version-parallel-select" data-version-parallel-select aria-label="מסורת להשוואה">
+          {% if currentTradition != "c" %}<option value="c">קופטי־ערבי</option>{% endif %}
+          {% if currentTradition != "a" %}<option value="a">יווני — נוסח א׳ (הארוך)</option>{% endif %}
+          {% if currentTradition != "b" %}<option value="b">יווני — נוסח ב׳ (הקצר)</option>{% endif %}
+        </select>
         <span class="version-parallel-controls__section" data-version-parallel-section hidden></span>
       </div>
     {% endif %}
