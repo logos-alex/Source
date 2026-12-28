@@ -191,7 +191,7 @@
       {% endif %}
     </div>
 {# --- תוכן הפרק המקביל מוזרק לכאן דרך JavaScript --- #}
-    {% if book | hasMultipleVersions and version and version != "main" and pageNumber != 0 %}
+    {% if isAbrahamComparison or book | hasMultipleVersions and version and version != "main" and pageNumber != 0 %}
       <aside class="version-parallel-panel" data-version-parallel-panel hidden aria-live="polite">
         <header class="version-parallel-panel__header">
           <span class="version-parallel-panel__title" data-version-parallel-title>—</span>
