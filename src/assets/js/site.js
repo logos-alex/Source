@@ -987,7 +987,7 @@ const safeStorage = {
         const firstStrong = paragraph.querySelector(":scope > strong") || paragraph.querySelector("strong");
         if (!firstStrong) return false;
         const marker = firstStrong.textContent.trim().replace(/[.׳']/g, "");
-        return traditionKey === "c" ? /^\\d+$/.test(marker) : /^[א-ת]$/.test(marker);
+        return traditionKey === "c" ? /^\d+$/.test(marker) : /^[א-ת]$/.test(marker);
       });
     }
 
