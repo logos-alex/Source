@@ -411,6 +411,8 @@ const safeStorage = {
   }
 
   function initVersionParallel() {
+    // Testament of Abraham has a separate cross-tradition alignment (Coptic-Arabic / Greek A / Greek B).
+    if (document.querySelector("[data-abraham-comparison]")) return;
     const toggle = document.querySelector('[data-version-parallel="off"]');
     const select = document.querySelector("[data-version-parallel-select]");
     const panel = document.querySelector("[data-version-parallel-panel]");
@@ -921,6 +923,235 @@ const safeStorage = {
     }
   }
 
+
+  // ============================================================
+  // Testament of Abraham: cross-tradition comparison
+  // Coptic-Arabic branch vs. Greek long and short recensions.
+  // Alignment is by marked Hebrew paragraphs (numbered Coptic units
+  // or lettered Greek verses), never by matching page numbers alone.
+  // ============================================================
+  function initAbrahamComparison() {
+    const controls = document.querySelector("[data-abraham-comparison]");
+    if (!controls) return;
+
+    const currentKey = controls.dataset.currentKey;
+    const pageNum = Number.parseInt(controls.dataset.pageNumber, 10);
+    const select = controls.querySelector("[data-version-parallel-select]");
+    const toggle = controls.querySelector('[data-version-parallel="off"]');
+    const sectionLabel = controls.querySelector("[data-version-parallel-section]");
+    const panel = document.querySelector("[data-version-parallel-panel]");
+    const body = document.querySelector("[data-version-parallel-body]");
+    const titleEl = document.querySelector("[data-version-parallel-title]");
+    const closeBtn = document.querySelector("[data-version-parallel-close]");
+    const footer = document.querySelector("[data-version-parallel-footer]");
+    const noteEl = document.querySelector("[data-version-parallel-note]");
+    const article = document.querySelector("article.text-main");
+    const alignmentScript = document.querySelector("script[data-abraham-alignment]");
+
+    if (
+      !select ||
+      !toggle ||
+      !panel ||
+      !body ||
+      !titleEl ||
+      !article ||
+      !alignmentScript ||
+      !["c", "a", "b"].includes(currentKey) ||
+      !Number.isFinite(pageNum)
+    ) return;
+
+    let alignment;
+    try {
+      alignment = JSON.parse(alignmentScript.textContent);
+    } catch (error) {
+      return;
+    }
+    if (!alignment || !alignment.sections || !alignment.traditions) return;
+
+    const STORAGE_KEY = "abrahamParallelEnabled";
+    const TARGET_KEY = "abrahamParallelTarget";
+    const currentLabel = alignment.traditions[currentKey]?.label || currentKey;
+    const defaultTarget = controls.dataset.defaultTarget || (currentKey === "c" ? "a" : "c");
+
+    function findCurrentSections() {
+      return Object.entries(alignment.sections)
+        .filter(([, section]) => {
+          const spans = section[currentKey + "_spans"] || [];
+          return spans.some((span) => Number(span.page) === pageNum);
+        })
+        .map(([key, section]) => ({ key, section }));
+    }
+
+    function markedParagraphs(root, traditionKey) {
+      return Array.from(root.querySelectorAll("p")).filter((paragraph) => {
+        const firstStrong = paragraph.querySelector(":scope > strong") || paragraph.querySelector("strong");
+        if (!firstStrong) return false;
+        const marker = firstStrong.textContent.trim().replace(/[.׳']/g, "");
+        return traditionKey === "c" ? /^\\d+$/.test(marker) : /^[א-ת]$/.test(marker);
+      });
+    }
+
+    function setLoading() {
+      body.replaceChildren();
+      const loading = document.createElement("p");
+      loading.className = "version-parallel-panel__loading";
+      loading.textContent = "טוען את היחידות המקבילות…";
+      body.appendChild(loading);
+      if (footer) footer.hidden = true;
+    }
+
+    function appendMissingSection(sectionTitle, note, targetLabel) {
+      const wrap = document.createElement("div");
+      wrap.className = "version-parallel-missing";
+      const heading = document.createElement("h4");
+      heading.textContent = sectionTitle;
+      const message = document.createElement("p");
+      const strong = document.createElement("strong");
+      strong.textContent = "לא נמצא קטע מקביל בענף " + targetLabel + ".";
+      message.appendChild(strong);
+      wrap.append(heading, message);
+      if (note) {
+        const explanation = document.createElement("p");
+        explanation.className = "version-parallel-missing__note";
+        explanation.textContent = note;
+        wrap.appendChild(explanation);
+      }
+      body.appendChild(wrap);
+    }
+
+    function appendComparisonParagraph(parent, sourceParagraph) {
+      const clone = sourceParagraph.cloneNode(true);
+      clone.querySelectorAll('a[href^="#note-"], a[href^="#ref-"]').forEach((link) => link.remove());
+      parent.appendChild(clone);
+    }
+
+    let loadSequence = 0;
+    async function loadComparison() {
+      const sequence = ++loadSequence;
+      const targetKey = select.value;
+      const target = alignment.traditions[targetKey];
+      const currents = findCurrentSections();
+      const targetLabel = target?.label || targetKey;
+
+      if (!currents.length) {
+        body.replaceChildren();
+        const message = document.createElement("p");
+        message.textContent = "לא נמצאה יחידת השוואה מוגדרת לעמוד זה.";
+        body.appendChild(message);
+        if (footer) footer.hidden = false;
+        if (noteEl) noteEl.textContent = "מפת ההשוואה נבנתה לפי יחידות הסיפור, ולא לפי מספרי העמודים.";
+        return;
+      }
+
+      const pages = [...new Set(
+        currents.flatMap(({ section }) =>
+          (section[targetKey + "_spans"] || []).map((span) => Number(span.page))
+        )
+      )].filter(Number.isFinite);
+
+      setLoading();
+      const sectionNames = currents.map(({ section }) => section.title);
+      titleEl.textContent = targetLabel + " — " + sectionNames.join(" · ");
+      if (sectionLabel) {
+        sectionLabel.textContent = "קטעים: " + sectionNames.join(" · ");
+        sectionLabel.hidden = false;
+      }
+
+      const fetchedPages = new Map();
+      await Promise.all(pages.map(async (page) => {
+        const url = target.path.replace("{page}", String(page));
+        try {
+          const response = await fetch(url, { credentials: "same-origin" });
+          if (!response.ok) {
+            fetchedPages.set(page, null);
+            return;
+          }
+          const html = await response.text();
+          const doc = new DOMParser().parseFromString(html, "text/html");
+          const content = doc.querySelector("article.text-main .text-content");
+          fetchedPages.set(page, content ? markedParagraphs(content, targetKey) : null);
+        } catch (error) {
+          fetchedPages.set(page, null);
+        }
+      }));
+
+      if (sequence !== loadSequence) return;
+      body.replaceChildren();
+
+      currents.forEach(({ section }) => {
+        const spans = section[targetKey + "_spans"] || [];
+        if (!spans.length) {
+          appendMissingSection(section.title, section.comparison_note || "", targetLabel);
+          return;
+        }
+
+        const sectionWrap = document.createElement("section");
+        sectionWrap.className = "version-parallel-section";
+        const heading = document.createElement("h4");
+        heading.className = "version-parallel-section__title";
+        heading.textContent = section.title;
+        sectionWrap.appendChild(heading);
+
+        let appended = 0;
+        spans.forEach((span) => {
+          const blocks = fetchedPages.get(Number(span.page));
+          if (!blocks) return;
+          const start = Number.isInteger(span.fromBlock) ? Math.max(0, span.fromBlock) : 0;
+          const end = Number.isInteger(span.toBlock) ? Math.min(blocks.length - 1, span.toBlock) : blocks.length - 1;
+          blocks.slice(start, end + 1).forEach((paragraph) => {
+            appendComparisonParagraph(sectionWrap, paragraph);
+            appended += 1;
+          });
+        });
+
+        if (!appended) {
+          const missing = document.createElement("p");
+          missing.className = "version-parallel-missing__note";
+          missing.textContent = "הקטע המקביל סומן במפת ההשוואה, אך לא נמצא בטקסט העמוד שנטען.";
+          sectionWrap.appendChild(missing);
+        }
+        body.appendChild(sectionWrap);
+      });
+
+      if (footer) footer.hidden = false;
+      if (noteEl) {
+        const notes = currents
+          .map(({ section }) => section.comparison_note)
+          .filter(Boolean);
+        noteEl.textContent = notes.join(" ");
+      }
+    }
+
+    function setEnabled(enabled) {
+      article.classList.toggle("text-main--with-parallel", enabled);
+      panel.hidden = !enabled;
+      toggle.setAttribute("aria-pressed", String(enabled));
+      const label = toggle.querySelector("span");
+      if (label) label.textContent = enabled ? "פעילה" : "כבויה";
+      safeStorage.set(STORAGE_KEY, String(enabled));
+      if (enabled) loadComparison();
+      else loadSequence += 1;
+    }
+
+    const savedTarget = safeStorage.get(TARGET_KEY);
+    if (savedTarget && select.querySelector('option[value="' + savedTarget + '"]')) {
+      select.value = savedTarget;
+    } else if (select.querySelector('option[value="' + defaultTarget + '"]')) {
+      select.value = defaultTarget;
+    }
+
+    toggle.addEventListener("click", () => {
+      setEnabled(toggle.getAttribute("aria-pressed") !== "true");
+    });
+    select.addEventListener("change", () => {
+      safeStorage.set(TARGET_KEY, select.value);
+      if (toggle.getAttribute("aria-pressed") === "true") loadComparison();
+    });
+    if (closeBtn) closeBtn.addEventListener("click", () => setEnabled(false));
+
+    if (safeStorage.get(STORAGE_KEY) === "true") setEnabled(true);
+  }
+
   function initParallelToggle() {
     const toggles = document.querySelectorAll(".parallel-toggle");
     if (!toggles.length) return;
@@ -975,6 +1206,7 @@ const safeStorage = {
   initTocDropdowns();
   initReadingProgress();
   initParallelToggle();
+  initAbrahamComparison();
   initVersionParallel();
 })();
 
