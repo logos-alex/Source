@@ -1118,7 +1118,7 @@ const safeStorage = {
         const notes = currents
           .map(({ section }) => section.comparison_note)
           .filter(Boolean);
-        noteEl.textContent = notes.join(" ");
+        noteEl.textContent = [...notes, "ההשוואה מיושרת לפי יחידות סיפור בין התרגומים העבריים; אין זו קולציה ישירה של לשונות המקור."].filter(Boolean).join(" ");
       }
     }
 
