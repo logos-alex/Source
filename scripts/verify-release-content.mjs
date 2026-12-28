@@ -199,7 +199,7 @@ for (const check of [
   },
   {
     file: "_site/texts/greek/tsavaat-avraham/b/page-11/index.html",
-    markers: ["סופר הצדק, חנוך", "פרק י״א"],
+    markers: ["חנוך סופר הצדק", "פרק י״א"],
   },
   {
     file: "_site/texts/coptic/athanasius-prologue/index.html",
