@@ -1,0 +1,348 @@
+{
+  "_comment": "יישור בין שלוש מסורות צוואת אברהם לפי יחידות הסיפור והפסקאות המסומנות בתרגום העברי. fromBlock/toBlock הם אינדקסים מאפס בתוך הפסקאות המסומנות בעמוד; null מציין את כל הפסקאות המסומנות בעמוד. אין כאן טענה לזהות בין לשונות המקור או לנוסח־אב יחיד.",
+  "traditions": {
+    "c": {
+      "label": "קופטי־ערבי",
+      "path": "/Source/texts/coptic/tsavaat-avraham/page-{page}/"
+    },
+    "a": {
+      "label": "יווני — נוסח א׳ (הארוך)",
+      "path": "/Source/texts/greek/tsavaat-avraham/a/page-{page}/"
+    },
+    "b": {
+      "label": "יווני — נוסח ב׳ (הקצר)",
+      "path": "/Source/texts/greek/tsavaat-avraham/b/page-{page}/"
+    }
+  },
+  "sections": {
+    "section_1": {
+      "title": "שליחות מיכאל והפגישה עם אברהם",
+      "c_spans": [
+        {
+          "page": 1,
+          "fromBlock": 0,
+          "toBlock": 0
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 1,
+          "fromBlock": 0,
+          "toBlock": 6
+        },
+        {
+          "page": 2,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 1,
+          "fromBlock": 0,
+          "toBlock": 2
+        },
+        {
+          "page": 2,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "comparison_note": "הפתיחה היוונית הארוכה מרחיבה ומקדימה את גילו וצדקותו של אברהם; הנוסח הקצר פותח בשליחות מיכאל בקיצור. הענף הקופטי־ערבי משלב באותה יחידת פתיחה גם את המפגש ואת הזמנת האורח."
+    },
+    "section_2": {
+      "title": "העץ הקדוש, רחיצת הרגליים והכנת הסעודה",
+      "c_spans": [
+        {
+          "page": 1,
+          "fromBlock": 1,
+          "toBlock": 3
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 3,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 4,
+          "fromBlock": 0,
+          "toBlock": 3
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 3,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 5,
+          "fromBlock": 0,
+          "toBlock": 5
+        }
+      ],
+      "comparison_note": "שלוש המסורות משמרות את הכנסת האורחים, העץ ורחיצת הרגליים, אך פרטי העץ שונים: ברוש בנוסח היווני הארוך, אשל בעל שלוש מאות ענפים בנוסח הקצר, ועץ אשל בעל שלושה ענפים בענף הקופטי־ערבי. סדר הכנת הסעודה והחדר משתנה בין המסורות."
+    },
+    "section_3": {
+      "title": "מיכאל מבקש רחמים, חלום יצחק וזיהוי האורח",
+      "c_spans": [
+        {
+          "page": 1,
+          "fromBlock": 4,
+          "toBlock": 6
+        },
+        {
+          "page": 2,
+          "fromBlock": 0,
+          "toBlock": 2
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 4,
+          "fromBlock": 4,
+          "toBlock": 9
+        },
+        {
+          "page": 5,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 6,
+          "fromBlock": 0,
+          "toBlock": 7
+        },
+        {
+          "page": 7,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 4,
+          "fromBlock": 3,
+          "toBlock": 9
+        },
+        {
+          "page": 5,
+          "fromBlock": 0,
+          "toBlock": 5
+        },
+        {
+          "page": 6,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 7,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "comparison_note": "בכל שלוש המסורות מיכאל מתקשה לבשר לאברהם את דבר מותו, ויצחק מקבל את הבשורה בחלום השמש והירח. חילופי שרה ורבקה, פרטי הזיהוי של מיכאל וסדר הסעודה והחלום אינם זהים; יש לקרוא כל מסורת ברציפותה."
+    },
+    "section_4": {
+      "title": "בקשת אברהם לראות את השמים והעלייה למרום",
+      "c_spans": [
+        {
+          "page": 2,
+          "fromBlock": 3,
+          "toBlock": 4
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 8,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 9,
+          "fromBlock": 0,
+          "toBlock": 7
+        },
+        {
+          "page": 10,
+          "fromBlock": 0,
+          "toBlock": 0
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 8,
+          "fromBlock": 0,
+          "toBlock": 2
+        }
+      ],
+      "comparison_note": "אברהם מבקש לחזות בבריאה קודם פטירתו. הנוסח הארוך מרחיב את חילופי הדברים עם האל ואת ההכנות למסע; בנוסח הקצר העלייה על הענן ועל נהר אוקיינוס נמסרת בקיצור רב."
+    },
+    "section_5": {
+      "title": "שני השערים ואדם הראשון",
+      "c_spans": [
+        {
+          "page": 3,
+          "fromBlock": 0,
+          "toBlock": 0
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 11,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 8,
+          "fromBlock": 3,
+          "toBlock": 9
+        },
+        {
+          "page": 9,
+          "fromBlock": 0,
+          "toBlock": 6
+        }
+      ],
+      "comparison_note": "תמונת אדם הראשון היושב בין השער הצר לרחב משותפת לשלוש המסורות. בנוסח הקצר היא נפרשת על פני שני פרקים; בנוסח הארוך היא באה לאחר המסע על פני העולם."
+    },
+    "section_6": {
+      "title": "הנפשות, בית הדין והעדים",
+      "c_spans": [
+        {
+          "page": 3,
+          "fromBlock": 1,
+          "toBlock": 5
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 12,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 13,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 14,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 9,
+          "fromBlock": 7,
+          "toBlock": 9
+        },
+        {
+          "page": 10,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 11,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "comparison_note": "שלוש המסורות מציגות שקילת מעשים ודין הנפשות, אך דמויות העדות וסדר המשפט נבדלים. בנוסח הקצר חנוך הוא סופר הצדק שאינו גוזר את הדין; בענף הקופטי־ערבי מופיע זקן נאמן ובידו ספר; בנוסח הארוך מערכת הכתיבה והשקילה מתוארת באמצעות מלאכים אחרים."
+    },
+    "section_7": {
+      "title": "חזיון מעשי בני האדם על פני הארץ",
+      "c_spans": [],
+      "a_spans": [
+        {
+          "page": 10,
+          "fromBlock": 1,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 12,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "comparison_note": "סיור אברהם במעשי בני האדם — גנבים, נואפים ורוצחים, ובקשתו להענישם — אינו מופיע בענף הקופטי־ערבי שבידינו. גם מיקומו בסיפור שונה: בנוסח הארוך הוא קודם לחזון שני השערים; בנוסח הקצר הוא בא לאחר מעמד הדין."
+    },
+    "section_8": {
+      "title": "שובו של אברהם והופעת המוות",
+      "c_spans": [
+        {
+          "page": 4,
+          "fromBlock": 0,
+          "toBlock": 4
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 15,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 16,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 17,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 13,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "comparison_note": "אברהם שב לביתו והמוות נשלח אליו במראה נאה כדי שלא להפחידו. בנוסח הארוך הופעת המוות והשיחה עמו מתפרשות על פני כמה פרקים; בנוסח הקצר הן נדחסות לפרק אחד."
+    },
+    "section_9": {
+      "title": "מראה המוות, מיתת אברהם וקבורתו",
+      "c_spans": [
+        {
+          "page": 4,
+          "fromBlock": 5,
+          "toBlock": 7
+        }
+      ],
+      "a_spans": [
+        {
+          "page": 18,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 19,
+          "fromBlock": 0,
+          "toBlock": 9
+        },
+        {
+          "page": 20,
+          "fromBlock": 0,
+          "toBlock": 9
+        }
+      ],
+      "b_spans": [
+        {
+          "page": 14,
+          "fromBlock": 0,
+          "toBlock": 8
+        }
+      ],
+      "comparison_note": "תיאור פני המוות ונטילת נשמת אברהם שונה מאוד בין הענפים: בנוסח הקצר המוות מתואר בשני ראשים והנשמה ניטלת כבחלום; בנוסח הארוך נפרשת מערכת רחבה של פני מוות ודרכי מיתה. הענף הקופטי־ערבי כולל רצף עצמאי של דברי המוות, הופעתו ומיתת אברהם בן מאה שבעים וחמש."
+    }
+  }
+}
