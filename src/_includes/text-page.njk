@@ -278,7 +278,7 @@
     {% if abrahamPagePesher %}
       <div class="footnotes footnotes--pesher" id="abraham-pesher">
         <h2 class="footnotes__heading">פשר צוואת אברהם — נוסח {{ version | upper }}׳</h2>
-        {% if abrahamWitnessPesher.intro %}
+        {% if pageNumber == 1 and abrahamWitnessPesher.intro %}
           <p class="footnotes__intro">{{ abrahamWitnessPesher.intro | renderMarkdownInline | safe }}</p>
         {% endif %}
         <ol>
