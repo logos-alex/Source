@@ -85,7 +85,7 @@ module.exports = function (eleventyConfig) {
     if (!text) return [];
     const seen = new Set();
     const numbers = [];
-    for (const match of String(text).matchAll(/\\[(\\d+)\\]/g)) {
+    for (const match of String(text).matchAll(/\[(\d+)\]/g)) {
       const number = Number(match[1]);
       if (!seen.has(number)) {
         seen.add(number);
