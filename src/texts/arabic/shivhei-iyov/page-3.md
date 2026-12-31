@@ -8,7 +8,8 @@ figure: job
 pageNumber: 3
 draft: false
 comingSoon: false
-permalink: /texts/arabic/shivhei-iyov/page-3/tags:
+permalink: /texts/arabic/shivhei-iyov/page-3/
+tags:
   - texts
   - arabic
   - job
