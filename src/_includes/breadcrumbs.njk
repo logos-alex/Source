@@ -20,7 +20,7 @@
       {% endif %}
 
       {% if book or (urlParts[3] and urlParts[3] != '') %}
-        {% set bookSlug = book or urlParts[3] %}
+        {% set bookSlug = urlParts[3] or book %}
         {% set bookUrl = '/texts/' + sourceKey + '/' + bookSlug + '/' %}
         {% set bookIntro = collections.all | findCollectionItemByUrl(bookUrl) %}
         {% set bookTitle = (bookIntro.data.title if bookIntro and bookIntro.data and bookIntro.data.title else bookSlug) | normalizeBookTitle %}

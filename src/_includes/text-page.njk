@@ -236,6 +236,26 @@
     </div>
   {% endif %}
 
+  {% if book == "jeremiah-exile-story" and pageNumber and pageNumber != 0 %}
+    {% set jeremiahNotes = "jeremiah-exile-notes" | getGlobalData %}
+    {% set jeremiahNoteNumbers = content | extractNoteNumbers %}
+    {% if jeremiahNotes and jeremiahNoteNumbers and jeremiahNoteNumbers.length %}
+      <div class="footnotes footnotes--pesher" id="jeremiah-apparatus">
+        <h2 class="footnotes__heading">הערות נוסח</h2>
+        <ol>
+          {% for noteNumber in jeremiahNoteNumbers %}
+            {% if jeremiahNotes[noteNumber] %}
+              <li id="note-{{ noteNumber }}">
+                {{ jeremiahNotes[noteNumber] | renderMarkdownInline | safe }}
+                <a href="#ref-{{ noteNumber }}" class="note-backlink" aria-label="חזרה למקום ההערה {{ noteNumber }}">↩</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ol>
+      </div>
+    {% endif %}
+  {% endif %}
+
   {% set abrahamPesherData = "abraham-pesher" | getGlobalData %}
   {% if book == "tsavaat-avraham-greek" and pageNumber and pageNumber != 0 and abrahamPesherData and abrahamPesherData[version] %}
     {% set abrahamWitnessPesher = abrahamPesherData[version] %}
