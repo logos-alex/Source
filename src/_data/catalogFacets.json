@@ -18,7 +18,8 @@
       "apokalypsis-esdras",
       "chazon-ezra-sofer",
       "chazon-ezra-suri",
-      "sefer-zerubbabel"
+      "sefer-zerubbabel",
+      "apocalypse-baruch-syriac"
     ]
   },
   {
@@ -31,7 +32,8 @@
       "tsavaat-yitzchak",
       "tsavaat-yaakov",
       "tsavaat-moshe",
-      "tsavaat-yeshua"
+      "tsavaat-yeshua",
+      "testament-job-greek"
     ]
   },
   {
@@ -47,7 +49,8 @@
       "dibre-hayamim-moshe",
       "maasei-timotheos",
       "megillat-yehudit",
-      "maase-yehudit"
+      "maase-yehudit",
+      "jeremiah-exile-story"
     ]
   },
   {
@@ -84,9 +87,10 @@
     "id": "letters",
     "group": "סוגה וצורת החיבור",
     "title": "איגרות",
-    "description": "איגרות אפוקריפיות ומכתבים המיוחסים לדמויות מן המסורת הנוצרית הקדומה.",
+    "description": "איגרות מקראיות ואפוקריפיות ומכתבים המיוחסים לדמויות מן המסורות הקדומות.",
     "items": [
-      "letters-herod-pilate-syriac"
+      "letters-herod-pilate-syriac",
+      "epistle-jeremiah-syriac"
     ]
   },
   {
@@ -160,6 +164,21 @@
       "maase-hanukkah-a",
       "maase-hanukkah-b",
       "midrash-hanukkah"
+    ]
+  },
+  {
+    "id": "exile-return",
+    "group": "מסורות",
+    "title": "חורבן, גלות ושיבה",
+    "description": "חיבורים ומסורות על חורבן ירושלים, גלות ישראל, חיי הגולים, שיבת ציון וחידוש עבודת המקדש.",
+    "items": [
+      "jeremiah-exile-story",
+      "apocalypse-baruch-syriac",
+      "book-baruch-syriac",
+      "epistle-jeremiah-syriac",
+      "maase-daniel",
+      "apoc-daniel-syriac",
+      "tsavaat-moshe"
     ]
   }
 ]

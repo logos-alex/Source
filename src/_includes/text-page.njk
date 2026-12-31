@@ -236,6 +236,25 @@
     </div>
   {% endif %}
 
+  {% set abrahamPesherData = "abraham-pesher" | getGlobalData %}
+  {% if book == "tsavaat-avraham-greek" and pageNumber and pageNumber != 0 and abrahamPesherData and abrahamPesherData[version] %}
+    {% set abrahamWitnessPesher = abrahamPesherData[version] %}
+    {% set abrahamPagePesher = abrahamWitnessPesher.pages[pageNumber] %}
+    {% if abrahamPagePesher %}
+      <div class="footnotes footnotes--pesher" id="abraham-pesher">
+        <h2 class="footnotes__heading">פשר צוואת אברהם — נוסח {{ version | upper }}׳</h2>
+        {% if abrahamWitnessPesher.intro %}
+          <p class="footnotes__intro">{{ abrahamWitnessPesher.intro | renderMarkdownInline | safe }}</p>
+        {% endif %}
+        <ol>
+          {% for note in abrahamPagePesher %}
+            <li>{{ note | renderMarkdownInline | safe }}</li>
+          {% endfor %}
+        </ol>
+      </div>
+    {% endif %}
+  {% endif %}
+
   {# --- ניווט בין עמודים --- #}
   {% set pagesInBook = collections.all | bookPages(page.url, book) %}
   {% set chapterPages = collections.all | bookPages(page.url, book, false) | list %}
