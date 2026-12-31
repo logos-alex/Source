@@ -236,6 +236,21 @@
     </div>
   {% endif %}
 
+  {% set zerubbabelPesher = "sefer-zerubbabel-pesher" | getGlobalData %}
+  {% if book == "sefer-zerubbabel" and pageNumber and pageNumber != 0 and zerubbabelPesher and zerubbabelPesher.pages[pageNumber] %}
+    <div class="footnotes footnotes--pesher" id="sefer-zerubbabel-pesher">
+      <h2 class="footnotes__heading">פשר ספר זרובבל</h2>
+      {% if pageNumber == 1 and zerubbabelPesher.intro %}
+        <p class="footnotes__intro">{{ zerubbabelPesher.intro | renderMarkdownInline | safe }}</p>
+      {% endif %}
+      <ol>
+        {% for note in zerubbabelPesher.pages[pageNumber] %}
+          <li>{{ note | renderMarkdownInline | safe }}</li>
+        {% endfor %}
+      </ol>
+    </div>
+  {% endif %}
+
   {% if book == "jeremiah-exile-story" and pageNumber and pageNumber != 0 %}
     {% set jeremiahNotes = "jeremiah-exile-notes" | getGlobalData %}
     {% set jeremiahNoteNumbers = content | extractNoteNumbers %}
@@ -323,12 +338,13 @@
   {# --- ניווט בין עמודים --- #}
   {% set pagesInBook = collections.all | bookPages(page.url, book) %}
   {% set chapterPages = collections.all | bookPages(page.url, book, false) | list %}
-  {% set currentPageIndex = pagesInBook | findIndexByUrl(page.url) %}
+  {% set navigationPages = chapterPages if book == "sefer-zerubbabel" else pagesInBook %}
+  {% set currentPageIndex = navigationPages | findIndexByUrl(page.url) %}
 
   <nav class="pagination" aria-label="ניווט בין פרקים">
-    <div class="pagination__position">פרק {{ currentPageIndex + 1 }} מתוך {{ pagesInBook.length }}</div>
+    <div class="pagination__position">פרק {{ currentPageIndex + 1 }} מתוך {{ navigationPages.length }}</div>
     {% if currentPageIndex >= 0 and currentPageIndex > 0 %}
-      {% set prevPage = pagesInBook[currentPageIndex - 1] %}
+      {% set prevPage = navigationPages[currentPageIndex - 1] %}
       <a href="{{ prevPage.url | url }}" class="prev" rel="prev">→ {{ prevPage | chapterDisplayTitle(book) }}</a>
     {% else %}
       <span aria-hidden="true"></span>
@@ -348,8 +364,8 @@
     </div>
     {% endif %}
 
-    {% if currentPageIndex >= 0 and currentPageIndex < pagesInBook.length - 1 %}
-      {% set nextPage = pagesInBook[currentPageIndex + 1] %}
+    {% if currentPageIndex >= 0 and currentPageIndex < navigationPages.length - 1 %}
+      {% set nextPage = navigationPages[currentPageIndex + 1] %}
       <a href="{{ nextPage.url | url }}" class="next" rel="next">{{ nextPage | chapterDisplayTitle(book) }} ←</a>
     {% else %}
       <span aria-hidden="true"></span>
