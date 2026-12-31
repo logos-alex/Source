@@ -290,6 +290,36 @@
     {% endif %}
   {% endif %}
 
+  {% set midrashIyovPesher = "midrash-iyov-pesher" | getGlobalData %}
+  {% if book == "midrash-iyov-hanotzri" and pageNumber and pageNumber != 0 and midrashIyovPesher and midrashIyovPesher.pages[pageNumber] %}
+    <div class="footnotes footnotes--pesher" id="midrash-iyov-pesher">
+      <h2 class="footnotes__heading">פשר מדרש איוב ע״פ חכמי הנוצרים</h2>
+      {% if pageNumber == 1 and midrashIyovPesher.intro %}
+        <p class="footnotes__intro">{{ midrashIyovPesher.intro | renderMarkdownInline | safe }}</p>
+      {% endif %}
+      <ol>
+        {% for note in midrashIyovPesher.pages[pageNumber] %}
+          <li>{{ note | renderMarkdownInline | safe }}</li>
+        {% endfor %}
+      </ol>
+    </div>
+  {% endif %}
+
+  {% set shivheiIyovPesher = "shivhei-iyov-pesher" | getGlobalData %}
+  {% if book == "shivhei-iyov" and pageNumber and pageNumber != 0 and shivheiIyovPesher and shivheiIyovPesher.pages[pageNumber] %}
+    <div class="footnotes footnotes--pesher" id="shivhei-iyov-pesher">
+      <h2 class="footnotes__heading">פשר שבחי איוב</h2>
+      {% if pageNumber == 1 and shivheiIyovPesher.intro %}
+        <p class="footnotes__intro">{{ shivheiIyovPesher.intro | renderMarkdownInline | safe }}</p>
+      {% endif %}
+      <ol>
+        {% for note in shivheiIyovPesher.pages[pageNumber] %}
+          <li>{{ note | renderMarkdownInline | safe }}</li>
+        {% endfor %}
+      </ol>
+    </div>
+  {% endif %}
+
   {# --- ניווט בין עמודים --- #}
   {% set pagesInBook = collections.all | bookPages(page.url, book) %}
   {% set chapterPages = collections.all | bookPages(page.url, book, false) | list %}
