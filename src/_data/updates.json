@@ -1,10 +1,54 @@
 {
   "release": {
-    "series": "updates-v14",
-    "id": "coptic-testaments-publication-2026-12-25",
+    "series": "updates-v15",
+    "id": "jeremiah-baruch-job-publication-2026-12-31",
     "minimumCardCount": 8
   },
   "items": [
+    {
+      "id": "jeremiah-baruch-job-corpus-2026-12-31",
+      "title": "חטיבת ירמיהו, ברוך ואיוב — חיבורים חדשים ופירושים",
+      "summary": "נוספו חמישה חיבורים לקריאה: סיפור גלות בבל בימי ירמיהו על פי שני עדים ערביים־גרשוניים; חזון ברוך הסורי; ספר ברוך; איגרת ירמיהו; וצוואת איוב מן היוונית. צוואת איוב מובאת בחמישים ושלושה פרקים עם חתימות כתבי היד וחילופי נוסח, ולצדה שולב פשר לפי פרקי החיבור. נוסף גם פשר צוואת אברהם בשני הנוסחים היווניים: ביאור עיקרי לנוסח א׳ והערות ייעודיות לנוסח ב׳ במקומות שבהם הוא מוסיף או חולק.",
+      "dateLabel": "31 בדצמבר 2026",
+      "pubDateRFC822": "Thu, 31 Dec 2026 00:00:00 GMT",
+      "category": "חטיבת חיבורים חדשה",
+      "flags": [
+        "content",
+        "jeremiah",
+        "baruch",
+        "job",
+        "new-text",
+        "pesher",
+        "multilingual-witnesses"
+      ],
+      "links": [
+        {
+          "id": "jeremiah-exile-story",
+          "href": "/texts/arabic/jeremiah-exile/",
+          "label": "סיפור גלות בבל בימי ירמיהו"
+        },
+        {
+          "id": "apocalypse-baruch-syriac",
+          "href": "/texts/aramaic/apocalypse-baruch/",
+          "label": "חזון ברוך הסורי"
+        },
+        {
+          "id": "book-baruch-syriac",
+          "href": "/texts/aramaic/book-baruch/",
+          "label": "ספר ברוך"
+        },
+        {
+          "id": "epistle-jeremiah-syriac",
+          "href": "/texts/aramaic/epistle-jeremiah/",
+          "label": "איגרת ירמיהו"
+        },
+        {
+          "id": "testament-job-greek",
+          "href": "/texts/greek/testament-job/",
+          "label": "צוואת איוב"
+        }
+      ]
+    },
     {
       "id": "testament-abraham-greek-2026-12-25",
       "title": "צוואת אברהם — שני הנוסחים היווניים",

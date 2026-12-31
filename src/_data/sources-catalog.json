@@ -1091,5 +1091,85 @@
     },
     "figure": "job",
     "comingSoon": true
+  },
+  {
+    "id": "apocalypse-baruch-syriac",
+    "title": "חזון ברוך הסורי",
+    "lang": "aramaic",
+    "description": "חזון ברוך השני — שמונים ושבעה פרקים על חורבן ירושלים, גלות ישראל, משפט האל, נחמת ציון וחידוש הבריאה. תרגום עברי על פי העד הסורי שבמאגר CAL.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי על פי העד הארמי",
+        "description": "תרגום עברי על פי CAL, קובץ 62071; שמונים ושבעה פרקים ונספח הערות."
+      }
+    },
+    "figure": "baruch",
+    "comingSoon": false,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "ארמית"
+  },
+  {
+    "id": "epistle-jeremiah-syriac",
+    "title": "איגרת ירמיהו",
+    "lang": "aramaic",
+    "description": "איגרת המיוחסת לירמיהו ונשלחת אל גולי יהודה בבבל: שבעים ושלושה פסוקים המזהירים מפני עבודת האלילים ומלמדים כי אין באלילי בבל כוח להושיע.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי מן הפשיטתא",
+        "description": "תרגום עברי ישיר מן הנוסח הסורי שבמאגר CAL, קובץ 62074."
+      }
+    },
+    "figure": "jeremiah",
+    "comingSoon": false,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "ארמית"
+  },
+  {
+    "id": "book-baruch-syriac",
+    "title": "ספר ברוך",
+    "lang": "aramaic",
+    "description": "ספר ברוך בן נריה במסורת הסורית: תפילת הגולים, וידוי על חטאי ישראל, שירת החכמה ונחמת ירושלים בחמשה פרקים.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי מן הפשיטתא",
+        "description": "תרגום עברי על פי הנוסח הסורי שבמאגר CAL, קובץ 62069."
+      }
+    },
+    "figure": "baruch",
+    "comingSoon": false,
+    "sourceLang": "syc-Hebr",
+    "sourceLabel": "ארמית"
+  },
+  {
+    "id": "jeremiah-exile-story",
+    "title": "סיפור גלות בבל בימי ירמיהו הנביא",
+    "lang": "arabic",
+    "description": "סיפור בן שנים־עשר פרקים על נבואת ירמיהו, חורבן ירושלים, גלות בבל, גניזת כלי המקדש ושיבת ישראל לציון; מהדורה עברית על פי שני עדים ערביים־גרשוניים.",
+    "versions": {
+      "main": {
+        "title": "מהדורה עברית משני עדים ערביים־גרשוניים",
+        "description": "נוסח משולב על פי Paris, BnF Syriaque 238 ו־BnF Syriaque 65, עם אפרט ביקורתי."
+      }
+    },
+    "figure": "jeremiah",
+    "comingSoon": false,
+    "sourceLang": "ar",
+    "sourceLabel": "ערבית וגרשוני"
+  },
+  {
+    "id": "testament-job-greek",
+    "title": "צוואת איוב",
+    "lang": "greek",
+    "description": "צוואת איוב — חמישים ושלושה פרקים על עמידתו בניסיון, צדקותו, מלחמתו בשטן, נחלת בנותיו ופטירתו; תרגום עברי מן היוונית.",
+    "versions": {
+      "main": {
+        "title": "נוסח עברי מן היוונית",
+        "description": "תרגום ישיר על פי Paris, BnF grec 2658, לפי מהדורת S. P. Brock (1967), עם חתימות כתבי היד וחילופי נוסח."
+      }
+    },
+    "figure": "job",
+    "comingSoon": false,
+    "sourceLang": "grc",
+    "sourceLabel": "יוונית"
   }
 ]

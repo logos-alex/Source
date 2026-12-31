@@ -81,6 +81,20 @@ module.exports = function (eleventyConfig) {
     return out.trim();
   });
 
+  eleventyConfig.addFilter("extractNoteNumbers", (text) => {
+    if (!text) return [];
+    const seen = new Set();
+    const numbers = [];
+    for (const match of String(text).matchAll(/\[(\d+)\]/g)) {
+      const number = Number(match[1]);
+      if (!seen.has(number)) {
+        seen.add(number);
+        numbers.push(number);
+      }
+    }
+    return numbers;
+  });
+
   // Wraps «...» and ‹‹...›› witness-marks in a quiet gold span (scribe marks).
   eleventyConfig.addFilter("scribeMarks", (text) => {
     if (!text) return "";
