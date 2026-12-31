@@ -208,7 +208,7 @@
     {% endif %}
   </article>
 
-  {% if pageNumber and pageNumber != 0 and notes %}
+  {% if pageNumber and pageNumber != 0 and notes and book != "testament-job-greek" %}
     {% set footnotesClass = "footnotes footnotes--pesher" if notesType == "pesher" else "footnotes" %}
     <div class="{{ footnotesClass }}">
       <h2 class="footnotes__heading">{{ notesHeading or "הערות וביאורים" }}</h2>
@@ -254,6 +254,21 @@
         </ol>
       </div>
     {% endif %}
+  {% endif %}
+
+  {% set testamentJobPesher = "testament-job-pesher" | getGlobalData %}
+  {% if book == "testament-job-greek" and pageNumber and pageNumber != 0 and testamentJobPesher and testamentJobPesher.pages[pageNumber] %}
+    <div class="footnotes footnotes--pesher" id="testament-job-pesher">
+      <h2 class="footnotes__heading">פשר צוואת איוב</h2>
+      {% if pageNumber == 1 and testamentJobPesher.intro %}
+        <p class="footnotes__intro">{{ testamentJobPesher.intro | renderMarkdownInline | safe }}</p>
+      {% endif %}
+      <ol>
+        {% for note in testamentJobPesher.pages[pageNumber] %}
+          <li>{{ note | renderMarkdownInline | safe }}</li>
+        {% endfor %}
+      </ol>
+    </div>
   {% endif %}
 
   {% set abrahamPesherData = "abraham-pesher" | getGlobalData %}
