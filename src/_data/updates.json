@@ -484,22 +484,47 @@
     }
   ],
   "spotlight": {
-    "id": "recent-work-2026-12-25",
+    "id": "new-texts-and-commentaries-2027-01-01",
     "eyebrow": "במוקד עכשיו",
-    "title": "חיבורים שבמוקד",
-    "summary": "במוקד הפעם: הספרות הדניאלית, שתי מסורות ישעיהו — עליית ישעיהו בגעז ואגדת ישעיה היוונית — וצוואות שלושת האבות. כל חיבור וכל ענף נוסח מובאים בפני עצמם.",
-    "note": "הקישורים מובילים אל מפתח דניאל, אל עליית ישעיהו בגעז ואל צוואות האבות בענפיהן השונים. אגדת ישעיה היוונית מוצגת עתה לצדה.",
-    "dateLabel": "25 בדצמבר 2026",
+    "title": "חיבורים חדשים ומסורות מתחדשות",
+    "summary": "נוספו חמישה חיבורים לקריאה: סיפור גלות בבל בימי ירמיהו על פי שני עדים ערביים־גרשוניים; חזון ברוך הסורי; ספר ברוך; איגרת ירמיהו; וצוואת איוב מן היוונית. צוואת איוב מוצגת בחמישים ושלושה פרקים, עם חתימות כתבי היד, חילופי נוסח ופשר לפי פרקי החיבור. נוסף גם פשר לספר זרובבל, לצד הנוסח העברי על פי כתב־יד אוקספורד, ופירוש לשני נוסחיה היווניים של צוואת אברהם.",
+    "note": "בצד החיבורים האלה הועמדו מהדורות עבריות לצוואות אברהם, יצחק ויעקב על פי עדים קופטיים, ערביים וגעזיים; הנוסחים היווניים של צוואת אברהם מוצגים בנפרד, עם מבואות ופשרים משלהם. בכל מקום נשמרת ההבחנה בין החיבורים ובין ענפי המסירה.",
+    "dateLabel": "1 בינואר 2027",
     "links": [
       {
-        "id": "spotlight-daniel-hub",
-        "href": "/by-figure/daniel/",
-        "label": "הספרות הדניאלית"
+        "id": "spotlight-zerubbabel",
+        "href": "/texts/hebrew/sefer-zerubbabel/",
+        "label": "ספר זרובבל — נוסח אוקספורד ופשר"
       },
       {
-        "id": "spotlight-isaiah-geez",
-        "href": "/texts/geez/aliyat-yeshayahu/",
-        "label": "עליית ישעיהו"
+        "id": "spotlight-jeremiah-exile",
+        "href": "/texts/arabic/jeremiah-exile/",
+        "label": "סיפור גלות בבל בימי ירמיהו"
+      },
+      {
+        "id": "spotlight-apocalypse-baruch",
+        "href": "/texts/aramaic/apocalypse-baruch/",
+        "label": "חזון ברוך הסורי"
+      },
+      {
+        "id": "spotlight-book-baruch",
+        "href": "/texts/aramaic/book-baruch/",
+        "label": "ספר ברוך"
+      },
+      {
+        "id": "spotlight-epistle-jeremiah",
+        "href": "/texts/aramaic/epistle-jeremiah/",
+        "label": "איגרת ירמיהו"
+      },
+      {
+        "id": "spotlight-testament-job",
+        "href": "/texts/greek/testament-job/",
+        "label": "צוואת איוב — הנוסח היווני ופשרו"
+      },
+      {
+        "id": "spotlight-abraham-greek",
+        "href": "/texts/greek/tsavaat-avraham/",
+        "label": "צוואת אברהם — שני הנוסחים היווניים ופשריהם"
       },
       {
         "id": "spotlight-abraham-coptic",
@@ -507,17 +532,12 @@
         "label": "צוואת אברהם — הנוסח הקופטי־ערבי"
       },
       {
-        "id": "spotlight-abraham-greek",
-        "href": "/texts/greek/tsavaat-avraham/",
-        "label": "צוואת אברהם — הנוסחים היווניים"
-      },
-      {
-        "id": "spotlight-isaac",
+        "id": "spotlight-isaac-coptic",
         "href": "/texts/coptic/tsavaat-yitzchak/",
         "label": "צוואת יצחק"
       },
       {
-        "id": "spotlight-jacob",
+        "id": "spotlight-jacob-coptic",
         "href": "/texts/coptic/tsavaat-yaakov/",
         "label": "צוואת יעקב"
       }
